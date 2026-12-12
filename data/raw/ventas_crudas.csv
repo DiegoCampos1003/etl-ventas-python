@@ -1,0 +1,1541 @@
+id_venta,fecha,cliente,email,producto,categoria,cantidad,precio,ciudad
+1127,23/01/2024,laura gómez,laura5@correo.com,Teclado mecánico,Electrónica,3.0,1299,Puebla
+838,2024-05-25,LUIS PÉREZ,LUIS22@CORREO.COM,Sudadera,Moda,1.0,$599.00,Guadalajara
+205,06/01/2024,  ana garcía,ana30@correo.com,Jeans,Moda,4.0,$699.00,Ciudad de Mexico
+318,2024-05-29,  carlos ramírez,carlos8@correo.com,Teclado mecánico,Electrónica,4.0,1299,Guadalajara
+1414,10/10/2024,ana garcía,ana2@correo.com,Mancuernas 5kg,Deportes,,$499.00,Ciudad de Mexico
+572,08/05/2024,Jorge Flores,jorge29@correo.com,Tapete de yoga,Deportes,3.0,349,guadalajara 
+1088,2024-02-03,Jorge Flores,jorge11@correo.com,Lámpara LED,Hogar,4.0,329,Monterrey
+478,2024-10-13,  ana garcía,ana24@correo.com,Teclado mecánico,Electrónica,2.0,1299,Monterrey
+233,,laura gómez,laura27@correo.com,Lámpara LED,Hogar,1.0,329,Ciudad de Mexico
+1329,19/04/2024,carlos ramírez,carlos21@correo.com,Mancuernas 5kg,Deportes,0.0,$499.00,puebla
+479,17/02/2024,laura gómez,laura11@correo.com,Lámpara LED,Hogar,1.0,329,Puebla
+956,2024-07-09,SOFÍA TORRES,sofía6@correo.com,Cafetera,Hogar,4.0,"$1,099.00",puebla
+824,2024-01-31,LUIS PÉREZ,luis19@correo.com,Lámpara LED,Hogar,2.0,$329.00,Puebla
+875,03/04/2024,  Jorge Flores,jorge29@correo.com,Audífonos Bluetooth,Electrónica,,$799.00,Ciudad de Mexico
+750,09/09/2024,María López,maría11@correo.com,Tapete de yoga,Deportes,1.0,349,Puebla
+762,,LUIS PÉREZ,luis7@correo.com,Cafetera,Hogar,1.0,"$1,099.00",cdmx
+892,2024-03-22,LUIS PÉREZ,luis20@correo.com,Audífonos Bluetooth,Electrónica,1.0,799,Guadalajara
+199,15/02/2024,  carlos ramírez,carlos11@correo.com,Lámpara LED,Hogar,2.0,329,guadalajara 
+322,04/11/2024,ana garcía,ana28@correo.com,Teclado mecánico,Electrónica,2.0,1299,Ciudad de Mexico
+1038,2024-10-13,SOFÍA TORRES,sofía12@correo.com,Cafetera,Hogar,3.0,"$1,099.00",puebla
+200,02/06/2024,laura gómez,laura17@correo.com,Sudadera,Moda,3.0,$599.00,Monterrey
+871,2024-06-07,carlos ramírez,carlos23@correo.com,Cafetera,Hogar,2.0,"$1,099.00",Ciudad de Mexico
+1242,2024-06-30,María López,maría24@correo.com,Sudadera,Moda,1.0,$599.00,guadalajara 
+1416,18/04/2024,DIEGO RIVERA,diego21@correo.com,Mancuernas 5kg,Deportes,2.0,499,CDMX
+86,2024-11-23,  laura gómez,laura23@correo.com,Cafetera,Hogar,1.0,"$1,099.00",Monterrey
+1392,2024-09-06,DIEGO RIVERA,diego29@correo.com,Cafetera,Hogar,1.0,"$1,099.00",guadalajara 
+721,2024-02-13,Jorge Flores,jorge2@correo.com,Teclado mecánico,Electrónica,2.0,1299,Ciudad de Mexico
+855,01/05/2024,ana garcía,ana27@correo.com,Mancuernas 5kg,Deportes,2.0,499,Puebla
+70,2024-04-19,laura gómez,laura2@correo.com,Audífonos Bluetooth,Electrónica,1.0,799,cdmx
+1076,2024-04-25,ana garcía,ana20@correo.com,Cafetera,Hogar,2.0,"$1,099.00",guadalajara 
+356,12/02/2024,DIEGO RIVERA,diego29@correo.com,Sudadera,Moda,1.0,599,MONTERREY
+17,2024-09-29,carlos ramírez,carlos20@correo.com,Lámpara LED,Hogar,4.0,329,Guadalajara
+270,2024-07-18,ana garcía,ana4@correo.com,Mancuernas 5kg,Deportes,1.0,499,Monterrey
+230,2024-12-19,carlos ramírez,carlos2@correo.com,Teclado mecánico,Electrónica,1.0,"$1,299.00",cdmx
+412,2024-11-20,  laura gómez,laura17@correo.com,Teclado mecánico,Electrónica,3.0,"$1,299.00",puebla
+51,08/03/2024,SOFÍA TORRES,sofía29@correo.com,Mancuernas 5kg,Deportes,1.0,499,CDMX
+170,09/04/2024,carlos ramírez,carlos3@correo.com,Sudadera,Moda,4.0,599,cdmx
+1000,2024-01-28,SOFÍA TORRES,sofía17@correo.com,Tapete de yoga,Deportes,3.0,349,cdmx
+1400,2024-11-14,SOFÍA TORRES,sofía30@correo.com,Sudadera,Moda,3.0,$599.00,cdmx
+1353,2024-01-22,ana garcía,ana5@correo.com,Audífonos Bluetooth,Electrónica,3.0,$799.00,CDMX
+1184,20/10/2024,ana garcía,ana7@correo.com,Sudadera,Moda,1.0,$599.00,Puebla
+1265,2024-02-07,SOFÍA TORRES,sofía13@correo.com,Mancuernas 5kg,Deportes,1.0,499,puebla
+169,2024-11-30,SOFÍA TORRES,sofía13@correo.com,Sudadera,Moda,2.0,$599.00,CDMX
+319,2024-11-02,carlos ramírez,carlos20@correo.com,Teclado mecánico,Electrónica,1.0,"$1,299.00",Puebla
+1466,20/11/2024,LUIS PÉREZ,luis1@correo.com,Teclado mecánico,Electrónica,3.0,"$1,299.00",Guadalajara
+1460,2024-08-03,Jorge Flores,jorge6@correo.com,Teclado mecánico,Electrónica,,"$1,299.00",puebla
+102,2024-09-21,Jorge Flores,JORGE24@CORREO.COM,Tapete de yoga,Deportes,1.0,$349.00,MONTERREY
+839,25/08/2024,  LUIS PÉREZ,luis14@correo.com,Mancuernas 5kg,Deportes,1.0,$499.00,guadalajara 
+267,2024-07-04,María López,MARÍA9@CORREO.COM,Tapete de yoga,Deportes,2.0,349,Ciudad de Mexico
+217,2024-07-16,María López,MARÍA10@CORREO.COM,Tapete de yoga,Deportes,3.0,$349.00,Monterrey
+639,2024-08-18,  SOFÍA TORRES,sofía21@correo.com,Mancuernas 5kg,Deportes,1.0,$499.00,puebla
+494,,ana garcía,ana11@correo.com,Tapete de yoga,Deportes,1.0,349,guadalajara 
+472,2024-07-03,SOFÍA TORRES,sofía23@correo.com,Cafetera,Hogar,2.0,"$1,099.00",Guadalajara
+616,2024-07-21,LUIS PÉREZ,LUIS12@CORREO.COM,Teclado mecánico,Electrónica,0.0,1299,Puebla
+896,2024-05-11,María López,maría10@correo.com,Lámpara LED,Hogar,2.0,$329.00,puebla
+894,27/07/2024,  DIEGO RIVERA,diego15@correo.com,Audífonos Bluetooth,Electrónica,4.0,$799.00,guadalajara 
+32,2024-02-13,María López,maría9@correo.com,Teclado mecánico,Electrónica,4.0,1299,guadalajara 
+820,2024-09-04,DIEGO RIVERA,diego8@correo.com,Audífonos Bluetooth,Electrónica,4.0,$799.00,cdmx
+1264,2024-09-01,carlos ramírez,carlos3@correo.com,Cafetera,Hogar,2.0,1099,Ciudad de Mexico
+566,2024-11-27,laura gómez,laura27@correo.com,Audífonos Bluetooth,Electrónica,3.0,799,Ciudad de Mexico
+1400,2024-11-14,SOFÍA TORRES,sofía30@correo.com,Sudadera,Moda,3.0,$599.00,cdmx
+1093,17/08/2024,carlos ramírez,carlos25@correo.com,Mancuernas 5kg,Deportes,1.0,$499.00,CDMX
+1426,29/10/2024,  carlos ramírez,carlos29@correo.com,Tapete de yoga,Deportes,3.0,$349.00,guadalajara 
+698,2024-01-05,  Jorge Flores,jorge10@correo.com,Sudadera,Moda,1.0,599,MONTERREY
+417,01/09/2024,Jorge Flores,jorge18@correo.com,Mancuernas 5kg,Deportes,3.0,499,Puebla
+71,2024-03-25,DIEGO RIVERA,diego2@correo.com,Teclado mecánico,Electrónica,3.0,"$1,299.00",Ciudad de Mexico
+720,2024-03-21,laura gómez,laura3@correo.com,Cafetera,Hogar,2.0,"$1,099.00",guadalajara 
+194,30/01/2024,LUIS PÉREZ,luis20@correo.com,Tapete de yoga,Deportes,2.0,349,Monterrey
+1296,2024-10-29,LUIS PÉREZ,luis8@correo.com,Teclado mecánico,Electrónica,1.0,"$1,299.00",cdmx
+1283,2024-01-30,SOFÍA TORRES,sofía24@correo.com,Sudadera,Moda,2.0,$599.00,guadalajara 
+1166,10/08/2024,carlos ramírez,carlos30@correo.com,Tapete de yoga,Deportes,1.0,$349.00,Ciudad de Mexico
+816,06/01/2024,DIEGO RIVERA,diego11@correo.com,Mancuernas 5kg,Deportes,1.0,$499.00,Monterrey
+84,2024-07-07,SOFÍA TORRES,sofía2@correo.com,Audífonos Bluetooth,Electrónica,3.0,799,MONTERREY
+934,,María López,maría30@correo.com,Lámpara LED,Hogar,2.0,329,MONTERREY
+240,2024-10-16,DIEGO RIVERA,diego22@correo.com,Tapete de yoga,Deportes,1.0,349,Guadalajara
+62,29/12/2024,DIEGO RIVERA,diego1@correo.com,Jeans,Moda,4.0,$699.00,cdmx
+1013,24/03/2024,laura gómez,laura25@correo.com,Tapete de yoga,Deportes,3.0,$349.00,guadalajara 
+1226,01/11/2024,laura gómez,laura25@correo.com,Mancuernas 5kg,Deportes,2.0,$499.00,CDMX
+1056,2024-01-29,SOFÍA TORRES,sofía9@correo.com,Sudadera,Moda,4.0,599,CDMX
+932,12/01/2024,carlos ramírez,carlos10@correo.com,Audífonos Bluetooth,Electrónica,2.0,799,Ciudad de Mexico
+291,2024-01-30,SOFÍA TORRES,sofía30@correo.com,Tapete de yoga,Deportes,1.0,$349.00,Puebla
+171,12/01/2024,Jorge Flores,jorge11@correo.com,Jeans,Moda,2.0,$699.00,CDMX
+1048,2024-08-27,carlos ramírez,CARLOS21@CORREO.COM,Lámpara LED,Hogar,1.0,$329.00,cdmx
+686,02/06/2024,laura gómez,laura15@correo.com,Audífonos Bluetooth,Electrónica,2.0,$799.00,Puebla
+1456,2024-10-08,María López,maría30@correo.com,Tapete de yoga,Deportes,1.0,$349.00,guadalajara 
+678,2024-07-31,  María López,maría1@correo.com,Cafetera,Hogar,1.0,"$1,099.00",Guadalajara
+264,,Jorge Flores,jorge19@correo.com,Tapete de yoga,Deportes,1.0,349,Monterrey
+792,26/04/2024,  María López,maría6@correo.com,Teclado mecánico,Electrónica,1.0,1299,Guadalajara
+5,2024-06-02,carlos ramírez,carlos3@correo.com,Mancuernas 5kg,Deportes,2.0,$499.00,cdmx
+1363,28/04/2024,laura gómez,laura13@correo.com,Cafetera,Hogar,4.0,1099,Puebla
+957,02/11/2024,ana garcía,ana9@correo.com,Teclado mecánico,Electrónica,2.0,1299,guadalajara 
+1044,2024-04-18,LUIS PÉREZ,luis8@correo.com,Cafetera,Hogar,-1.0,1099,Monterrey
+719,2024-09-09,SOFÍA TORRES,sofía23@correo.com,Cafetera,Hogar,2.0,"$1,099.00",Guadalajara
+889,04/11/2024,María López,maría26@correo.com,Cafetera,Hogar,3.0,"$1,099.00",cdmx
+857,08/02/2024,María López,MARÍA10@CORREO.COM,Mancuernas 5kg,Deportes,2.0,$499.00,Monterrey
+624,31/08/2024,Jorge Flores,JORGE29@CORREO.COM,Jeans,Moda,4.0,$699.00,puebla
+329,2024-07-18,Jorge Flores,jorge6@correo.com,Cafetera,Hogar,4.0,1099,Puebla
+741,,María López,maría7@correo.com,Sudadera,Moda,4.0,$599.00,Ciudad de Mexico
+672,11/04/2024,carlos ramírez,carlos11@correo.com,Sudadera,Moda,1.0,599,guadalajara 
+1476,23/08/2024,ana garcía,ana15@correo.com,Sudadera,Moda,1.0,$599.00,Monterrey
+966,28/05/2024,SOFÍA TORRES,sofía22@correo.com,Sudadera,Moda,2.0,$599.00,Guadalajara
+1350,2024-04-27,carlos ramírez,carlos13@correo.com,Audífonos Bluetooth,Electrónica,1.0,799,CDMX
+104,2024-10-25,Jorge Flores,jorge20@correo.com,Jeans,Moda,1.0,699,Ciudad de Mexico
+680,17/11/2024,LUIS PÉREZ,LUIS22@CORREO.COM,Lámpara LED,Hogar,4.0,329,cdmx
+1413,2024-05-20,DIEGO RIVERA,diego7@correo.com,Sudadera,Moda,3.0,$599.00,Guadalajara
+1348,2024-05-31,SOFÍA TORRES,sofía8@correo.com,Cafetera,Hogar,2.0,1099,puebla
+1411,2024-09-22,laura gómez,laura27@correo.com,Cafetera,Hogar,3.0,1099,Monterrey
+1016,2024-04-19,carlos ramírez,carlos4@correo.com,Mancuernas 5kg,Deportes,1.0,499,CDMX
+1306,11/03/2024,Jorge Flores,jorge13@correo.com,Audífonos Bluetooth,Electrónica,2.0,799,MONTERREY
+553,17/11/2024,DIEGO RIVERA,diego18@correo.com,Audífonos Bluetooth,Electrónica,2.0,799,MONTERREY
+378,2024-08-18,SOFÍA TORRES,sofía13@correo.com,Tapete de yoga,Deportes,3.0,349,Puebla
+621,2024-02-03,LUIS PÉREZ,luis9@correo.com,Mancuernas 5kg,Deportes,2.0,499,Puebla
+189,2024-11-14,ana garcía,ana14@correo.com,Audífonos Bluetooth,Electrónica,1.0,$799.00,cdmx
+1134,11/10/2024,laura gómez,laura29@correo.com,Cafetera,Hogar,3.0,1099,guadalajara 
+1124,04/10/2024,DIEGO RIVERA,diego17@correo.com,Jeans,Moda,4.0,699,puebla
+305,2024-04-15,carlos ramírez,carlos26@correo.com,Cafetera,Hogar,1.0,1099,Puebla
+1255,24/03/2024,ana garcía,ana2@correo.com,Jeans,Moda,1.0,$699.00,Ciudad de Mexico
+344,,carlos ramírez,carlos19@correo.com,Teclado mecánico,Electrónica,1.0,"$1,299.00",Ciudad de Mexico
+1442,2024-04-18,DIEGO RIVERA,diego14@correo.com,Lámpara LED,Hogar,3.0,$329.00,MONTERREY
+325,2024-05-02,carlos ramírez,carlos29@correo.com,Lámpara LED,Hogar,3.0,$329.00,MONTERREY
+486,15/10/2024,  DIEGO RIVERA,diego5@correo.com,Sudadera,Moda,2.0,599,Ciudad de Mexico
+294,2024-12-06,LUIS PÉREZ,luis25@correo.com,Teclado mecánico,Electrónica,2.0,"$1,299.00",CDMX
+1084,2024-01-19,María López,maría22@correo.com,Tapete de yoga,Deportes,4.0,349,guadalajara 
+891,2024-01-07,  DIEGO RIVERA,diego13@correo.com,Tapete de yoga,Deportes,3.0,349,Monterrey
+1484,2024-12-02,DIEGO RIVERA,diego17@correo.com,Teclado mecánico,Electrónica,4.0,"$1,299.00",Ciudad de Mexico
+100,21/11/2024,DIEGO RIVERA,diego18@correo.com,Audífonos Bluetooth,Electrónica,3.0,$799.00,MONTERREY
+596,10/05/2024,ana garcía,ana8@correo.com,Mancuernas 5kg,Deportes,1.0,499,Monterrey
+1169,2024-01-27,ana garcía,ana13@correo.com,Tapete de yoga,Deportes,2.0,$349.00,puebla
+443,2024-05-21,  María López,maría17@correo.com,Sudadera,Moda,1.0,$599.00,cdmx
+516,31/01/2024,LUIS PÉREZ,luis30@correo.com,Audífonos Bluetooth,Electrónica,2.0,799,puebla
+1211,2024-01-31,LUIS PÉREZ,luis20@correo.com,Tapete de yoga,Deportes,3.0,$349.00,Ciudad de Mexico
+379,14/06/2024,carlos ramírez,carlos4@correo.com,Mancuernas 5kg,Deportes,4.0,$499.00,Guadalajara
+265,2024-02-17,LUIS PÉREZ,luis12@correo.com,Cafetera,Hogar,2.0,1099,Ciudad de Mexico
+1117,2024-08-26,LUIS PÉREZ,luis14@correo.com,Tapete de yoga,Deportes,2.0,349,MONTERREY
+304,08/01/2024,María López,maría16@correo.com,Cafetera,Hogar,3.0,"$1,099.00",Ciudad de Mexico
+141,12/08/2024,  LUIS PÉREZ,luis9@correo.com,Teclado mecánico,Electrónica,4.0,"$1,299.00",Puebla
+195,2024-09-23,María López,maría14@correo.com,Teclado mecánico,Electrónica,1.0,"$1,299.00",guadalajara 
+1128,2024-11-22,María López,maría17@correo.com,Mancuernas 5kg,Deportes,0.0,499,Guadalajara
+1357,2024-01-09,carlos ramírez,carlos13@correo.com,Cafetera,Hogar,1.0,"$1,099.00",puebla
+1321,2024-12-08,ana garcía,ana12@correo.com,Jeans,Moda,4.0,$699.00,guadalajara 
+1286,2024-10-13,carlos ramírez,carlos9@correo.com,Sudadera,Moda,1.0,$599.00,Guadalajara
+1089,2024-06-22,ana garcía,ana28@correo.com,Cafetera,Hogar,2.0,"$1,099.00",Ciudad de Mexico
+979,2024-06-13,laura gómez,laura29@correo.com,Lámpara LED,Hogar,2.0,329,MONTERREY
+931,17/10/2024,carlos ramírez,carlos25@correo.com,Sudadera,Moda,1.0,599,puebla
+1135,2024-11-16,LUIS PÉREZ,luis21@correo.com,Tapete de yoga,Deportes,1.0,349,CDMX
+912,07/11/2024,laura gómez,LAURA14@CORREO.COM,Jeans,Moda,-1.0,$699.00,CDMX
+1052,28/09/2024,carlos ramírez,carlos29@correo.com,Sudadera,Moda,2.0,$599.00,cdmx
+609,2024-12-22,María López,maría5@correo.com,Jeans,Moda,2.0,$699.00,MONTERREY
+734,2024-05-13,DIEGO RIVERA,diego14@correo.com,Cafetera,Hogar,1.0,1099,puebla
+1055,2024-03-03,LUIS PÉREZ,LUIS23@CORREO.COM,Tapete de yoga,Deportes,4.0,349,Ciudad de Mexico
+1188,2024-09-02,María López,maría8@correo.com,Sudadera,Moda,1.0,$599.00,Monterrey
+1069,23/06/2024,ana garcía,ana4@correo.com,Audífonos Bluetooth,Electrónica,4.0,799,MONTERREY
+1489,2024-01-17,Jorge Flores,jorge12@correo.com,Cafetera,Hogar,1.0,"$1,099.00",Guadalajara
+1073,2024-10-05,ana garcía,ana12@correo.com,Jeans,Moda,1.0,$699.00,Ciudad de Mexico
+182,2024-11-12,SOFÍA TORRES,sofía18@correo.com,Lámpara LED,Hogar,,329,Puebla
+350,,SOFÍA TORRES,sofía14@correo.com,Audífonos Bluetooth,Electrónica,3.0,$799.00,MONTERREY
+374,28/11/2024,laura gómez,laura30@correo.com,Audífonos Bluetooth,Electrónica,3.0,799,Guadalajara
+928,2024-03-16,  ana garcía,ana15@correo.com,Lámpara LED,Hogar,2.0,$329.00,puebla
+1279,2024-02-21,Jorge Flores,jorge14@correo.com,Tapete de yoga,Deportes,1.0,$349.00,puebla
+1310,2024-06-27,ana garcía,ana1@correo.com,Cafetera,Hogar,3.0,1099,Ciudad de Mexico
+403,2024-05-16,laura gómez,laura20@correo.com,Lámpara LED,Hogar,1.0,$329.00,puebla
+1254,31/10/2024,DIEGO RIVERA,diego11@correo.com,Teclado mecánico,Electrónica,2.0,"$1,299.00",MONTERREY
+569,2024-06-17,SOFÍA TORRES,sofía18@correo.com,Mancuernas 5kg,Deportes,2.0,499,Ciudad de Mexico
+927,2024-02-24,Jorge Flores,jorge5@correo.com,Sudadera,Moda,2.0,599,MONTERREY
+132,2024-08-31,Jorge Flores,jorge17@correo.com,Lámpara LED,Hogar,3.0,$329.00,MONTERREY
+1338,10/05/2024,ana garcía,ana26@correo.com,Audífonos Bluetooth,Electrónica,1.0,799,Monterrey
+1105,2024-12-07,carlos ramírez,carlos11@correo.com,Lámpara LED,Hogar,2.0,$329.00,Puebla
+476,2024-05-18,ana garcía,ana1@correo.com,Teclado mecánico,Electrónica,2.0,1299,Monterrey
+906,21/01/2024,LUIS PÉREZ,luis7@correo.com,Teclado mecánico,Electrónica,4.0,"$1,299.00",puebla
+571,2024-11-20,Jorge Flores,jorge27@correo.com,Sudadera,Moda,1.0,599,Puebla
+1318,2024-07-26,María López,maría4@correo.com,Jeans,Moda,1.0,$699.00,CDMX
+333,2024-12-15,  SOFÍA TORRES,sofía25@correo.com,Audífonos Bluetooth,Electrónica,1.0,799,Monterrey
+1333,2024-11-09,Jorge Flores,jorge24@correo.com,Tapete de yoga,Deportes,1.0,349,Guadalajara
+1270,2024-08-28,ana garcía,ana25@correo.com,Jeans,Moda,2.0,$699.00,cdmx
+636,18/03/2024,laura gómez,laura1@correo.com,Teclado mecánico,Electrónica,1.0,1299,guadalajara 
+826,30/12/2024,María López,maría22@correo.com,Tapete de yoga,Deportes,1.0,349,Monterrey
+358,,  carlos ramírez,carlos24@correo.com,Cafetera,Hogar,0.0,"$1,099.00",puebla
+122,07/08/2024,laura gómez,laura29@correo.com,Tapete de yoga,Deportes,2.0,349,CDMX
+844,,Jorge Flores,jorge26@correo.com,Tapete de yoga,Deportes,3.0,$349.00,Ciudad de Mexico
+745,2024-09-20,laura gómez,laura23@correo.com,Teclado mecánico,Electrónica,2.0,1299,Monterrey
+158,2024-12-18,laura gómez,laura6@correo.com,Tapete de yoga,Deportes,4.0,349,Ciudad de Mexico
+198,2024-11-27,DIEGO RIVERA,diego13@correo.com,Jeans,Moda,1.0,699,MONTERREY
+1390,2024-09-04,  DIEGO RIVERA,diego15@correo.com,Audífonos Bluetooth,Electrónica,2.0,799,puebla
+1224,24/04/2024,ana garcía,ana22@correo.com,Cafetera,Hogar,2.0,1099,MONTERREY
+1468,2024-12-26,LUIS PÉREZ,luis25@correo.com,Jeans,Moda,-1.0,$699.00,Guadalajara
+66,2024-08-31,ana garcía,ana14@correo.com,Lámpara LED,Hogar,1.0,$329.00,MONTERREY
+1349,13/10/2024,laura gómez,laura14@correo.com,Mancuernas 5kg,Deportes,2.0,$499.00,CDMX
+289,19/08/2024,SOFÍA TORRES,sofía15@correo.com,Tapete de yoga,Deportes,2.0,349,puebla
+549,04/04/2024,María López,maría3@correo.com,Mancuernas 5kg,Deportes,2.0,$499.00,puebla
+28,13/10/2024,DIEGO RIVERA,diego5@correo.com,Tapete de yoga,Deportes,2.0,$349.00,cdmx
+782,29/11/2024,laura gómez,laura3@correo.com,Lámpara LED,Hogar,1.0,$329.00,CDMX
+108,11/07/2024,DIEGO RIVERA,diego3@correo.com,Audífonos Bluetooth,Electrónica,2.0,799,CDMX
+717,2024-11-07,Jorge Flores,jorge30@correo.com,Teclado mecánico,Electrónica,2.0,1299,Guadalajara
+151,2024-08-16,María López,maría16@correo.com,Jeans,Moda,2.0,699,Ciudad de Mexico
+41,2024-07-14,carlos ramírez,carlos8@correo.com,Mancuernas 5kg,Deportes,1.0,499,CDMX
+1168,2024-04-05,SOFÍA TORRES,sofía27@correo.com,Teclado mecánico,Electrónica,1.0,"$1,299.00",Puebla
+1421,2024-06-06,Jorge Flores,jorge5@correo.com,Audífonos Bluetooth,Electrónica,1.0,799,cdmx
+604,2024-02-22,Jorge Flores,jorge12@correo.com,Cafetera,Hogar,2.0,1099,MONTERREY
+1368,23/04/2024,carlos ramírez,carlos13@correo.com,Audífonos Bluetooth,Electrónica,2.0,799,Ciudad de Mexico
+862,20/07/2024,DIEGO RIVERA,diego21@correo.com,Tapete de yoga,Deportes,1.0,349,guadalajara 
+850,2024-04-27,LUIS PÉREZ,luis21@correo.com,Tapete de yoga,Deportes,4.0,$349.00,MONTERREY
+1160,22/02/2024,LUIS PÉREZ,luis18@correo.com,Cafetera,Hogar,1.0,"$1,099.00",Monterrey
+394,2024-07-27,ana garcía,ana19@correo.com,Audífonos Bluetooth,Electrónica,1.0,799,guadalajara 
+578,14/09/2024,laura gómez,laura7@correo.com,Lámpara LED,Hogar,2.0,329,Monterrey
+714,2024-03-23,laura gómez,laura20@correo.com,Lámpara LED,Hogar,2.0,$329.00,CDMX
+1399,2024-04-01,laura gómez,laura30@correo.com,Tapete de yoga,Deportes,1.0,349,Monterrey
+550,14/03/2024,  Jorge Flores,jorge28@correo.com,Cafetera,Hogar,1.0,"$1,099.00",MONTERREY
+222,13/07/2024,María López,maría19@correo.com,Cafetera,Hogar,2.0,1099,Monterrey
+588,16/08/2024,DIEGO RIVERA,diego6@correo.com,Mancuernas 5kg,Deportes,4.0,499,Ciudad de Mexico
+1122,2024-01-16,DIEGO RIVERA,diego4@correo.com,Tapete de yoga,Deportes,4.0,349,MONTERREY
+886,19/07/2024,ana garcía,ana25@correo.com,Cafetera,Hogar,2.0,1099,CDMX
+269,17/03/2024,María López,MARÍA17@CORREO.COM,Mancuernas 5kg,Deportes,4.0,$499.00,Guadalajara
+1425,2024-01-06,carlos ramírez,carlos9@correo.com,Cafetera,Hogar,1.0,"$1,099.00",Monterrey
+430,24/08/2024,DIEGO RIVERA,diego13@correo.com,Lámpara LED,Hogar,3.0,329,Monterrey
+4,2024-02-19,ana garcía,ana20@correo.com,Mancuernas 5kg,Deportes,3.0,499,Puebla
+74,2024-07-11,ana garcía,ana9@correo.com,Audífonos Bluetooth,Electrónica,1.0,$799.00,CDMX
+805,2024-01-16,carlos ramírez,CARLOS13@CORREO.COM,Lámpara LED,Hogar,2.0,$329.00,CDMX
+670,21/07/2024,Jorge Flores,JORGE20@CORREO.COM,Lámpara LED,Hogar,2.0,329,Ciudad de Mexico
+7,2024-12-21,  DIEGO RIVERA,diego3@correo.com,Mancuernas 5kg,Deportes,1.0,499,guadalajara 
+88,28/02/2024,Jorge Flores,jorge15@correo.com,Jeans,Moda,,$699.00,MONTERREY
+1183,,  laura gómez,laura19@correo.com,Cafetera,Hogar,2.0,1099,MONTERREY
+505,2024-07-29,Jorge Flores,jorge17@correo.com,Jeans,Moda,3.0,699,Monterrey
+958,2024-12-28,SOFÍA TORRES,sofía23@correo.com,Tapete de yoga,Deportes,2.0,349,Monterrey
+726,2024-06-23,  Jorge Flores,jorge9@correo.com,Audífonos Bluetooth,Electrónica,1.0,$799.00,puebla
+149,21/02/2024,laura gómez,laura25@correo.com,Cafetera,Hogar,0.0,1099,guadalajara 
+317,2024-12-25,carlos ramírez,carlos3@correo.com,Sudadera,Moda,1.0,599,puebla
+161,2024-04-29,SOFÍA TORRES,sofía29@correo.com,Teclado mecánico,Electrónica,1.0,1299,Guadalajara
+1202,2024-12-21,María López,maría13@correo.com,Tapete de yoga,Deportes,2.0,$349.00,Puebla
+1389,25/06/2024,Jorge Flores,jorge2@correo.com,Audífonos Bluetooth,Electrónica,1.0,799,Monterrey
+1032,17/10/2024,ana garcía,ana20@correo.com,Cafetera,Hogar,2.0,1099,Puebla
+987,2024-08-14,SOFÍA TORRES,sofía5@correo.com,Sudadera,Moda,4.0,$599.00,puebla
+1376,2024-05-19,Jorge Flores,jorge5@correo.com,Jeans,Moda,3.0,$699.00,guadalajara 
+248,2024-11-05,Jorge Flores,jorge26@correo.com,Audífonos Bluetooth,Electrónica,1.0,799,Guadalajara
+113,2024-03-15,María López,maría12@correo.com,Cafetera,Hogar,0.0,"$1,099.00",CDMX
+1057,2024-06-15,  Jorge Flores,jorge4@correo.com,Tapete de yoga,Deportes,4.0,$349.00,guadalajara 
+82,31/08/2024,DIEGO RIVERA,diego30@correo.com,Audífonos Bluetooth,Electrónica,1.0,$799.00,Guadalajara
+867,19/06/2024,laura gómez,laura8@correo.com,Teclado mecánico,Electrónica,1.0,"$1,299.00",Puebla
+145,30/08/2024,carlos ramírez,carlos10@correo.com,Mancuernas 5kg,Deportes,2.0,$499.00,Monterrey
+444,2024-08-05,  laura gómez,laura21@correo.com,Mancuernas 5kg,Deportes,4.0,499,Puebla
+1498,2024-07-13,SOFÍA TORRES,sofía4@correo.com,Jeans,Moda,1.0,699,puebla
+1373,2024-06-26,Jorge Flores,jorge16@correo.com,Sudadera,Moda,2.0,599,guadalajara 
+980,22/05/2024,  Jorge Flores,jorge30@correo.com,Teclado mecánico,Electrónica,1.0,1299,guadalajara 
+1232,2024-11-03,DIEGO RIVERA,diego8@correo.com,Sudadera,Moda,4.0,599,guadalajara 
+1118,2024-03-02,María López,maría29@correo.com,Cafetera,Hogar,1.0,"$1,099.00",CDMX
+856,2024-06-08,LUIS PÉREZ,luis10@correo.com,Lámpara LED,Hogar,2.0,329,cdmx
+138,13/02/2024,María López,maría17@correo.com,Audífonos Bluetooth,Electrónica,3.0,799,cdmx
+1250,2024-01-19,  ana garcía,ana20@correo.com,Teclado mecánico,Electrónica,2.0,1299,puebla
+500,2024-08-29,  Jorge Flores,JORGE4@CORREO.COM,Lámpara LED,Hogar,1.0,329,Puebla
+1257,28/06/2024,Jorge Flores,jorge24@correo.com,Teclado mecánico,Electrónica,1.0,1299,puebla
+457,27/12/2024,laura gómez,laura11@correo.com,Jeans,Moda,2.0,699,MONTERREY
+1204,17/06/2024,DIEGO RIVERA,diego2@correo.com,Sudadera,Moda,1.0,$599.00,MONTERREY
+1039,2024-05-09,ana garcía,ana11@correo.com,Cafetera,Hogar,2.0,1099,Monterrey
+426,21/11/2024,carlos ramírez,carlos27@correo.com,Jeans,Moda,4.0,699,Ciudad de Mexico
+977,2024-04-01,laura gómez,laura20@correo.com,Audífonos Bluetooth,Electrónica,1.0,$799.00,guadalajara 
+2,2024-10-09,LUIS PÉREZ,luis8@correo.com,Teclado mecánico,Electrónica,2.0,1299,Guadalajara
+983,04/09/2024,carlos ramírez,carlos13@correo.com,Lámpara LED,Hogar,3.0,$329.00,Monterrey
+1337,11/04/2024,  DIEGO RIVERA,diego21@correo.com,Mancuernas 5kg,Deportes,1.0,$499.00,Puebla
+473,01/05/2024,LUIS PÉREZ,luis7@correo.com,Teclado mecánico,Electrónica,3.0,"$1,299.00",cdmx
+1178,2024-04-08,ana garcía,ana21@correo.com,Mancuernas 5kg,Deportes,3.0,$499.00,puebla
+1301,2024-08-17,Jorge Flores,jorge20@correo.com,Jeans,Moda,2.0,699,MONTERREY
+1388,25/01/2024,ana garcía,ana25@correo.com,Audífonos Bluetooth,Electrónica,2.0,799,guadalajara 
+1146,2024-03-14,SOFÍA TORRES,sofía22@correo.com,Teclado mecánico,Electrónica,2.0,1299,Monterrey
+353,12/08/2024,carlos ramírez,carlos25@correo.com,Audífonos Bluetooth,Electrónica,2.0,799,CDMX
+1142,2024-11-20,carlos ramírez,carlos19@correo.com,Tapete de yoga,Deportes,1.0,349,puebla
+819,16/05/2024,Jorge Flores,jorge1@correo.com,Cafetera,Hogar,1.0,1099,Guadalajara
+188,2024-11-20,ana garcía,ana2@correo.com,Sudadera,Moda,2.0,599,puebla
+793,20/01/2024,SOFÍA TORRES,sofía5@correo.com,Cafetera,Hogar,1.0,"$1,099.00",guadalajara 
+1440,03/01/2024,carlos ramírez,carlos26@correo.com,Teclado mecánico,Electrónica,1.0,1299,cdmx
+1159,2024-08-24,DIEGO RIVERA,diego23@correo.com,Tapete de yoga,Deportes,2.0,349,cdmx
+1490,2024-03-31,laura gómez,LAURA5@CORREO.COM,Mancuernas 5kg,Deportes,4.0,499,CDMX
+249,11/01/2024,LUIS PÉREZ,LUIS26@CORREO.COM,Sudadera,Moda,1.0,$599.00,guadalajara 
+1152,02/03/2024,SOFÍA TORRES,sofía16@correo.com,Cafetera,Hogar,1.0,"$1,099.00",MONTERREY
+555,2024-09-16,SOFÍA TORRES,sofía22@correo.com,Mancuernas 5kg,Deportes,2.0,$499.00,Monterrey
+181,22/10/2024,LUIS PÉREZ,luis24@correo.com,Jeans,Moda,,$699.00,cdmx
+938,2024-10-04,SOFÍA TORRES,sofía27@correo.com,Jeans,Moda,1.0,$699.00,puebla
+834,2024-02-05,María López,maría6@correo.com,Audífonos Bluetooth,Electrónica,1.0,799,puebla
+709,2024-11-18,María López,MARÍA17@CORREO.COM,Sudadera,Moda,4.0,599,Monterrey
+900,16/09/2024,Jorge Flores,jorge16@correo.com,Sudadera,Moda,1.0,$599.00,MONTERREY
+1030,2024-11-25,SOFÍA TORRES,sofía28@correo.com,Lámpara LED,Hogar,2.0,329,MONTERREY
+187,05/12/2024,María López,maría3@correo.com,Jeans,Moda,1.0,$699.00,MONTERREY
+501,2024-05-01,laura gómez,laura30@correo.com,Teclado mecánico,Electrónica,1.0,1299,MONTERREY
+390,2024-03-15,Jorge Flores,JORGE24@CORREO.COM,Mancuernas 5kg,Deportes,4.0,499,Guadalajara
+593,,SOFÍA TORRES,sofía10@correo.com,Lámpara LED,Hogar,4.0,329,Guadalajara
+1010,22/07/2024,carlos ramírez,carlos11@correo.com,Teclado mecánico,Electrónica,2.0,"$1,299.00",puebla
+860,2024-06-21,carlos ramírez,carlos3@correo.com,Mancuernas 5kg,Deportes,4.0,499,cdmx
+807,11/05/2024,laura gómez,laura2@correo.com,Sudadera,Moda,1.0,$599.00,puebla
+167,08/07/2024,carlos ramírez,CARLOS6@CORREO.COM,Cafetera,Hogar,1.0,"$1,099.00",CDMX
+801,06/09/2024,laura gómez,laura30@correo.com,Tapete de yoga,Deportes,1.0,$349.00,puebla
+87,2024-08-01,Jorge Flores,jorge21@correo.com,Jeans,Moda,3.0,699,Ciudad de Mexico
+363,18/02/2024,ana garcía,ana2@correo.com,Lámpara LED,Hogar,2.0,329,CDMX
+899,02/11/2024,DIEGO RIVERA,diego11@correo.com,Teclado mecánico,Electrónica,3.0,1299,Monterrey
+914,17/02/2024,laura gómez,laura10@correo.com,Jeans,Moda,4.0,699,Puebla
+761,09/06/2024,  Jorge Flores,jorge30@correo.com,Audífonos Bluetooth,Electrónica,1.0,$799.00,CDMX
+1307,16/12/2024,LUIS PÉREZ,luis1@correo.com,Cafetera,Hogar,3.0,"$1,099.00",Puebla
+752,2024-10-29,laura gómez,laura26@correo.com,Audífonos Bluetooth,Electrónica,2.0,799,MONTERREY
+124,2024-06-20,carlos ramírez,carlos17@correo.com,Cafetera,Hogar,1.0,1099,Ciudad de Mexico
+1347,,laura gómez,laura11@correo.com,Mancuernas 5kg,Deportes,3.0,499,Puebla
+244,2024-08-13,LUIS PÉREZ,luis21@correo.com,Teclado mecánico,Electrónica,3.0,"$1,299.00",puebla
+924,2024-05-20,  carlos ramírez,carlos11@correo.com,Tapete de yoga,Deportes,1.0,$349.00,Puebla
+1330,2024-10-21,ana garcía,ana5@correo.com,Mancuernas 5kg,Deportes,4.0,499,puebla
+1043,2024-02-06,SOFÍA TORRES,sofía1@correo.com,Mancuernas 5kg,Deportes,1.0,499,Ciudad de Mexico
+232,2024-11-26,carlos ramírez,carlos26@correo.com,Teclado mecánico,Electrónica,1.0,"$1,299.00",guadalajara 
+1186,18/08/2024,laura gómez,laura26@correo.com,Audífonos Bluetooth,Electrónica,1.0,799,Puebla
+990,2024-05-07,DIEGO RIVERA,diego12@correo.com,Cafetera,Hogar,1.0,"$1,099.00",Ciudad de Mexico
+351,25/04/2024,  ana garcía,ana26@correo.com,Jeans,Moda,2.0,699,Puebla
+1438,22/08/2024,laura gómez,laura7@correo.com,Tapete de yoga,Deportes,1.0,349,guadalajara 
+615,2024-08-09,laura gómez,laura5@correo.com,Teclado mecánico,Electrónica,1.0,1299,Monterrey
+491,2024-11-13,ana garcía,ana14@correo.com,Lámpara LED,Hogar,2.0,329,Puebla
+647,2024-05-02,ana garcía,ana13@correo.com,Lámpara LED,Hogar,-1.0,$329.00,puebla
+263,08/11/2024,ana garcía,ana28@correo.com,Jeans,Moda,1.0,699,MONTERREY
+58,2024-03-02,carlos ramírez,carlos17@correo.com,Jeans,Moda,2.0,$699.00,Puebla
+250,2024-03-14,SOFÍA TORRES,SOFÍA15@CORREO.COM,Jeans,Moda,1.0,$699.00,CDMX
+29,2024-12-08,María López,maría23@correo.com,Lámpara LED,Hogar,1.0,329,Guadalajara
+657,2024-04-08,María López,maría5@correo.com,Jeans,Moda,4.0,699,CDMX
+20,2024-12-04,carlos ramírez,carlos16@correo.com,Teclado mecánico,Electrónica,2.0,"$1,299.00",MONTERREY
+1078,13/08/2024,Jorge Flores,jorge25@correo.com,Sudadera,Moda,2.0,$599.00,Guadalajara
+530,2024-05-20,laura gómez,laura7@correo.com,Sudadera,Moda,2.0,599,puebla
+465,25/08/2024,LUIS PÉREZ,luis24@correo.com,Lámpara LED,Hogar,4.0,$329.00,cdmx
+688,2024-07-02,  María López,maría18@correo.com,Sudadera,Moda,1.0,$599.00,Ciudad de Mexico
+936,2024-04-07,DIEGO RIVERA,diego5@correo.com,Sudadera,Moda,1.0,$599.00,MONTERREY
+686,02/06/2024,laura gómez,laura15@correo.com,Audífonos Bluetooth,Electrónica,2.0,$799.00,Puebla
+212,2024-10-14,laura gómez,laura11@correo.com,Jeans,Moda,1.0,$699.00,puebla
+523,2024-07-29,Jorge Flores,jorge8@correo.com,Cafetera,Hogar,2.0,"$1,099.00",Guadalajara
+582,23/12/2024,LUIS PÉREZ,luis21@correo.com,Lámpara LED,Hogar,1.0,$329.00,Puebla
+1200,13/07/2024,SOFÍA TORRES,sofía23@correo.com,Jeans,Moda,2.0,$699.00,CDMX
+797,2024-11-29,DIEGO RIVERA,diego25@correo.com,Cafetera,Hogar,1.0,"$1,099.00",MONTERREY
+1096,2024-03-08,Jorge Flores,jorge14@correo.com,Teclado mecánico,Electrónica,1.0,"$1,299.00",MONTERREY
+788,30/08/2024,Jorge Flores,jorge12@correo.com,Cafetera,Hogar,3.0,"$1,099.00",Monterrey
+52,02/01/2024,laura gómez,laura10@correo.com,Cafetera,Hogar,2.0,"$1,099.00",CDMX
+1249,2024-05-13,SOFÍA TORRES,sofía13@correo.com,Tapete de yoga,Deportes,2.0,349,guadalajara 
+607,2024-01-15,ana garcía,ana9@correo.com,Tapete de yoga,Deportes,1.0,$349.00,guadalajara 
+585,2024-12-04,Jorge Flores,jorge10@correo.com,Lámpara LED,Hogar,1.0,329,puebla
+59,2024-03-12,María López,maría11@correo.com,Jeans,Moda,1.0,$699.00,CDMX
+744,2024-09-19,carlos ramírez,carlos7@correo.com,Cafetera,Hogar,1.0,1099,Monterrey
+382,2024-03-11,Jorge Flores,jorge12@correo.com,Cafetera,Hogar,3.0,"$1,099.00",guadalajara 
+611,2024-01-09,carlos ramírez,CARLOS4@CORREO.COM,Cafetera,Hogar,1.0,1099,Guadalajara
+49,2024-12-11,SOFÍA TORRES,sofía15@correo.com,Lámpara LED,Hogar,4.0,329,cdmx
+1086,2024-12-15,laura gómez,laura19@correo.com,Tapete de yoga,Deportes,4.0,349,guadalajara 
+985,19/08/2024,LUIS PÉREZ,luis28@correo.com,Lámpara LED,Hogar,1.0,$329.00,MONTERREY
+43,2024-09-10,María López,maría2@correo.com,Mancuernas 5kg,Deportes,3.0,499,puebla
+1320,2024-03-04,LUIS PÉREZ,luis11@correo.com,Audífonos Bluetooth,Electrónica,2.0,799,Guadalajara
+917,15/12/2024,María López,maría1@correo.com,Sudadera,Moda,1.0,599,cdmx
+579,2024-11-24,LUIS PÉREZ,luis30@correo.com,Jeans,Moda,1.0,699,Puebla
+1101,2024-09-29,DIEGO RIVERA,diego12@correo.com,Lámpara LED,Hogar,2.0,329,Guadalajara
+877,2024-10-31,SOFÍA TORRES,sofía26@correo.com,Sudadera,Moda,3.0,599,Guadalajara
+127,2024-08-25,laura gómez,laura23@correo.com,Jeans,Moda,3.0,$699.00,MONTERREY
+425,11/06/2024,Jorge Flores,jorge10@correo.com,Lámpara LED,Hogar,1.0,$329.00,CDMX
+810,2024-01-06,laura gómez,laura6@correo.com,Cafetera,Hogar,1.0,"$1,099.00",Puebla
+603,08/09/2024,LUIS PÉREZ,luis23@correo.com,Audífonos Bluetooth,Electrónica,4.0,$799.00,Monterrey
+1001,2024-02-15,carlos ramírez,carlos12@correo.com,Jeans,Moda,1.0,$699.00,puebla
+1171,29/08/2024,SOFÍA TORRES,sofía19@correo.com,Mancuernas 5kg,Deportes,3.0,$499.00,cdmx
+313,2024-08-24,  LUIS PÉREZ,luis14@correo.com,Jeans,Moda,1.0,699,Ciudad de Mexico
+778,01/07/2024,DIEGO RIVERA,diego29@correo.com,Mancuernas 5kg,Deportes,2.0,$499.00,Puebla
+1221,2024-06-13,  carlos ramírez,carlos16@correo.com,Sudadera,Moda,1.0,599,puebla
+1007,25/02/2024,carlos ramírez,carlos13@correo.com,Jeans,Moda,1.0,$699.00,Guadalajara
+1462,26/11/2024,carlos ramírez,carlos27@correo.com,Jeans,Moda,1.0,$699.00,guadalajara 
+302,2024-09-29,Jorge Flores,jorge2@correo.com,Audífonos Bluetooth,Electrónica,4.0,$799.00,Puebla
+1110,23/06/2024,DIEGO RIVERA,diego2@correo.com,Lámpara LED,Hogar,2.0,$329.00,Puebla
+120,22/10/2024,  carlos ramírez,carlos23@correo.com,Tapete de yoga,Deportes,1.0,349,puebla
+288,2024-07-14,laura gómez,laura4@correo.com,Mancuernas 5kg,Deportes,3.0,$499.00,puebla
+1319,31/01/2024,María López,maría19@correo.com,Jeans,Moda,1.0,699,CDMX
+1391,11/12/2024,carlos ramírez,carlos18@correo.com,Jeans,Moda,3.0,699,CDMX
+563,30/08/2024,DIEGO RIVERA,diego13@correo.com,Audífonos Bluetooth,Electrónica,3.0,799,puebla
+1053,2024-10-11,María López,maría8@correo.com,Jeans,Moda,1.0,$699.00,CDMX
+340,2024-02-09,laura gómez,laura17@correo.com,Jeans,Moda,4.0,$699.00,CDMX
+1266,2024-04-13,LUIS PÉREZ,luis19@correo.com,Teclado mecánico,Electrónica,1.0,"$1,299.00",MONTERREY
+31,2024-01-10,ana garcía,ana13@correo.com,Mancuernas 5kg,Deportes,2.0,499,Guadalajara
+415,2024-06-15,carlos ramírez,CARLOS15@CORREO.COM,Audífonos Bluetooth,Electrónica,1.0,799,Monterrey
+711,2024-11-11,María López,maría13@correo.com,Mancuernas 5kg,Deportes,4.0,$499.00,cdmx
+202,2024-09-06,Jorge Flores,jorge23@correo.com,Jeans,Moda,4.0,$699.00,cdmx
+872,2024-09-14,SOFÍA TORRES,sofía3@correo.com,Jeans,Moda,1.0,$699.00,MONTERREY
+728,2024-08-05,Jorge Flores,jorge29@correo.com,Jeans,Moda,,699,cdmx
+65,25/09/2024,SOFÍA TORRES,sofía8@correo.com,Tapete de yoga,Deportes,-1.0,349,Monterrey
+708,2024-04-02,DIEGO RIVERA,diego1@correo.com,Jeans,Moda,1.0,$699.00,Puebla
+878,2024-04-22,María López,maría21@correo.com,Audífonos Bluetooth,Electrónica,1.0,799,cdmx
+179,2024-01-08,María López,maría28@correo.com,Teclado mecánico,Electrónica,1.0,1299,Ciudad de Mexico
+841,2024-01-02,SOFÍA TORRES,sofía12@correo.com,Mancuernas 5kg,Deportes,1.0,499,Guadalajara
+229,18/11/2024,María López,maría22@correo.com,Mancuernas 5kg,Deportes,2.0,499,Guadalajara
+1265,2024-02-07,SOFÍA TORRES,sofía13@correo.com,Mancuernas 5kg,Deportes,1.0,499,puebla
+81,2024-06-16,carlos ramírez,carlos17@correo.com,Lámpara LED,Hogar,3.0,329,cdmx
+510,2024-10-04,María López,maría9@correo.com,Lámpara LED,Hogar,2.0,329,puebla
+339,2024-11-14,María López,maría25@correo.com,Lámpara LED,Hogar,1.0,329,puebla
+499,05/03/2024,  carlos ramírez,CARLOS7@CORREO.COM,Mancuernas 5kg,Deportes,3.0,$499.00,Guadalajara
+361,2024-03-27,carlos ramírez,carlos23@correo.com,Sudadera,Moda,3.0,599,Puebla
+1130,2024-02-17,laura gómez,laura30@correo.com,Mancuernas 5kg,Deportes,4.0,$499.00,CDMX
+375,07/01/2024,LUIS PÉREZ,luis6@correo.com,Tapete de yoga,Deportes,2.0,349,MONTERREY
+1080,07/07/2024,carlos ramírez,carlos13@correo.com,Tapete de yoga,Deportes,1.0,$349.00,guadalajara 
+328,2024-06-20,DIEGO RIVERA,diego14@correo.com,Tapete de yoga,Deportes,4.0,$349.00,MONTERREY
+1239,25/01/2024,  carlos ramírez,carlos12@correo.com,Sudadera,Moda,1.0,$599.00,cdmx
+285,2024-12-30,SOFÍA TORRES,sofía20@correo.com,Mancuernas 5kg,Deportes,4.0,499,Guadalajara
+1294,2024-01-04,  carlos ramírez,carlos4@correo.com,Tapete de yoga,Deportes,2.0,349,Monterrey
+944,29/01/2024,  laura gómez,laura26@correo.com,Cafetera,Hogar,2.0,1099,puebla
+704,2024-05-04,carlos ramírez,carlos23@correo.com,Sudadera,Moda,2.0,599,CDMX
+401,2024-08-31,  María López,maría15@correo.com,Sudadera,Moda,4.0,599,Guadalajara
+210,04/01/2024,SOFÍA TORRES,sofía14@correo.com,Mancuernas 5kg,Deportes,2.0,$499.00,Guadalajara
+881,2024-12-26,DIEGO RIVERA,diego5@correo.com,Jeans,Moda,2.0,699,cdmx
+1158,2024-08-25,ana garcía,ana12@correo.com,Jeans,Moda,2.0,699,Puebla
+98,2024-11-10,María López,maría9@correo.com,Mancuernas 5kg,Deportes,2.0,$499.00,Monterrey
+284,30/08/2024,Jorge Flores,jorge19@correo.com,Audífonos Bluetooth,Electrónica,2.0,799,MONTERREY
+232,2024-11-26,carlos ramírez,carlos26@correo.com,Teclado mecánico,Electrónica,1.0,"$1,299.00",guadalajara 
+632,2024-03-10,DIEGO RIVERA,DIEGO6@CORREO.COM,Sudadera,Moda,4.0,599,CDMX
+1458,08/10/2024,Jorge Flores,jorge21@correo.com,Teclado mecánico,Electrónica,1.0,"$1,299.00",guadalajara 
+1372,17/09/2024,DIEGO RIVERA,diego28@correo.com,Mancuernas 5kg,Deportes,1.0,499,Puebla
+1092,2024-02-16,SOFÍA TORRES,sofía28@correo.com,Mancuernas 5kg,Deportes,1.0,$499.00,Ciudad de Mexico
+1235,2024-07-29,María López,maría21@correo.com,Cafetera,Hogar,1.0,"$1,099.00",Ciudad de Mexico
+884,2024-07-25,LUIS PÉREZ,luis29@correo.com,Tapete de yoga,Deportes,4.0,349,guadalajara 
+1137,2024-08-20,LUIS PÉREZ,luis25@correo.com,Audífonos Bluetooth,Electrónica,2.0,$799.00,Puebla
+1260,2024-02-28,DIEGO RIVERA,diego27@correo.com,Lámpara LED,Hogar,3.0,$329.00,Ciudad de Mexico
+1071,2024-11-20,laura gómez,laura2@correo.com,Cafetera,Hogar,3.0,"$1,099.00",Guadalajara
+911,2024-01-24,Jorge Flores,jorge20@correo.com,Tapete de yoga,Deportes,2.0,$349.00,guadalajara 
+676,2024-10-03,Jorge Flores,JORGE21@CORREO.COM,Lámpara LED,Hogar,2.0,$329.00,Guadalajara
+643,05/03/2024,Jorge Flores,JORGE21@CORREO.COM,Jeans,Moda,3.0,699,CDMX
+362,02/02/2024,carlos ramírez,carlos1@correo.com,Jeans,Moda,4.0,$699.00,CDMX
+1369,2024-06-15,laura gómez,laura24@correo.com,Cafetera,Hogar,1.0,"$1,099.00",puebla
+594,2024-09-30,carlos ramírez,carlos10@correo.com,Tapete de yoga,Deportes,1.0,$349.00,Ciudad de Mexico
+1387,02/03/2024,DIEGO RIVERA,diego29@correo.com,Audífonos Bluetooth,Electrónica,1.0,$799.00,Guadalajara
+336,2024-06-14,  ana garcía,ana26@correo.com,Tapete de yoga,Deportes,1.0,349,guadalajara 
+133,2024-11-10,SOFÍA TORRES,sofía13@correo.com,Teclado mecánico,Electrónica,1.0,1299,Monterrey
+922,2024-08-21,ana garcía,ana5@correo.com,Teclado mecánico,Electrónica,4.0,"$1,299.00",puebla
+354,2024-02-02,SOFÍA TORRES,sofía18@correo.com,Audífonos Bluetooth,Electrónica,1.0,$799.00,cdmx
+73,26/01/2024,DIEGO RIVERA,diego7@correo.com,Teclado mecánico,Electrónica,3.0,"$1,299.00",MONTERREY
+575,2024-02-29,carlos ramírez,carlos19@correo.com,Sudadera,Moda,3.0,$599.00,Ciudad de Mexico
+144,2024-09-18,María López,maría2@correo.com,Teclado mecánico,Electrónica,2.0,"$1,299.00",Monterrey
+926,26/11/2024,SOFÍA TORRES,sofía8@correo.com,Sudadera,Moda,2.0,$599.00,guadalajara 
+784,21/06/2024,carlos ramírez,carlos19@correo.com,Audífonos Bluetooth,Electrónica,3.0,799,puebla
+1021,2024-12-24,ana garcía,ana11@correo.com,Cafetera,Hogar,1.0,"$1,099.00",cdmx
+488,23/03/2024,ana garcía,ana5@correo.com,Tapete de yoga,Deportes,3.0,$349.00,guadalajara 
+381,2024-11-29,ana garcía,ana3@correo.com,Tapete de yoga,Deportes,1.0,$349.00,Monterrey
+1429,31/01/2024,Jorge Flores,jorge21@correo.com,Sudadera,Moda,4.0,599,puebla
+290,04/01/2024,carlos ramírez,carlos20@correo.com,Cafetera,Hogar,1.0,"$1,099.00",CDMX
+315,2024-03-19,LUIS PÉREZ,luis11@correo.com,Teclado mecánico,Electrónica,1.0,"$1,299.00",Guadalajara
+1273,15/02/2024,Jorge Flores,jorge23@correo.com,Sudadera,Moda,4.0,$599.00,guadalajara 
+825,23/06/2024,  laura gómez,laura9@correo.com,Tapete de yoga,Deportes,2.0,$349.00,MONTERREY
+1285,2024-09-27,carlos ramírez,carlos4@correo.com,Cafetera,Hogar,2.0,1099,Ciudad de Mexico
+730,07/03/2024,María López,maría12@correo.com,Cafetera,Hogar,2.0,1099,puebla
+76,31/08/2024,laura gómez,laura26@correo.com,Teclado mecánico,Electrónica,2.0,"$1,299.00",CDMX
+335,,laura gómez,laura21@correo.com,Lámpara LED,Hogar,3.0,$329.00,Monterrey
+209,22/04/2024,ana garcía,ana15@correo.com,Audífonos Bluetooth,Electrónica,1.0,$799.00,Ciudad de Mexico
+1478,27/10/2024,ana garcía,ana24@correo.com,Cafetera,Hogar,1.0,"$1,099.00",MONTERREY
+408,2024-09-24,DIEGO RIVERA,diego28@correo.com,Teclado mecánico,Electrónica,1.0,"$1,299.00",cdmx
+1361,03/07/2024,  SOFÍA TORRES,sofía13@correo.com,Sudadera,Moda,1.0,$599.00,MONTERREY
+1267,2024-05-12,SOFÍA TORRES,sofía24@correo.com,Audífonos Bluetooth,Electrónica,1.0,$799.00,Monterrey
+1205,2024-05-31,LUIS PÉREZ,luis30@correo.com,Mancuernas 5kg,Deportes,4.0,499,Guadalajara
+1470,06/01/2024,  Jorge Flores,jorge28@correo.com,Mancuernas 5kg,Deportes,1.0,499,Guadalajara
+155,07/07/2024,DIEGO RIVERA,diego22@correo.com,Mancuernas 5kg,Deportes,4.0,499,MONTERREY
+671,2024-02-12,María López,maría11@correo.com,Audífonos Bluetooth,Electrónica,2.0,$799.00,Ciudad de Mexico
+176,2024-04-05,laura gómez,laura7@correo.com,Tapete de yoga,Deportes,1.0,$349.00,Ciudad de Mexico
+8,25/05/2024,  Jorge Flores,jorge1@correo.com,Sudadera,Moda,1.0,$599.00,guadalajara 
+1194,21/10/2024,  ana garcía,ana20@correo.com,Tapete de yoga,Deportes,4.0,349,guadalajara 
+1379,13/03/2024,laura gómez,laura25@correo.com,Sudadera,Moda,2.0,$599.00,CDMX
+1475,30/10/2024,DIEGO RIVERA,diego2@correo.com,Tapete de yoga,Deportes,3.0,$349.00,Guadalajara
+153,05/04/2024,María López,maría24@correo.com,Sudadera,Moda,1.0,599,guadalajara 
+586,2024-09-29,María López,maría22@correo.com,Jeans,Moda,1.0,699,guadalajara 
+251,2024-02-08,laura gómez,laura27@correo.com,Audífonos Bluetooth,Electrónica,1.0,$799.00,puebla
+1176,26/12/2024,LUIS PÉREZ,luis8@correo.com,Cafetera,Hogar,1.0,1099,cdmx
+449,2024-06-19,laura gómez,laura1@correo.com,Tapete de yoga,Deportes,1.0,349,Guadalajara
+239,2024-10-04,María López,maría13@correo.com,Teclado mecánico,Electrónica,2.0,1299,Monterrey
+360,29/10/2024,DIEGO RIVERA,diego15@correo.com,Teclado mecánico,Electrónica,3.0,1299,CDMX
+79,2024-04-16,DIEGO RIVERA,diego6@correo.com,Teclado mecánico,Electrónica,2.0,1299,puebla
+228,,DIEGO RIVERA,diego5@correo.com,Sudadera,Moda,1.0,$599.00,Guadalajara
+1443,22/02/2024,DIEGO RIVERA,diego25@correo.com,Audífonos Bluetooth,Electrónica,1.0,$799.00,Ciudad de Mexico
+649,21/11/2024,DIEGO RIVERA,diego28@correo.com,Cafetera,Hogar,1.0,1099,Monterrey
+117,13/06/2024,DIEGO RIVERA,diego28@correo.com,Mancuernas 5kg,Deportes,3.0,$499.00,cdmx
+324,16/07/2024,  SOFÍA TORRES,sofía24@correo.com,Jeans,Moda,2.0,699,guadalajara 
+147,2024-01-21,laura gómez,laura18@correo.com,Teclado mecánico,Electrónica,2.0,"$1,299.00",Puebla
+440,07/09/2024,LUIS PÉREZ,luis28@correo.com,Audífonos Bluetooth,Electrónica,4.0,$799.00,Ciudad de Mexico
+1467,2024-09-06,carlos ramírez,CARLOS24@CORREO.COM,Jeans,Moda,1.0,$699.00,Guadalajara
+897,2024-01-29,ana garcía,ana8@correo.com,Cafetera,Hogar,2.0,"$1,099.00",Ciudad de Mexico
+174,2024-05-26,Jorge Flores,jorge14@correo.com,Sudadera,Moda,1.0,$599.00,Ciudad de Mexico
+1103,08/01/2024,carlos ramírez,carlos15@correo.com,Audífonos Bluetooth,Electrónica,1.0,799,guadalajara 
+1461,2024-11-29,ana garcía,ana7@correo.com,Audífonos Bluetooth,Electrónica,1.0,$799.00,puebla
+47,2024-04-15,DIEGO RIVERA,diego16@correo.com,Lámpara LED,Hogar,1.0,329,Guadalajara
+707,2024-07-01,carlos ramírez,carlos3@correo.com,Jeans,Moda,4.0,699,MONTERREY
+1313,16/05/2024,SOFÍA TORRES,sofía14@correo.com,Cafetera,Hogar,4.0,"$1,099.00",MONTERREY
+808,22/07/2024,carlos ramírez,carlos8@correo.com,Tapete de yoga,Deportes,1.0,349,cdmx
+148,13/09/2024,María López,maría21@correo.com,Audífonos Bluetooth,Electrónica,3.0,799,Puebla
+415,2024-06-15,carlos ramírez,CARLOS15@CORREO.COM,Audífonos Bluetooth,Electrónica,1.0,799,Monterrey
+154,,LUIS PÉREZ,luis13@correo.com,Audífonos Bluetooth,Electrónica,3.0,799,CDMX
+668,2024-10-19,DIEGO RIVERA,diego1@correo.com,Mancuernas 5kg,Deportes,0.0,499,CDMX
+690,2024-03-17,laura gómez,laura16@correo.com,Tapete de yoga,Deportes,0.0,349,Guadalajara
+428,12/06/2024,ana garcía,ana26@correo.com,Cafetera,Hogar,2.0,1099,Puebla
+165,2024-06-22,LUIS PÉREZ,luis1@correo.com,Audífonos Bluetooth,Electrónica,2.0,799,cdmx
+689,15/08/2024,SOFÍA TORRES,sofía17@correo.com,Sudadera,Moda,2.0,$599.00,Monterrey
+748,2024-08-31,LUIS PÉREZ,luis19@correo.com,Lámpara LED,Hogar,1.0,$329.00,Puebla
+988,21/07/2024,carlos ramírez,carlos1@correo.com,Jeans,Moda,2.0,699,Monterrey
+1112,2024-12-26,LUIS PÉREZ,luis1@correo.com,Jeans,Moda,4.0,699,puebla
+587,2024-02-04,laura gómez,laura8@correo.com,Mancuernas 5kg,Deportes,1.0,$499.00,guadalajara 
+769,17/01/2024,DIEGO RIVERA,diego13@correo.com,Lámpara LED,Hogar,4.0,329,Ciudad de Mexico
+1303,05/07/2024,ana garcía,ana20@correo.com,Sudadera,Moda,1.0,$599.00,puebla
+387,31/01/2024,carlos ramírez,carlos17@correo.com,Teclado mecánico,Electrónica,4.0,"$1,299.00",Puebla
+236,13/03/2024,DIEGO RIVERA,diego21@correo.com,Teclado mecánico,Electrónica,1.0,1299,Guadalajara
+123,2024-10-24,DIEGO RIVERA,diego22@correo.com,Mancuernas 5kg,Deportes,1.0,$499.00,Guadalajara
+96,2024-09-18,laura gómez,laura21@correo.com,Mancuernas 5kg,Deportes,0.0,499,cdmx
+211,2024-06-07,ana garcía,ana26@correo.com,Jeans,Moda,1.0,$699.00,guadalajara 
+46,2024-05-15,  LUIS PÉREZ,luis22@correo.com,Sudadera,Moda,3.0,$599.00,guadalajara 
+493,19/08/2024,DIEGO RIVERA,diego12@correo.com,Lámpara LED,Hogar,1.0,$329.00,MONTERREY
+1485,2024-12-20,ana garcía,ana28@correo.com,Teclado mecánico,Electrónica,1.0,"$1,299.00",guadalajara 
+613,01/03/2024,LUIS PÉREZ,luis24@correo.com,Mancuernas 5kg,Deportes,1.0,499,puebla
+163,09/07/2024,  María López,maría11@correo.com,Teclado mecánico,Electrónica,1.0,1299,Guadalajara
+383,2024-01-16,carlos ramírez,carlos25@correo.com,Jeans,Moda,1.0,699,CDMX
+890,2024-05-12,laura gómez,laura5@correo.com,Mancuernas 5kg,Deportes,1.0,499,Ciudad de Mexico
+1259,2024-05-10,Jorge Flores,jorge23@correo.com,Lámpara LED,Hogar,2.0,329,cdmx
+459,20/10/2024,  SOFÍA TORRES,sofía28@correo.com,Cafetera,Hogar,1.0,1099,MONTERREY
+627,2024-05-31,carlos ramírez,carlos10@correo.com,Teclado mecánico,Electrónica,4.0,1299,cdmx
+1366,29/10/2024,Jorge Flores,jorge27@correo.com,Mancuernas 5kg,Deportes,4.0,$499.00,cdmx
+1023,2024-02-13,laura gómez,laura19@correo.com,Lámpara LED,Hogar,2.0,$329.00,CDMX
+1174,29/12/2024,DIEGO RIVERA,diego25@correo.com,Audífonos Bluetooth,Electrónica,2.0,$799.00,puebla
+1371,11/09/2024,DIEGO RIVERA,diego18@correo.com,Teclado mecánico,Electrónica,1.0,1299,puebla
+854,2024-04-10,laura gómez,laura22@correo.com,Jeans,Moda,3.0,$699.00,MONTERREY
+191,2024-10-22,LUIS PÉREZ,luis24@correo.com,Jeans,Moda,4.0,699,MONTERREY
+842,2024-08-06,María López,maría27@correo.com,Lámpara LED,Hogar,4.0,$329.00,Monterrey
+823,2024-04-09,Jorge Flores,jorge12@correo.com,Tapete de yoga,Deportes,1.0,349,puebla
+887,2024-02-07,Jorge Flores,jorge23@correo.com,Mancuernas 5kg,Deportes,2.0,$499.00,CDMX
+1218,2024-12-22,Jorge Flores,JORGE15@CORREO.COM,Sudadera,Moda,4.0,$599.00,Puebla
+959,05/01/2024,María López,maría18@correo.com,Audífonos Bluetooth,Electrónica,1.0,799,Guadalajara
+964,2024-09-29,laura gómez,laura1@correo.com,Mancuernas 5kg,Deportes,4.0,499,cdmx
+256,23/06/2024,carlos ramírez,carlos12@correo.com,Tapete de yoga,Deportes,3.0,$349.00,Monterrey
+92,06/05/2024,carlos ramírez,carlos2@correo.com,Cafetera,Hogar,4.0,"$1,099.00",cdmx
+843,26/12/2024,laura gómez,LAURA6@CORREO.COM,Mancuernas 5kg,Deportes,2.0,499,CDMX
+935,20/12/2024,carlos ramírez,carlos23@correo.com,Teclado mecánico,Electrónica,1.0,1299,Monterrey
+1358,2024-01-02,  SOFÍA TORRES,sofía26@correo.com,Tapete de yoga,Deportes,,349,cdmx
+567,2024-05-06,Jorge Flores,jorge5@correo.com,Teclado mecánico,Electrónica,1.0,1299,Monterrey
+371,2024-12-27,Jorge Flores,jorge1@correo.com,Tapete de yoga,Deportes,1.0,$349.00,Puebla
+1445,2024-07-29,SOFÍA TORRES,sofía16@correo.com,Lámpara LED,Hogar,1.0,329,Puebla
+1304,2024-12-22,DIEGO RIVERA,diego15@correo.com,Audífonos Bluetooth,Electrónica,2.0,$799.00,guadalajara 
+597,,SOFÍA TORRES,sofía5@correo.com,Audífonos Bluetooth,Electrónica,1.0,$799.00,MONTERREY
+424,29/01/2024,Jorge Flores,jorge1@correo.com,Jeans,Moda,1.0,699,Monterrey
+348,18/11/2024,ana garcía,ana15@correo.com,Sudadera,Moda,2.0,$599.00,cdmx
+903,2024-09-22,  SOFÍA TORRES,sofía15@correo.com,Tapete de yoga,Deportes,3.0,349,MONTERREY
+422,20/07/2024,María López,maría24@correo.com,Sudadera,Moda,2.0,599,Guadalajara
+633,2024-04-04,LUIS PÉREZ,luis17@correo.com,Audífonos Bluetooth,Electrónica,4.0,799,guadalajara 
+746,25/05/2024,laura gómez,laura30@correo.com,Audífonos Bluetooth,Electrónica,2.0,799,Ciudad de Mexico
+1155,2024-04-11,ana garcía,ana10@correo.com,Jeans,Moda,1.0,$699.00,puebla
+781,2024-09-17,LUIS PÉREZ,luis23@correo.com,Teclado mecánico,Electrónica,4.0,1299,Puebla
+870,18/06/2024,DIEGO RIVERA,diego28@correo.com,Teclado mecánico,Electrónica,1.0,"$1,299.00",Ciudad de Mexico
+1436,2024-04-17,ana garcía,ana28@correo.com,Audífonos Bluetooth,Electrónica,2.0,799,MONTERREY
+1207,2024-12-02,María López,maría29@correo.com,Tapete de yoga,Deportes,1.0,$349.00,cdmx
+297,,DIEGO RIVERA,diego3@correo.com,Lámpara LED,Hogar,1.0,$329.00,Monterrey
+675,2024-05-02,Jorge Flores,jorge21@correo.com,Jeans,Moda,1.0,699,guadalajara 
+116,2024-02-21,carlos ramírez,carlos10@correo.com,Sudadera,Moda,2.0,$599.00,CDMX
+1494,2024-02-14,carlos ramírez,carlos13@correo.com,Tapete de yoga,Deportes,1.0,349,Monterrey
+812,2024-05-04,carlos ramírez,carlos27@correo.com,Sudadera,Moda,2.0,$599.00,puebla
+469,2024-08-28,Jorge Flores,jorge4@correo.com,Sudadera,Moda,4.0,$599.00,cdmx
+1420,17/12/2024,carlos ramírez,carlos4@correo.com,Audífonos Bluetooth,Electrónica,3.0,$799.00,Guadalajara
+451,2024-07-16,María López,maría20@correo.com,Sudadera,Moda,1.0,$599.00,CDMX
+540,2024-03-11,DIEGO RIVERA,diego9@correo.com,Teclado mecánico,Electrónica,1.0,"$1,299.00",cdmx
+1140,01/05/2024,María López,maría12@correo.com,Lámpara LED,Hogar,3.0,$329.00,Monterrey
+1209,2024-11-19,ana garcía,ana20@correo.com,Lámpara LED,Hogar,2.0,$329.00,cdmx
+731,2024-06-22,carlos ramírez,carlos10@correo.com,Cafetera,Hogar,2.0,"$1,099.00",cdmx
+515,22/03/2024,SOFÍA TORRES,sofía30@correo.com,Audífonos Bluetooth,Electrónica,1.0,799,guadalajara 
+483,2024-09-18,  carlos ramírez,carlos14@correo.com,Lámpara LED,Hogar,2.0,329,Guadalajara
+822,10/06/2024,ana garcía,ana2@correo.com,Audífonos Bluetooth,Electrónica,1.0,799,CDMX
+882,2024-11-19,laura gómez,laura20@correo.com,Cafetera,Hogar,2.0,1099,Guadalajara
+948,2024-11-04,laura gómez,laura29@correo.com,Cafetera,Hogar,1.0,"$1,099.00",puebla
+388,2024-03-08,Jorge Flores,jorge4@correo.com,Sudadera,Moda,3.0,$599.00,Puebla
+203,2024-09-19,SOFÍA TORRES,sofía23@correo.com,Tapete de yoga,Deportes,2.0,$349.00,guadalajara 
+503,28/01/2024,María López,maría25@correo.com,Audífonos Bluetooth,Electrónica,2.0,$799.00,cdmx
+893,29/06/2024,SOFÍA TORRES,sofía25@correo.com,Jeans,Moda,2.0,$699.00,cdmx
+1197,01/03/2024,ana garcía,ana9@correo.com,Cafetera,Hogar,1.0,"$1,099.00",CDMX
+1090,03/02/2024,carlos ramírez,carlos23@correo.com,Cafetera,Hogar,4.0,1099,Ciudad de Mexico
+110,31/05/2024,carlos ramírez,carlos3@correo.com,Tapete de yoga,Deportes,1.0,349,Guadalajara
+143,2024-08-06,  LUIS PÉREZ,luis6@correo.com,Mancuernas 5kg,Deportes,3.0,$499.00,Monterrey
+693,2024-04-13,carlos ramírez,carlos16@correo.com,Mancuernas 5kg,Deportes,2.0,499,Puebla
+1005,2024-07-16,LUIS PÉREZ,luis28@correo.com,Sudadera,Moda,3.0,599,Ciudad de Mexico
+159,20/05/2024,DIEGO RIVERA,diego12@correo.com,Cafetera,Hogar,2.0,1099,Guadalajara
+817,2024-07-04,LUIS PÉREZ,luis14@correo.com,Sudadera,Moda,1.0,$599.00,MONTERREY
+830,2024-02-29,SOFÍA TORRES,sofía30@correo.com,Jeans,Moda,3.0,$699.00,CDMX
+1213,2024-01-13,  laura gómez,laura23@correo.com,Audífonos Bluetooth,Electrónica,4.0,799,Monterrey
+738,29/04/2024,DIEGO RIVERA,diego5@correo.com,Lámpara LED,Hogar,3.0,$329.00,Puebla
+215,18/11/2024,DIEGO RIVERA,diego17@correo.com,Jeans,Moda,4.0,$699.00,guadalajara 
+574,2024-04-16,  LUIS PÉREZ,luis30@correo.com,Cafetera,Hogar,1.0,"$1,099.00",MONTERREY
+598,2024-02-14,SOFÍA TORRES,sofía12@correo.com,Tapete de yoga,Deportes,4.0,$349.00,guadalajara 
+1415,25/11/2024,ana garcía,ana14@correo.com,Jeans,Moda,2.0,$699.00,guadalajara 
+617,30/01/2024,carlos ramírez,carlos15@correo.com,Mancuernas 5kg,Deportes,3.0,499,cdmx
+331,2024-12-12,laura gómez,laura5@correo.com,Mancuernas 5kg,Deportes,1.0,$499.00,Puebla
+1401,08/06/2024,LUIS PÉREZ,luis14@correo.com,Tapete de yoga,Deportes,3.0,$349.00,Guadalajara
+1009,2024-03-05,  LUIS PÉREZ,luis16@correo.com,Mancuernas 5kg,Deportes,1.0,$499.00,Guadalajara
+1153,09/01/2024,  carlos ramírez,carlos30@correo.com,Teclado mecánico,Electrónica,3.0,"$1,299.00",Ciudad de Mexico
+429,2024-06-23,  LUIS PÉREZ,luis11@correo.com,Lámpara LED,Hogar,-1.0,$329.00,CDMX
+601,2024-04-06,LUIS PÉREZ,luis9@correo.com,Sudadera,Moda,2.0,599,cdmx
+821,13/01/2024,carlos ramírez,carlos23@correo.com,Sudadera,Moda,1.0,$599.00,Guadalajara
+751,29/05/2024,carlos ramírez,carlos2@correo.com,Jeans,Moda,1.0,$699.00,cdmx
+1120,12/08/2024,carlos ramírez,carlos22@correo.com,Lámpara LED,Hogar,1.0,329,CDMX
+1328,31/10/2024,SOFÍA TORRES,sofía21@correo.com,Lámpara LED,Hogar,1.0,$329.00,guadalajara 
+747,2024-07-18,LUIS PÉREZ,luis18@correo.com,Audífonos Bluetooth,Electrónica,2.0,$799.00,CDMX
+634,2024-03-30,laura gómez,laura6@correo.com,Mancuernas 5kg,Deportes,2.0,$499.00,Monterrey
+38,2024-06-24,María López,maría13@correo.com,Lámpara LED,Hogar,1.0,$329.00,guadalajara 
+448,2024-02-29,SOFÍA TORRES,sofía1@correo.com,Sudadera,Moda,2.0,599,CDMX
+1378,2024-04-04,María López,maría6@correo.com,Cafetera,Hogar,4.0,1099,guadalajara 
+1342,2024-07-30,SOFÍA TORRES,sofía20@correo.com,Jeans,Moda,3.0,$699.00,Ciudad de Mexico
+1297,2024-12-15,SOFÍA TORRES,sofía5@correo.com,Lámpara LED,Hogar,-1.0,329,Monterrey
+517,11/07/2024,carlos ramírez,carlos8@correo.com,Sudadera,Moda,3.0,599,guadalajara 
+564,2024-10-17,ana garcía,ana14@correo.com,Lámpara LED,Hogar,2.0,329,Puebla
+1412,07/01/2024,ana garcía,ana26@correo.com,Tapete de yoga,Deportes,3.0,$349.00,Guadalajara
+273,2024-06-02,DIEGO RIVERA,diego28@correo.com,Cafetera,Hogar,1.0,1099,Guadalajara
+1367,04/04/2024,DIEGO RIVERA,diego11@correo.com,Cafetera,Hogar,1.0,1099,guadalajara 
+140,08/11/2024,LUIS PÉREZ,luis22@correo.com,Cafetera,Hogar,2.0,1099,Guadalajara
+1193,2024-12-01,María López,maría20@correo.com,Lámpara LED,Hogar,1.0,329,guadalajara 
+612,03/06/2024,María López,maría18@correo.com,Jeans,Moda,2.0,$699.00,Guadalajara
+1473,16/09/2024,DIEGO RIVERA,DIEGO6@CORREO.COM,Teclado mecánico,Electrónica,2.0,"$1,299.00",Guadalajara
+432,03/12/2024,  ana garcía,ana15@correo.com,Mancuernas 5kg,Deportes,0.0,$499.00,puebla
+885,2024-06-26,carlos ramírez,carlos28@correo.com,Mancuernas 5kg,Deportes,3.0,$499.00,Puebla
+806,2024-02-10,ana garcía,ana25@correo.com,Cafetera,Hogar,1.0,"$1,099.00",CDMX
+1138,2024-05-30,Jorge Flores,jorge9@correo.com,Cafetera,Hogar,2.0,1099,cdmx
+992,2024-08-25,SOFÍA TORRES,sofía8@correo.com,Lámpara LED,Hogar,2.0,$329.00,MONTERREY
+847,2024-09-22,carlos ramírez,carlos12@correo.com,Tapete de yoga,Deportes,3.0,$349.00,Guadalajara
+1406,2024-08-01,Jorge Flores,jorge11@correo.com,Lámpara LED,Hogar,1.0,329,Puebla
+783,05/08/2024,SOFÍA TORRES,sofía22@correo.com,Teclado mecánico,Electrónica,2.0,"$1,299.00",Ciudad de Mexico
+1195,2024-11-10,ana garcía,ana15@correo.com,Sudadera,Moda,1.0,$599.00,guadalajara 
+898,16/05/2024,  carlos ramírez,carlos14@correo.com,Teclado mecánico,Electrónica,1.0,"$1,299.00",Guadalajara
+1252,2024-02-14,Jorge Flores,jorge6@correo.com,Tapete de yoga,Deportes,1.0,$349.00,Monterrey
+1220,2024-04-28,  DIEGO RIVERA,diego16@correo.com,Tapete de yoga,Deportes,1.0,$349.00,cdmx
+129,2024-11-24,SOFÍA TORRES,sofía21@correo.com,Cafetera,Hogar,2.0,"$1,099.00",Ciudad de Mexico
+9,2024-05-06,DIEGO RIVERA,diego3@correo.com,Cafetera,Hogar,2.0,1099,puebla
+312,17/06/2024,SOFÍA TORRES,sofía26@correo.com,Lámpara LED,Hogar,2.0,329,Ciudad de Mexico
+1245,15/01/2024,SOFÍA TORRES,sofía24@correo.com,Tapete de yoga,Deportes,2.0,349,Guadalajara
+527,2024-02-14,ana garcía,ana10@correo.com,Tapete de yoga,Deportes,1.0,349,cdmx
+1102,2024-05-10,ana garcía,ana26@correo.com,Sudadera,Moda,1.0,599,Puebla
+713,2024-08-25,laura gómez,laura1@correo.com,Audífonos Bluetooth,Electrónica,1.0,$799.00,Monterrey
+207,2024-02-21,  DIEGO RIVERA,diego27@correo.com,Audífonos Bluetooth,Electrónica,2.0,$799.00,Monterrey
+1469,2024-06-23,carlos ramírez,carlos9@correo.com,Mancuernas 5kg,Deportes,1.0,$499.00,MONTERREY
+1410,2024-09-10,SOFÍA TORRES,sofía27@correo.com,Jeans,Moda,2.0,$699.00,puebla
+1364,27/06/2024,ana garcía,ana12@correo.com,Cafetera,Hogar,2.0,1099,puebla
+204,15/09/2024,ana garcía,ana21@correo.com,Lámpara LED,Hogar,1.0,329,CDMX
+55,2024-09-18,laura gómez,LAURA29@CORREO.COM,Jeans,Moda,4.0,699,puebla
+762,,LUIS PÉREZ,luis7@correo.com,Cafetera,Hogar,1.0,"$1,099.00",cdmx
+489,28/02/2024,carlos ramírez,carlos1@correo.com,Teclado mecánico,Electrónica,4.0,1299,Monterrey
+541,2024-06-05,LUIS PÉREZ,luis14@correo.com,Jeans,Moda,3.0,699,Puebla
+991,06/04/2024,carlos ramírez,carlos21@correo.com,Teclado mecánico,Electrónica,1.0,"$1,299.00",MONTERREY
+190,31/10/2024,SOFÍA TORRES,sofía3@correo.com,Audífonos Bluetooth,Electrónica,2.0,$799.00,guadalajara 
+109,20/06/2024,SOFÍA TORRES,sofía23@correo.com,Teclado mecánico,Electrónica,3.0,"$1,299.00",puebla
+538,05/12/2024,DIEGO RIVERA,diego23@correo.com,Sudadera,Moda,1.0,$599.00,CDMX
+522,29/05/2024,laura gómez,laura27@correo.com,Cafetera,Hogar,4.0,1099,cdmx
+638,2024-06-04,Jorge Flores,jorge29@correo.com,Mancuernas 5kg,Deportes,3.0,$499.00,puebla
+551,2024-07-13,laura gómez,LAURA26@CORREO.COM,Lámpara LED,Hogar,1.0,$329.00,Puebla
+23,2024-04-18,  carlos ramírez,carlos25@correo.com,Lámpara LED,Hogar,1.0,329,Monterrey
+377,2024-06-04,ana garcía,ana3@correo.com,Jeans,Moda,1.0,699,puebla
+989,2024-01-13,DIEGO RIVERA,diego30@correo.com,Jeans,Moda,1.0,$699.00,MONTERREY
+595,30/07/2024,María López,maría4@correo.com,Cafetera,Hogar,4.0,"$1,099.00",guadalajara 
+1375,2024-06-18,DIEGO RIVERA,diego3@correo.com,Tapete de yoga,Deportes,1.0,349,Ciudad de Mexico
+206,2024-10-10,María López,maría19@correo.com,Sudadera,Moda,2.0,$599.00,cdmx
+94,2024-04-01,DIEGO RIVERA,diego15@correo.com,Sudadera,Moda,4.0,599,Puebla
+225,27/06/2024,Jorge Flores,jorge23@correo.com,Teclado mecánico,Electrónica,3.0,1299,CDMX
+1215,21/09/2024,Jorge Flores,jorge7@correo.com,Tapete de yoga,Deportes,2.0,349,Ciudad de Mexico
+1243,2024-11-24,María López,maría3@correo.com,Lámpara LED,Hogar,2.0,329,Puebla
+905,2024-02-04,LUIS PÉREZ,luis16@correo.com,Mancuernas 5kg,Deportes,1.0,499,MONTERREY
+1157,2024-08-03,LUIS PÉREZ,luis24@correo.com,Sudadera,Moda,1.0,$599.00,Ciudad de Mexico
+441,2024-10-05,carlos ramírez,carlos7@correo.com,Lámpara LED,Hogar,4.0,329,Ciudad de Mexico
+589,2024-10-14,Jorge Flores,jorge22@correo.com,Jeans,Moda,1.0,$699.00,Guadalajara
+915,13/01/2024,DIEGO RIVERA,diego21@correo.com,Cafetera,Hogar,2.0,1099,Monterrey
+880,2024-03-25,  SOFÍA TORRES,sofía16@correo.com,Teclado mecánico,Electrónica,2.0,1299,Monterrey
+779,2024-05-24,LUIS PÉREZ,luis18@correo.com,Tapete de yoga,Deportes,1.0,$349.00,puebla
+93,2024-11-02,SOFÍA TORRES,sofía21@correo.com,Jeans,Moda,2.0,$699.00,puebla
+568,2024-09-27,LUIS PÉREZ,luis6@correo.com,Audífonos Bluetooth,Electrónica,1.0,799,cdmx
+1037,,ana garcía,ana12@correo.com,Sudadera,Moda,3.0,599,Ciudad de Mexico
+271,2024-04-26,laura gómez,laura22@correo.com,Audífonos Bluetooth,Electrónica,1.0,$799.00,Guadalajara
+1284,20/03/2024,  María López,maría13@correo.com,Sudadera,Moda,2.0,$599.00,Monterrey
+1098,2024-07-14,SOFÍA TORRES,sofía30@correo.com,Jeans,Moda,2.0,699,Puebla
+76,31/08/2024,laura gómez,laura26@correo.com,Teclado mecánico,Electrónica,2.0,"$1,299.00",CDMX
+1012,2024-06-27,SOFÍA TORRES,sofía28@correo.com,Tapete de yoga,Deportes,2.0,$349.00,Guadalajara
+655,01/04/2024,SOFÍA TORRES,sofía30@correo.com,Lámpara LED,Hogar,4.0,329,MONTERREY
+1175,2024-09-14,Jorge Flores,jorge24@correo.com,Teclado mecánico,Electrónica,1.0,"$1,299.00",Guadalajara
+103,2024-01-25,ana garcía,ana1@correo.com,Mancuernas 5kg,Deportes,2.0,$499.00,Guadalajara
+1210,04/04/2024,carlos ramírez,CARLOS10@CORREO.COM,Teclado mecánico,Electrónica,3.0,1299,Puebla
+561,2024-11-17,LUIS PÉREZ,luis16@correo.com,Jeans,Moda,2.0,$699.00,Puebla
+1382,2024-02-15,DIEGO RIVERA,diego23@correo.com,Tapete de yoga,Deportes,2.0,$349.00,cdmx
+1377,18/11/2024,Jorge Flores,jorge12@correo.com,Sudadera,Moda,3.0,599,CDMX
+1276,2024-07-16,LUIS PÉREZ,luis6@correo.com,Tapete de yoga,Deportes,2.0,$349.00,CDMX
+943,01/04/2024,carlos ramírez,CARLOS17@CORREO.COM,Jeans,Moda,2.0,$699.00,guadalajara 
+247,23/06/2024,ana garcía,ana27@correo.com,Mancuernas 5kg,Deportes,1.0,499,Puebla
+832,2024-03-24,SOFÍA TORRES,sofía25@correo.com,Mancuernas 5kg,Deportes,2.0,$499.00,Guadalajara
+1111,23/10/2024,laura gómez,laura8@correo.com,Lámpara LED,Hogar,4.0,329,puebla
+470,13/07/2024,María López,maría16@correo.com,Mancuernas 5kg,Deportes,1.0,499,CDMX
+809,2024-02-16,LUIS PÉREZ,luis20@correo.com,Audífonos Bluetooth,Electrónica,0.0,799,Monterrey
+1409,2024-08-24,LUIS PÉREZ,luis22@correo.com,Tapete de yoga,Deportes,1.0,349,guadalajara 
+1167,2024-09-30,Jorge Flores,jorge14@correo.com,Cafetera,Hogar,1.0,"$1,099.00",CDMX
+131,2024-02-24,María López,maría23@correo.com,Sudadera,Moda,1.0,$599.00,puebla
+1287,12/11/2024,LUIS PÉREZ,luis10@correo.com,Teclado mecánico,Electrónica,2.0,"$1,299.00",CDMX
+25,2024-11-07,María López,maría5@correo.com,Cafetera,Hogar,3.0,"$1,099.00",puebla
+584,2024-11-19,  laura gómez,laura11@correo.com,Jeans,Moda,1.0,699,Puebla
+392,2024-02-03,ana garcía,ana12@correo.com,Lámpara LED,Hogar,1.0,$329.00,Puebla
+753,2024-04-05,LUIS PÉREZ,luis25@correo.com,Sudadera,Moda,3.0,599,cdmx
+1219,2024-05-21,  carlos ramírez,carlos17@correo.com,Cafetera,Hogar,1.0,1099,MONTERREY
+1403,16/01/2024,laura gómez,laura10@correo.com,Audífonos Bluetooth,Electrónica,4.0,799,Ciudad de Mexico
+1482,03/09/2024,  SOFÍA TORRES,sofía11@correo.com,Sudadera,Moda,1.0,599,Puebla
+26,24/02/2024,carlos ramírez,CARLOS9@CORREO.COM,Sudadera,Moda,1.0,599,cdmx
+156,16/07/2024,SOFÍA TORRES,sofía26@correo.com,Sudadera,Moda,1.0,$599.00,Monterrey
+1464,2024-06-30,DIEGO RIVERA,DIEGO11@CORREO.COM,Cafetera,Hogar,1.0,"$1,099.00",Monterrey
+791,,ana garcía,ana18@correo.com,Lámpara LED,Hogar,1.0,$329.00,Ciudad de Mexico
+1355,2024-09-13,SOFÍA TORRES,sofía17@correo.com,Teclado mecánico,Electrónica,1.0,1299,Monterrey
+543,2024-06-23,SOFÍA TORRES,sofía24@correo.com,Sudadera,Moda,1.0,599,Guadalajara
+1275,02/07/2024,laura gómez,laura5@correo.com,Mancuernas 5kg,Deportes,3.0,499,Monterrey
+1189,2024-09-05,María López,maría13@correo.com,Jeans,Moda,2.0,699,Puebla
+703,2024-03-02,carlos ramírez,carlos9@correo.com,Teclado mecánico,Electrónica,2.0,1299,cdmx
+1149,2024-02-08,  LUIS PÉREZ,luis24@correo.com,Jeans,Moda,4.0,$699.00,Puebla
+710,2024-05-09,Jorge Flores,jorge8@correo.com,Mancuernas 5kg,Deportes,2.0,$499.00,guadalajara 
+446,13/12/2024,carlos ramírez,carlos11@correo.com,Mancuernas 5kg,Deportes,1.0,$499.00,cdmx
+852,10/03/2024,DIEGO RIVERA,diego26@correo.com,Tapete de yoga,Deportes,1.0,349,Ciudad de Mexico
+1381,15/05/2024,ana garcía,ana5@correo.com,Teclado mecánico,Electrónica,4.0,"$1,299.00",Puebla
+1062,2024-11-19,laura gómez,laura23@correo.com,Audífonos Bluetooth,Electrónica,3.0,799,MONTERREY
+180,,DIEGO RIVERA,diego17@correo.com,Mancuernas 5kg,Deportes,1.0,499,Monterrey
+945,2024-05-18,laura gómez,laura30@correo.com,Jeans,Moda,2.0,$699.00,CDMX
+1383,05/01/2024,laura gómez,laura26@correo.com,Jeans,Moda,2.0,699,Ciudad de Mexico
+1365,2024-04-05,María López,maría11@correo.com,Mancuernas 5kg,Deportes,1.0,499,CDMX
+11,2024-05-24,Jorge Flores,jorge20@correo.com,Tapete de yoga,Deportes,1.0,349,CDMX
+355,30/03/2024,ana garcía,ana26@correo.com,Audífonos Bluetooth,Electrónica,4.0,$799.00,Puebla
+68,29/05/2024,carlos ramírez,carlos16@correo.com,Audífonos Bluetooth,Electrónica,1.0,$799.00,guadalajara 
+1015,2024-05-06,carlos ramírez,carlos5@correo.com,Lámpara LED,Hogar,2.0,$329.00,Monterrey
+146,2024-07-25,Jorge Flores,jorge7@correo.com,Sudadera,Moda,4.0,$599.00,Ciudad de Mexico
+1113,2024-09-17,María López,maría15@correo.com,Jeans,Moda,3.0,$699.00,puebla
+416,2024-09-27,LUIS PÉREZ,luis20@correo.com,Sudadera,Moda,2.0,599,Puebla
+952,2024-01-16,ana garcía,ana12@correo.com,Tapete de yoga,Deportes,1.0,$349.00,CDMX
+507,06/07/2024,  Jorge Flores,jorge5@correo.com,Teclado mecánico,Electrónica,4.0,"$1,299.00",Monterrey
+301,2024-12-02,Jorge Flores,jorge30@correo.com,Sudadera,Moda,1.0,599,Monterrey
+524,2024-08-31,DIEGO RIVERA,diego27@correo.com,Cafetera,Hogar,4.0,"$1,099.00",cdmx
+1493,18/02/2024,ana garcía,ana10@correo.com,Tapete de yoga,Deportes,4.0,349,Puebla
+1156,18/03/2024,  María López,maría13@correo.com,Jeans,Moda,1.0,$699.00,Ciudad de Mexico
+438,,Jorge Flores,jorge29@correo.com,Sudadera,Moda,3.0,599,Ciudad de Mexico
+1191,2024-08-28,carlos ramírez,carlos20@correo.com,Sudadera,Moda,3.0,$599.00,Guadalajara
+848,21/04/2024,Jorge Flores,jorge26@correo.com,Cafetera,Hogar,2.0,"$1,099.00",Ciudad de Mexico
+895,14/03/2024,carlos ramírez,CARLOS27@CORREO.COM,Lámpara LED,Hogar,2.0,329,guadalajara 
+139,08/05/2024,carlos ramírez,carlos6@correo.com,Tapete de yoga,Deportes,1.0,$349.00,puebla
+1258,2024-01-12,ana garcía,ana8@correo.com,Teclado mecánico,Electrónica,2.0,1299,guadalajara 
+196,2024-08-31,María López,maría14@correo.com,Teclado mecánico,Electrónica,1.0,1299,MONTERREY
+1351,2024-06-24,María López,maría24@correo.com,Tapete de yoga,Deportes,1.0,$349.00,MONTERREY
+450,2024-01-30,LUIS PÉREZ,luis5@correo.com,Lámpara LED,Hogar,1.0,$329.00,CDMX
+982,2024-03-24,LUIS PÉREZ,luis30@correo.com,Lámpara LED,Hogar,2.0,$329.00,cdmx
+1225,02/04/2024,Jorge Flores,jorge13@correo.com,Teclado mecánico,Electrónica,2.0,1299,Guadalajara
+764,20/06/2024,Jorge Flores,jorge19@correo.com,Lámpara LED,Hogar,1.0,329,Guadalajara
+1035,02/09/2024,Jorge Flores,jorge25@correo.com,Cafetera,Hogar,1.0,1099,MONTERREY
+175,2024-05-30,DIEGO RIVERA,diego26@correo.com,Audífonos Bluetooth,Electrónica,2.0,$799.00,puebla
+223,27/02/2024,SOFÍA TORRES,SOFÍA29@CORREO.COM,Audífonos Bluetooth,Electrónica,4.0,799,cdmx
+255,12/04/2024,LUIS PÉREZ,luis12@correo.com,Teclado mecánico,Electrónica,4.0,1299,cdmx
+1405,2024-08-08,SOFÍA TORRES,sofía18@correo.com,Lámpara LED,Hogar,4.0,$329.00,Monterrey
+386,02/05/2024,LUIS PÉREZ,luis17@correo.com,Sudadera,Moda,3.0,599,MONTERREY
+981,2024-09-15,DIEGO RIVERA,diego16@correo.com,Mancuernas 5kg,Deportes,1.0,499,guadalajara 
+1451,2024-01-02,Jorge Flores,jorge5@correo.com,Lámpara LED,Hogar,2.0,329,cdmx
+800,2024-10-09,María López,maría26@correo.com,Cafetera,Hogar,2.0,"$1,099.00",guadalajara 
+1384,2024-02-18,ana garcía,ana8@correo.com,Teclado mecánico,Electrónica,3.0,"$1,299.00",MONTERREY
+35,17/05/2024,carlos ramírez,carlos4@correo.com,Jeans,Moda,1.0,$699.00,guadalajara 
+712,2024-09-21,DIEGO RIVERA,diego30@correo.com,Lámpara LED,Hogar,3.0,$329.00,guadalajara 
+846,14/12/2024,  LUIS PÉREZ,luis13@correo.com,Jeans,Moda,4.0,699,puebla
+266,27/04/2024,DIEGO RIVERA,DIEGO25@CORREO.COM,Mancuernas 5kg,Deportes,3.0,499,Puebla
+558,10/01/2024,LUIS PÉREZ,luis14@correo.com,Audífonos Bluetooth,Electrónica,1.0,799,guadalajara 
+90,2024-06-03,DIEGO RIVERA,diego11@correo.com,Lámpara LED,Hogar,3.0,329,Ciudad de Mexico
+814,2024-12-21,DIEGO RIVERA,diego22@correo.com,Mancuernas 5kg,Deportes,1.0,499,MONTERREY
+1180,06/10/2024,carlos ramírez,carlos1@correo.com,Tapete de yoga,Deportes,2.0,$349.00,Puebla
+756,2024-12-27,DIEGO RIVERA,DIEGO25@CORREO.COM,Jeans,Moda,1.0,699,Guadalajara
+1,2024-03-18,LUIS PÉREZ,luis12@correo.com,Mancuernas 5kg,Deportes,2.0,$499.00,Guadalajara
+1082,28/04/2024,  laura gómez,laura23@correo.com,Tapete de yoga,Deportes,1.0,349,Puebla
+614,16/12/2024,ana garcía,ana16@correo.com,Cafetera,Hogar,2.0,"$1,099.00",MONTERREY
+6,2024-09-19,María López,maría30@correo.com,Teclado mecánico,Electrónica,1.0,"$1,299.00",Monterrey
+343,2024-06-21,María López,maría18@correo.com,Sudadera,Moda,2.0,599,Monterrey
+930,2024-04-21,ana garcía,ana24@correo.com,Mancuernas 5kg,Deportes,1.0,$499.00,MONTERREY
+102,2024-09-21,Jorge Flores,JORGE24@CORREO.COM,Tapete de yoga,Deportes,1.0,$349.00,MONTERREY
+775,2024-10-15,DIEGO RIVERA,DIEGO3@CORREO.COM,Sudadera,Moda,1.0,599,Ciudad de Mexico
+40,2024-05-17,Jorge Flores,jorge18@correo.com,Cafetera,Hogar,1.0,"$1,099.00",CDMX
+529,29/11/2024,SOFÍA TORRES,sofía14@correo.com,Jeans,Moda,4.0,$699.00,puebla
+666,13/06/2024,ana garcía,ana2@correo.com,Lámpara LED,Hogar,1.0,329,MONTERREY
+453,2024-08-10,DIEGO RIVERA,diego8@correo.com,Teclado mecánico,Electrónica,1.0,1299,Ciudad de Mexico
+661,2024-03-06,laura gómez,laura16@correo.com,Mancuernas 5kg,Deportes,2.0,499,Ciudad de Mexico
+125,16/06/2024,carlos ramírez,carlos11@correo.com,Lámpara LED,Hogar,1.0,329,cdmx
+178,2024-04-13,laura gómez,laura27@correo.com,Tapete de yoga,Deportes,1.0,$349.00,Puebla
+137,05/05/2024,DIEGO RIVERA,diego14@correo.com,Mancuernas 5kg,Deportes,1.0,$499.00,MONTERREY
+337,2024-12-14,SOFÍA TORRES,sofía13@correo.com,Cafetera,Hogar,1.0,"$1,099.00",Puebla
+119,27/05/2024,ana garcía,ana12@correo.com,Lámpara LED,Hogar,2.0,329,Monterrey
+1108,,María López,maría13@correo.com,Tapete de yoga,Deportes,1.0,$349.00,Monterrey
+1432,16/06/2024,LUIS PÉREZ,luis10@correo.com,Jeans,Moda,3.0,699,Monterrey
+506,2024-10-04,Jorge Flores,jorge28@correo.com,Tapete de yoga,Deportes,2.0,$349.00,Monterrey
+1291,08/05/2024,  carlos ramírez,carlos11@correo.com,Cafetera,Hogar,3.0,1099,Ciudad de Mexico
+618,05/04/2024,Jorge Flores,jorge4@correo.com,Lámpara LED,Hogar,4.0,329,Ciudad de Mexico
+1019,2024-03-09,LUIS PÉREZ,luis11@correo.com,Sudadera,Moda,2.0,$599.00,Guadalajara
+1352,2024-06-14,María López,maría4@correo.com,Lámpara LED,Hogar,2.0,$329.00,Ciudad de Mexico
+193,2024-10-26,María López,maría28@correo.com,Jeans,Moda,1.0,$699.00,Guadalajara
+1431,2024-02-04,María López,maría5@correo.com,Audífonos Bluetooth,Electrónica,1.0,$799.00,guadalajara 
+1339,06/10/2024,Jorge Flores,jorge7@correo.com,Mancuernas 5kg,Deportes,4.0,$499.00,Guadalajara
+939,26/04/2024,DIEGO RIVERA,diego14@correo.com,Mancuernas 5kg,Deportes,3.0,$499.00,puebla
+1072,2024-06-27,ana garcía,ana7@correo.com,Cafetera,Hogar,1.0,"$1,099.00",guadalajara 
+136,2024-08-28,SOFÍA TORRES,sofía23@correo.com,Cafetera,Hogar,1.0,1099,guadalajara 
+245,2024-04-08,  María López,maría12@correo.com,Cafetera,Hogar,1.0,"$1,099.00",Guadalajara
+461,14/08/2024,LUIS PÉREZ,luis24@correo.com,Jeans,Moda,1.0,$699.00,Guadalajara
+42,2024-01-12,LUIS PÉREZ,luis19@correo.com,Jeans,Moda,4.0,699,MONTERREY
+724,30/05/2024,carlos ramírez,CARLOS9@CORREO.COM,Tapete de yoga,Deportes,1.0,$349.00,guadalajara 
+974,2024-12-23,  laura gómez,laura11@correo.com,Sudadera,Moda,1.0,$599.00,Guadalajara
+637,2024-01-29,LUIS PÉREZ,luis12@correo.com,Mancuernas 5kg,Deportes,3.0,499,CDMX
+359,2024-06-14,DIEGO RIVERA,diego16@correo.com,Teclado mecánico,Electrónica,0.0,1299,cdmx
+916,10/09/2024,LUIS PÉREZ,luis27@correo.com,Mancuernas 5kg,Deportes,-1.0,$499.00,puebla
+298,2024-01-29,María López,maría14@correo.com,Sudadera,Moda,4.0,$599.00,CDMX
+904,,DIEGO RIVERA,diego29@correo.com,Teclado mecánico,Electrónica,1.0,"$1,299.00",puebla
+1324,2024-03-16,ana garcía,ana19@correo.com,Teclado mecánico,Electrónica,1.0,1299,guadalajara 
+759,2024-11-06,LUIS PÉREZ,luis23@correo.com,Cafetera,Hogar,1.0,"$1,099.00",Puebla
+518,2024-01-24,Jorge Flores,jorge15@correo.com,Jeans,Moda,2.0,699,Monterrey
+559,2024-07-31,ana garcía,ANA11@CORREO.COM,Sudadera,Moda,4.0,$599.00,CDMX
+1123,11/07/2024,laura gómez,laura29@correo.com,Audífonos Bluetooth,Electrónica,1.0,$799.00,cdmx
+619,05/08/2024,DIEGO RIVERA,diego22@correo.com,Audífonos Bluetooth,Electrónica,4.0,799,cdmx
+466,2024-09-13,carlos ramírez,carlos16@correo.com,Cafetera,Hogar,1.0,1099,guadalajara 
+411,27/08/2024,LUIS PÉREZ,luis27@correo.com,Sudadera,Moda,2.0,$599.00,Guadalajara
+973,2024-01-30,laura gómez,laura1@correo.com,Lámpara LED,Hogar,2.0,$329.00,Monterrey
+960,22/08/2024,DIEGO RIVERA,diego12@correo.com,Sudadera,Moda,1.0,599,Guadalajara
+92,06/05/2024,carlos ramírez,carlos2@correo.com,Cafetera,Hogar,4.0,"$1,099.00",cdmx
+1083,2024-05-12,ana garcía,ana13@correo.com,Cafetera,Hogar,2.0,"$1,099.00",Ciudad de Mexico
+39,2024-03-24,  laura gómez,laura28@correo.com,Jeans,Moda,1.0,699,Ciudad de Mexico
+679,2024-08-29,  DIEGO RIVERA,diego29@correo.com,Teclado mecánico,Electrónica,2.0,1299,Ciudad de Mexico
+80,2024-05-30,Jorge Flores,jorge9@correo.com,Teclado mecánico,Electrónica,1.0,"$1,299.00",guadalajara 
+1343,2024-04-02,SOFÍA TORRES,sofía23@correo.com,Mancuernas 5kg,Deportes,2.0,499,Ciudad de Mexico
+687,30/07/2024,laura gómez,laura26@correo.com,Jeans,Moda,3.0,$699.00,Puebla
+492,2024-09-21,laura gómez,laura18@correo.com,Mancuernas 5kg,Deportes,2.0,$499.00,Monterrey
+1411,2024-09-22,laura gómez,laura27@correo.com,Cafetera,Hogar,3.0,1099,Monterrey
+528,2024-01-05,  DIEGO RIVERA,diego23@correo.com,Lámpara LED,Hogar,1.0,$329.00,MONTERREY
+950,2024-01-29,laura gómez,laura20@correo.com,Jeans,Moda,4.0,$699.00,Monterrey
+760,2024-09-27,laura gómez,laura9@correo.com,Audífonos Bluetooth,Electrónica,2.0,$799.00,Ciudad de Mexico
+1474,2024-03-25,laura gómez,laura23@correo.com,Cafetera,Hogar,2.0,1099,puebla
+978,20/12/2024,LUIS PÉREZ,luis8@correo.com,Sudadera,Moda,4.0,599,puebla
+1206,2024-10-19,SOFÍA TORRES,sofía8@correo.com,Mancuernas 5kg,Deportes,4.0,499,Monterrey
+331,2024-12-12,laura gómez,laura5@correo.com,Mancuernas 5kg,Deportes,1.0,$499.00,Puebla
+694,2024-07-31,SOFÍA TORRES,sofía26@correo.com,Teclado mecánico,Electrónica,4.0,"$1,299.00",Puebla
+1081,13/03/2024,Jorge Flores,jorge8@correo.com,Teclado mecánico,Electrónica,2.0,"$1,299.00",Monterrey
+421,22/08/2024,SOFÍA TORRES,sofía24@correo.com,Lámpara LED,Hogar,3.0,$329.00,guadalajara 
+1136,2024-11-18,carlos ramírez,carlos21@correo.com,Mancuernas 5kg,Deportes,1.0,$499.00,Puebla
+1398,2024-05-11,LUIS PÉREZ,luis18@correo.com,Cafetera,Hogar,2.0,"$1,099.00",Monterrey
+1374,14/01/2024,  LUIS PÉREZ,luis17@correo.com,Teclado mecánico,Electrónica,1.0,"$1,299.00",Ciudad de Mexico
+1481,,SOFÍA TORRES,sofía15@correo.com,Teclado mecánico,Electrónica,1.0,"$1,299.00",cdmx
+591,2024-11-20,Jorge Flores,jorge27@correo.com,Lámpara LED,Hogar,2.0,329,CDMX
+1344,2024-08-08,  LUIS PÉREZ,luis11@correo.com,Cafetera,Hogar,4.0,1099,guadalajara 
+458,17/05/2024,ana garcía,ana19@correo.com,Lámpara LED,Hogar,1.0,329,Monterrey
+767,02/01/2024,ana garcía,ana30@correo.com,Mancuernas 5kg,Deportes,4.0,499,guadalajara 
+112,29/08/2024,ana garcía,ana14@correo.com,Sudadera,Moda,1.0,$599.00,cdmx
+963,06/02/2024,carlos ramírez,carlos17@correo.com,Jeans,Moda,2.0,$699.00,cdmx
+955,11/11/2024,laura gómez,laura15@correo.com,Cafetera,Hogar,2.0,1099,guadalajara 
+1145,26/10/2024,carlos ramírez,carlos7@correo.com,Audífonos Bluetooth,Electrónica,1.0,$799.00,Guadalajara
+920,2024-08-13,LUIS PÉREZ,luis5@correo.com,Lámpara LED,Hogar,1.0,$329.00,puebla
+1132,2024-01-28,María López,maría14@correo.com,Sudadera,Moda,1.0,599,Guadalajara
+1014,2024-02-07,Jorge Flores,jorge1@correo.com,Mancuernas 5kg,Deportes,1.0,499,MONTERREY
+103,2024-01-25,ana garcía,ana1@correo.com,Mancuernas 5kg,Deportes,2.0,$499.00,Guadalajara
+455,12/08/2024,Jorge Flores,jorge22@correo.com,Sudadera,Moda,1.0,599,Ciudad de Mexico
+1262,06/12/2024,carlos ramírez,carlos3@correo.com,Teclado mecánico,Electrónica,2.0,1299,cdmx
+1064,2024-03-26,laura gómez,laura14@correo.com,Cafetera,Hogar,4.0,"$1,099.00",puebla
+664,24/08/2024,  DIEGO RIVERA,diego1@correo.com,Cafetera,Hogar,2.0,"$1,099.00",puebla
+1039,2024-05-09,ana garcía,ana11@correo.com,Cafetera,Hogar,2.0,1099,Monterrey
+902,2024-07-26,ana garcía,ana10@correo.com,Audífonos Bluetooth,Electrónica,2.0,$799.00,cdmx
+986,15/12/2024,María López,maría26@correo.com,Tapete de yoga,Deportes,2.0,$349.00,Puebla
+1172,2024-10-29,  SOFÍA TORRES,sofía14@correo.com,Teclado mecánico,Electrónica,2.0,1299,Guadalajara
+757,2024-02-17,LUIS PÉREZ,luis17@correo.com,Teclado mecánico,Electrónica,3.0,1299,guadalajara 
+1334,2024-01-27,SOFÍA TORRES,sofía6@correo.com,Cafetera,Hogar,1.0,"$1,099.00",guadalajara 
+54,07/08/2024,SOFÍA TORRES,sofía4@correo.com,Mancuernas 5kg,Deportes,3.0,499,guadalajara 
+1465,08/01/2024,laura gómez,laura2@correo.com,Jeans,Moda,2.0,$699.00,Puebla
+970,2024-05-27,Jorge Flores,jorge24@correo.com,Tapete de yoga,Deportes,2.0,$349.00,Puebla
+115,2024-05-06,ana garcía,ana28@correo.com,Teclado mecánico,Electrónica,4.0,1299,guadalajara 
+69,25/02/2024,María López,maría29@correo.com,Tapete de yoga,Deportes,2.0,$349.00,MONTERREY
+954,2024-01-04,DIEGO RIVERA,diego24@correo.com,Teclado mecánico,Electrónica,1.0,1299,guadalajara 
+547,25/07/2024,laura gómez,laura7@correo.com,Tapete de yoga,Deportes,1.0,349,Puebla
+718,2024-02-23,laura gómez,laura30@correo.com,Cafetera,Hogar,1.0,1099,puebla
+1444,30/03/2024,ana garcía,ana24@correo.com,Lámpara LED,Hogar,2.0,329,Puebla
+727,25/08/2024,SOFÍA TORRES,sofía28@correo.com,Teclado mecánico,Electrónica,1.0,1299,Guadalajara
+1238,21/05/2024,carlos ramírez,carlos6@correo.com,Cafetera,Hogar,1.0,"$1,099.00",Monterrey
+650,2024-10-24,LUIS PÉREZ,luis28@correo.com,Audífonos Bluetooth,Electrónica,1.0,$799.00,Ciudad de Mexico
+272,2024-06-30,SOFÍA TORRES,sofía10@correo.com,Lámpara LED,Hogar,2.0,329,guadalajara 
+1423,17/07/2024,  LUIS PÉREZ,luis18@correo.com,Lámpara LED,Hogar,1.0,329,Puebla
+787,05/05/2024,Jorge Flores,jorge6@correo.com,Sudadera,Moda,1.0,$599.00,Monterrey
+253,2024-06-30,  DIEGO RIVERA,diego11@correo.com,Jeans,Moda,1.0,699,Ciudad de Mexico
+216,27/10/2024,laura gómez,laura20@correo.com,Sudadera,Moda,1.0,$599.00,puebla
+785,2024-08-22,María López,maría7@correo.com,Lámpara LED,Hogar,3.0,329,puebla
+1228,2024-07-02,DIEGO RIVERA,diego1@correo.com,Cafetera,Hogar,4.0,"$1,099.00",MONTERREY
+135,2024-11-24,María López,maría12@correo.com,Sudadera,Moda,4.0,599,guadalajara 
+976,2024-01-13,laura gómez,laura9@correo.com,Mancuernas 5kg,Deportes,1.0,499,puebla
+1162,2024-10-24,  María López,maría5@correo.com,Mancuernas 5kg,Deportes,1.0,499,Guadalajara
+1066,2024-05-24,SOFÍA TORRES,sofía15@correo.com,Mancuernas 5kg,Deportes,2.0,499,puebla
+1041,19/06/2024,ana garcía,ana1@correo.com,Cafetera,Hogar,2.0,"$1,099.00",cdmx
+659,2024-02-25,LUIS PÉREZ,luis11@correo.com,Lámpara LED,Hogar,2.0,329,Ciudad de Mexico
+128,04/05/2024,laura gómez,laura28@correo.com,Audífonos Bluetooth,Electrónica,3.0,799,Guadalajara
+1261,2024-12-24,María López,maría14@correo.com,Cafetera,Hogar,3.0,"$1,099.00",Puebla
+1402,2024-04-27,laura gómez,laura18@correo.com,Tapete de yoga,Deportes,4.0,349,Monterrey
+1151,2024-04-19,María López,maría1@correo.com,Mancuernas 5kg,Deportes,1.0,499,Monterrey
+238,05/01/2024,María López,maría13@correo.com,Sudadera,Moda,2.0,599,Puebla
+1393,2024-11-29,Jorge Flores,jorge21@correo.com,Sudadera,Moda,1.0,$599.00,guadalajara 
+1125,11/02/2024,carlos ramírez,carlos10@correo.com,Cafetera,Hogar,1.0,1099,CDMX
+460,2024-10-20,laura gómez,laura23@correo.com,Teclado mecánico,Electrónica,1.0,"$1,299.00",cdmx
+1164,2024-10-30,SOFÍA TORRES,sofía28@correo.com,Mancuernas 5kg,Deportes,2.0,499,CDMX
+56,2024-02-11,DIEGO RIVERA,diego20@correo.com,Lámpara LED,Hogar,3.0,$329.00,puebla
+770,2024-11-12,carlos ramírez,carlos9@correo.com,Jeans,Moda,1.0,699,puebla
+75,2024-12-19,  ana garcía,ana24@correo.com,Tapete de yoga,Deportes,4.0,349,Guadalajara
+1433,20/02/2024,laura gómez,laura19@correo.com,Jeans,Moda,3.0,$699.00,Monterrey
+106,,ana garcía,ANA18@CORREO.COM,Sudadera,Moda,1.0,$599.00,CDMX
+164,2024-10-27,SOFÍA TORRES,sofía14@correo.com,Sudadera,Moda,2.0,599,guadalajara 
+1133,17/10/2024,LUIS PÉREZ,luis20@correo.com,Sudadera,Moda,2.0,$599.00,Monterrey
+998,2024-05-05,ana garcía,ana9@correo.com,Mancuernas 5kg,Deportes,2.0,$499.00,puebla
+996,2024-11-08,LUIS PÉREZ,luis1@correo.com,Sudadera,Moda,1.0,$599.00,puebla
+1095,2024-06-23,Jorge Flores,jorge7@correo.com,Sudadera,Moda,4.0,599,cdmx
+640,10/10/2024,LUIS PÉREZ,luis5@correo.com,Tapete de yoga,Deportes,1.0,349,CDMX
+1308,2024-02-19,Jorge Flores,jorge26@correo.com,Teclado mecánico,Electrónica,0.0,1299,Puebla
+1208,2024-01-29,ana garcía,ana4@correo.com,Sudadera,Moda,1.0,$599.00,MONTERREY
+519,2024-04-17,laura gómez,laura6@correo.com,Jeans,Moda,1.0,$699.00,Guadalajara
+1289,2024-04-27,ana garcía,ana3@correo.com,Teclado mecánico,Electrónica,3.0,"$1,299.00",Puebla
+592,18/11/2024,carlos ramírez,carlos14@correo.com,Jeans,Moda,2.0,$699.00,Puebla
+1234,2024-12-14,  María López,maría30@correo.com,Cafetera,Hogar,1.0,1099,cdmx
+231,2024-06-15,SOFÍA TORRES,sofía6@correo.com,Cafetera,Hogar,-1.0,"$1,099.00",guadalajara 
+771,2024-12-07,SOFÍA TORRES,sofía14@correo.com,Cafetera,Hogar,2.0,"$1,099.00",Ciudad de Mexico
+413,18/04/2024,carlos ramírez,carlos29@correo.com,Tapete de yoga,Deportes,1.0,349,CDMX
+1457,2024-12-30,DIEGO RIVERA,diego17@correo.com,Sudadera,Moda,4.0,$599.00,MONTERREY
+556,18/12/2024,carlos ramírez,carlos24@correo.com,Teclado mecánico,Electrónica,3.0,"$1,299.00",Monterrey
+544,2024-08-26,  carlos ramírez,carlos5@correo.com,Jeans,Moda,3.0,699,guadalajara 
+972,2024-05-31,  laura gómez,laura6@correo.com,Tapete de yoga,Deportes,1.0,349,Guadalajara
+537,2024-07-04,laura gómez,laura5@correo.com,Tapete de yoga,Deportes,4.0,349,CDMX
+1060,2024-04-10,DIEGO RIVERA,diego14@correo.com,Teclado mecánico,Electrónica,2.0,1299,CDMX
+949,2024-04-29,carlos ramírez,carlos22@correo.com,Jeans,Moda,2.0,$699.00,Guadalajara
+1323,2024-06-13,  ana garcía,ana3@correo.com,Lámpara LED,Hogar,1.0,329,cdmx
+1214,2024-04-13,DIEGO RIVERA,diego16@correo.com,Lámpara LED,Hogar,3.0,$329.00,cdmx
+625,2024-12-15,María López,maría5@correo.com,Mancuernas 5kg,Deportes,1.0,499,Guadalajara
+407,2024-03-29,carlos ramírez,CARLOS1@CORREO.COM,Audífonos Bluetooth,Electrónica,1.0,799,Monterrey
+1449,2024-01-19,carlos ramírez,carlos2@correo.com,Lámpara LED,Hogar,3.0,$329.00,cdmx
+645,2024-06-13,LUIS PÉREZ,luis15@correo.com,Jeans,Moda,4.0,699,puebla
+864,09/09/2024,LUIS PÉREZ,luis4@correo.com,Lámpara LED,Hogar,3.0,329,cdmx
+1337,11/04/2024,  DIEGO RIVERA,diego21@correo.com,Mancuernas 5kg,Deportes,1.0,$499.00,Puebla
+1340,15/08/2024,SOFÍA TORRES,sofía29@correo.com,Teclado mecánico,Electrónica,3.0,1299,Puebla
+447,14/01/2024,DIEGO RIVERA,diego16@correo.com,Cafetera,Hogar,2.0,"$1,099.00",Monterrey
+665,13/04/2024,Jorge Flores,jorge7@correo.com,Cafetera,Hogar,2.0,1099,CDMX
+1068,2024-03-13,laura gómez,laura4@correo.com,Cafetera,Hogar,1.0,1099,Monterrey
+1281,2024-10-21,LUIS PÉREZ,luis3@correo.com,Cafetera,Hogar,1.0,"$1,099.00",Ciudad de Mexico
+772,01/06/2024,María López,maría9@correo.com,Audífonos Bluetooth,Electrónica,2.0,$799.00,puebla
+480,20/01/2024,  LUIS PÉREZ,luis9@correo.com,Lámpara LED,Hogar,1.0,$329.00,guadalajara 
+1127,23/01/2024,laura gómez,laura5@correo.com,Teclado mecánico,Electrónica,3.0,1299,Puebla
+580,27/05/2024,DIEGO RIVERA,diego20@correo.com,Sudadera,Moda,1.0,$599.00,CDMX
+1356,19/12/2024,laura gómez,laura14@correo.com,Cafetera,Hogar,2.0,"$1,099.00",Puebla
+262,2024-01-03,ana garcía,ana21@correo.com,Cafetera,Hogar,1.0,"$1,099.00",Puebla
+295,2024-10-30,laura gómez,laura14@correo.com,Teclado mecánico,Electrónica,1.0,"$1,299.00",puebla
+722,2024-12-22,SOFÍA TORRES,sofía28@correo.com,Teclado mecánico,Electrónica,4.0,1299,MONTERREY
+54,07/08/2024,SOFÍA TORRES,sofía4@correo.com,Mancuernas 5kg,Deportes,3.0,499,guadalajara 
+1222,2024-12-09,Jorge Flores,jorge4@correo.com,Lámpara LED,Hogar,1.0,329,Puebla
+1453,2024-09-05,SOFÍA TORRES,sofía12@correo.com,Mancuernas 5kg,Deportes,4.0,$499.00,puebla
+1010,22/07/2024,carlos ramírez,carlos11@correo.com,Teclado mecánico,Electrónica,2.0,"$1,299.00",puebla
+1497,2024-05-06,laura gómez,laura8@correo.com,Cafetera,Hogar,1.0,"$1,099.00",Guadalajara
+160,2024-11-06,  carlos ramírez,carlos30@correo.com,Tapete de yoga,Deportes,-1.0,$349.00,Monterrey
+1404,2024-02-08,Jorge Flores,jorge21@correo.com,Cafetera,Hogar,3.0,1099,puebla
+651,28/10/2024,DIEGO RIVERA,diego18@correo.com,Audífonos Bluetooth,Electrónica,1.0,799,Monterrey
+610,2024-05-16,Jorge Flores,jorge19@correo.com,Tapete de yoga,Deportes,4.0,349,Guadalajara
+1278,19/12/2024,  DIEGO RIVERA,diego17@correo.com,Cafetera,Hogar,2.0,1099,Monterrey
+334,2024-03-11,SOFÍA TORRES,sofía5@correo.com,Sudadera,Moda,2.0,599,guadalajara 
+695,2024-09-01,DIEGO RIVERA,DIEGO5@CORREO.COM,Teclado mecánico,Electrónica,1.0,"$1,299.00",Ciudad de Mexico
+910,07/07/2024,LUIS PÉREZ,luis27@correo.com,Mancuernas 5kg,Deportes,1.0,499,MONTERREY
+280,05/02/2024,  ana garcía,ana14@correo.com,Tapete de yoga,Deportes,1.0,$349.00,Puebla
+1143,2024-02-07,Jorge Flores,jorge15@correo.com,Teclado mecánico,Electrónica,1.0,"$1,299.00",Puebla
+699,2024-08-18,LUIS PÉREZ,luis5@correo.com,Tapete de yoga,Deportes,1.0,$349.00,Puebla
+1500,2024-03-15,carlos ramírez,carlos10@correo.com,Sudadera,Moda,1.0,$599.00,Monterrey
+869,20/09/2024,LUIS PÉREZ,luis30@correo.com,Teclado mecánico,Electrónica,1.0,1299,Ciudad de Mexico
+630,2024-05-24,carlos ramírez,CARLOS25@CORREO.COM,Mancuernas 5kg,Deportes,2.0,499,Monterrey
+534,2024-11-24,ana garcía,ana25@correo.com,Teclado mecánico,Electrónica,1.0,1299,MONTERREY
+1309,25/05/2024,SOFÍA TORRES,sofía17@correo.com,Jeans,Moda,2.0,$699.00,puebla
+737,11/11/2024,LUIS PÉREZ,luis10@correo.com,Mancuernas 5kg,Deportes,1.0,499,Monterrey
+15,2024-03-14,SOFÍA TORRES,sofía16@correo.com,Teclado mecánico,Electrónica,1.0,"$1,299.00",Monterrey
+683,30/09/2024,María López,maría5@correo.com,Sudadera,Moda,2.0,599,cdmx
+182,2024-11-12,SOFÍA TORRES,sofía18@correo.com,Lámpara LED,Hogar,,329,Puebla
+393,14/11/2024,DIEGO RIVERA,diego7@correo.com,Lámpara LED,Hogar,4.0,$329.00,Monterrey
+423,2024-05-10,María López,maría28@correo.com,Audífonos Bluetooth,Electrónica,1.0,799,Guadalajara
+1395,2024-09-15,  laura gómez,laura8@correo.com,Cafetera,Hogar,1.0,1099,puebla
+463,25/11/2024,  DIEGO RIVERA,DIEGO4@CORREO.COM,Sudadera,Moda,4.0,599,puebla
+1311,31/08/2024,carlos ramírez,carlos26@correo.com,Jeans,Moda,2.0,699,Guadalajara
+1029,2024-01-13,laura gómez,laura2@correo.com,Audífonos Bluetooth,Electrónica,2.0,$799.00,cdmx
+1268,2024-01-14,  DIEGO RIVERA,diego29@correo.com,Audífonos Bluetooth,Electrónica,2.0,799,Guadalajara
+802,2024-05-24,LUIS PÉREZ,luis29@correo.com,Teclado mecánico,Electrónica,4.0,1299,puebla
+775,2024-10-15,DIEGO RIVERA,DIEGO3@CORREO.COM,Sudadera,Moda,1.0,599,Ciudad de Mexico
+1070,2024-05-07,carlos ramírez,carlos7@correo.com,Mancuernas 5kg,Deportes,3.0,499,Guadalajara
+1227,2024-03-02,LUIS PÉREZ,luis23@correo.com,Mancuernas 5kg,Deportes,4.0,$499.00,Puebla
+909,2024-10-17,LUIS PÉREZ,luis27@correo.com,Lámpara LED,Hogar,3.0,$329.00,puebla
+620,2024-08-03,  LUIS PÉREZ,luis19@correo.com,Audífonos Bluetooth,Electrónica,1.0,799,Ciudad de Mexico
+1201,2024-11-26,ana garcía,ana21@correo.com,Lámpara LED,Hogar,1.0,329,MONTERREY
+1131,2024-06-14,DIEGO RIVERA,diego9@correo.com,Lámpara LED,Hogar,1.0,$329.00,Guadalajara
+237,2024-01-02,laura gómez,laura5@correo.com,Mancuernas 5kg,Deportes,3.0,499,cdmx
+858,2024-02-03,LUIS PÉREZ,luis6@correo.com,Mancuernas 5kg,Deportes,3.0,$499.00,CDMX
+874,09/04/2024,SOFÍA TORRES,sofía18@correo.com,Cafetera,Hogar,1.0,"$1,099.00",MONTERREY
+467,2024-11-18,DIEGO RIVERA,diego7@correo.com,Teclado mecánico,Electrónica,2.0,1299,Guadalajara
+1418,07/03/2024,María López,maría6@correo.com,Lámpara LED,Hogar,4.0,329,Guadalajara
+754,2024-09-26,María López,maría12@correo.com,Teclado mecánico,Electrónica,4.0,"$1,299.00",Guadalajara
+1170,2024-08-08,SOFÍA TORRES,sofía6@correo.com,Tapete de yoga,Deportes,1.0,349,guadalajara 
+942,03/08/2024,María López,maría9@correo.com,Jeans,Moda,1.0,699,Ciudad de Mexico
+883,18/07/2024,DIEGO RIVERA,diego17@correo.com,Mancuernas 5kg,Deportes,2.0,499,Puebla
+292,2024-04-13,  SOFÍA TORRES,sofía20@correo.com,Teclado mecánico,Electrónica,1.0,"$1,299.00",guadalajara 
+234,07/06/2024,María López,maría21@correo.com,Teclado mecánico,Electrónica,1.0,"$1,299.00",guadalajara 
+742,2024-10-24,SOFÍA TORRES,sofía7@correo.com,Jeans,Moda,4.0,699,guadalajara 
+1435,2024-11-13,Jorge Flores,jorge1@correo.com,Tapete de yoga,Deportes,1.0,349,MONTERREY
+410,2024-12-20,ana garcía,ana8@correo.com,Cafetera,Hogar,1.0,"$1,099.00",Guadalajara
+1463,12/12/2024,LUIS PÉREZ,luis9@correo.com,Teclado mecánico,Electrónica,4.0,"$1,299.00",Guadalajara
+851,2024-05-05,Jorge Flores,jorge30@correo.com,Sudadera,Moda,2.0,599,cdmx
+1296,2024-10-29,LUIS PÉREZ,luis8@correo.com,Teclado mecánico,Electrónica,1.0,"$1,299.00",cdmx
+1199,25/01/2024,laura gómez,laura29@correo.com,Teclado mecánico,Electrónica,3.0,1299,cdmx
+320,2024-01-06,laura gómez,laura2@correo.com,Cafetera,Hogar,1.0,1099,Monterrey
+743,2024-02-08,Jorge Flores,jorge2@correo.com,Audífonos Bluetooth,Electrónica,2.0,799,MONTERREY
+1236,2024-08-29,María López,maría19@correo.com,Cafetera,Hogar,1.0,"$1,099.00",puebla
+1272,2024-03-06,ana garcía,ana19@correo.com,Tapete de yoga,Deportes,1.0,$349.00,Ciudad de Mexico
+1054,2024-08-05,carlos ramírez,carlos10@correo.com,Sudadera,Moda,1.0,$599.00,Guadalajara
+1159,2024-08-24,DIEGO RIVERA,diego23@correo.com,Tapete de yoga,Deportes,2.0,349,cdmx
+50,2024-01-09,DIEGO RIVERA,diego9@correo.com,Sudadera,Moda,1.0,$599.00,guadalajara 
+786,2024-01-04,laura gómez,laura4@correo.com,Sudadera,Moda,2.0,$599.00,guadalajara 
+60,2024-07-15,laura gómez,laura9@correo.com,Jeans,Moda,1.0,699,puebla
+1241,19/07/2024,María López,maría10@correo.com,Tapete de yoga,Deportes,1.0,349,guadalajara 
+293,08/08/2024,Jorge Flores,jorge8@correo.com,Jeans,Moda,2.0,699,Monterrey
+462,2024-12-01,carlos ramírez,carlos30@correo.com,Teclado mecánico,Electrónica,2.0,"$1,299.00",guadalajara 
+1346,2024-08-01,ana garcía,ana5@correo.com,Lámpara LED,Hogar,4.0,$329.00,puebla
+535,2024-03-01,DIEGO RIVERA,diego13@correo.com,Teclado mecánico,Electrónica,1.0,"$1,299.00",MONTERREY
+629,24/01/2024,LUIS PÉREZ,luis13@correo.com,Sudadera,Moda,1.0,599,Guadalajara
+929,17/10/2024,DIEGO RIVERA,diego17@correo.com,Cafetera,Hogar,1.0,"$1,099.00",MONTERREY
+1280,25/06/2024,María López,maría15@correo.com,Lámpara LED,Hogar,4.0,329,cdmx
+951,2024-10-29,SOFÍA TORRES,sofía19@correo.com,Jeans,Moda,2.0,699,Puebla
+526,2024-03-19,LUIS PÉREZ,luis2@correo.com,Tapete de yoga,Deportes,4.0,$349.00,guadalajara 
+1354,2024-08-02,María López,maría23@correo.com,Mancuernas 5kg,Deportes,1.0,$499.00,MONTERREY
+402,24/07/2024,carlos ramírez,carlos12@correo.com,Jeans,Moda,1.0,$699.00,Guadalajara
+1028,2024-11-12,ana garcía,ANA23@CORREO.COM,Cafetera,Hogar,1.0,1099,cdmx
+372,,ana garcía,ana11@correo.com,Mancuernas 5kg,Deportes,1.0,$499.00,Guadalajara
+400,06/07/2024,LUIS PÉREZ,luis23@correo.com,Jeans,Moda,2.0,$699.00,CDMX
+1465,08/01/2024,laura gómez,laura2@correo.com,Jeans,Moda,2.0,$699.00,Puebla
+1231,2024-11-11,laura gómez,laura1@correo.com,Lámpara LED,Hogar,2.0,329,Ciudad de Mexico
+1036,28/04/2024,Jorge Flores,jorge18@correo.com,Teclado mecánico,Electrónica,1.0,1299,CDMX
+1298,2024-11-19,laura gómez,laura27@correo.com,Cafetera,Hogar,2.0,1099,MONTERREY
+38,2024-06-24,María López,maría13@correo.com,Lámpara LED,Hogar,1.0,$329.00,guadalajara 
+590,2024-01-07,laura gómez,laura26@correo.com,Mancuernas 5kg,Deportes,1.0,$499.00,guadalajara 
+674,14/02/2024,carlos ramírez,carlos2@correo.com,Audífonos Bluetooth,Electrónica,4.0,799,MONTERREY
+1107,07/05/2024,ana garcía,ana12@correo.com,Teclado mecánico,Electrónica,0.0,"$1,299.00",Ciudad de Mexico
+107,2024-03-13,  laura gómez,laura27@correo.com,Lámpara LED,Hogar,2.0,$329.00,Puebla
+323,10/12/2024,SOFÍA TORRES,sofía27@correo.com,Sudadera,Moda,1.0,599,Ciudad de Mexico
+352,2024-08-08,DIEGO RIVERA,diego7@correo.com,Cafetera,Hogar,1.0,"$1,099.00",cdmx
+357,,carlos ramírez,carlos23@correo.com,Lámpara LED,Hogar,4.0,$329.00,MONTERREY
+836,2024-03-25,  DIEGO RIVERA,diego12@correo.com,Sudadera,Moda,2.0,599,guadalajara 
+716,25/08/2024,María López,maría6@correo.com,Tapete de yoga,Deportes,3.0,$349.00,Puebla
+252,2024-07-03,María López,maría19@correo.com,Teclado mecánico,Electrónica,1.0,"$1,299.00",Puebla
+1251,14/01/2024,DIEGO RIVERA,diego7@correo.com,Sudadera,Moda,3.0,$599.00,Guadalajara
+1106,2024-07-28,María López,maría26@correo.com,Mancuernas 5kg,Deportes,1.0,499,puebla
+391,2024-11-02,DIEGO RIVERA,diego7@correo.com,Audífonos Bluetooth,Electrónica,1.0,$799.00,Monterrey
+795,22/05/2024,LUIS PÉREZ,luis5@correo.com,Jeans,Moda,4.0,$699.00,puebla
+57,2024-03-28,SOFÍA TORRES,sofía9@correo.com,Cafetera,Hogar,3.0,1099,puebla
+669,27/02/2024,LUIS PÉREZ,luis26@correo.com,Jeans,Moda,0.0,699,puebla
+682,2024-07-29,María López,maría6@correo.com,Jeans,Moda,1.0,699,Guadalajara
+804,02/12/2024,ana garcía,ana1@correo.com,Jeans,Moda,4.0,699,Monterrey
+1437,07/06/2024,laura gómez,laura12@correo.com,Sudadera,Moda,4.0,599,cdmx
+347,2024-02-18,LUIS PÉREZ,LUIS12@CORREO.COM,Tapete de yoga,Deportes,2.0,349,CDMX
+152,2024-08-06,LUIS PÉREZ,luis28@correo.com,Audífonos Bluetooth,Electrónica,4.0,$799.00,Guadalajara
+1315,,DIEGO RIVERA,diego27@correo.com,Mancuernas 5kg,Deportes,3.0,499,CDMX
+828,22/07/2024,María López,maría5@correo.com,Teclado mecánico,Electrónica,1.0,1299,puebla
+525,21/04/2024,  carlos ramírez,carlos19@correo.com,Jeans,Moda,1.0,$699.00,Ciudad de Mexico
+22,02/12/2024,María López,MARÍA1@CORREO.COM,Sudadera,Moda,3.0,599,MONTERREY
+406,11/04/2024,laura gómez,laura24@correo.com,Audífonos Bluetooth,Electrónica,1.0,$799.00,Guadalajara
+258,2024-10-27,  SOFÍA TORRES,sofía9@correo.com,Cafetera,Hogar,2.0,1099,Guadalajara
+701,2024-03-23,carlos ramírez,CARLOS8@CORREO.COM,Jeans,Moda,1.0,699,puebla
+389,,ana garcía,ana21@correo.com,Sudadera,Moda,3.0,599,Ciudad de Mexico
+186,15/10/2024,laura gómez,laura28@correo.com,Jeans,Moda,1.0,699,Guadalajara
+44,25/09/2024,ana garcía,ana27@correo.com,Cafetera,Hogar,4.0,1099,Guadalajara
+474,09/06/2024,laura gómez,laura12@correo.com,Tapete de yoga,Deportes,2.0,$349.00,Ciudad de Mexico
+853,01/07/2024,ana garcía,ana18@correo.com,Audífonos Bluetooth,Electrónica,3.0,799,Guadalajara
+1141,2024-05-02,María López,maría11@correo.com,Audífonos Bluetooth,Electrónica,1.0,$799.00,Guadalajara
+341,30/06/2024,carlos ramírez,carlos29@correo.com,Tapete de yoga,Deportes,2.0,349,cdmx
+1116,29/03/2024,laura gómez,laura8@correo.com,Mancuernas 5kg,Deportes,2.0,$499.00,Guadalajara
+1221,2024-06-13,  carlos ramírez,carlos16@correo.com,Sudadera,Moda,1.0,599,puebla
+1042,25/10/2024,DIEGO RIVERA,diego2@correo.com,Cafetera,Hogar,2.0,"$1,099.00",Ciudad de Mexico
+1479,01/04/2024,  ana garcía,ana20@correo.com,Mancuernas 5kg,Deportes,2.0,499,MONTERREY
+961,18/08/2024,Jorge Flores,JORGE11@CORREO.COM,Mancuernas 5kg,Deportes,2.0,499,Guadalajara
+1148,2024-09-30,laura gómez,laura15@correo.com,Mancuernas 5kg,Deportes,4.0,499,guadalajara 
+316,2024-07-25,carlos ramírez,carlos24@correo.com,Tapete de yoga,Deportes,2.0,$349.00,CDMX
+330,16/09/2024,María López,maría13@correo.com,Mancuernas 5kg,Deportes,1.0,$499.00,guadalajara 
+513,16/05/2024,ana garcía,ana1@correo.com,Cafetera,Hogar,1.0,1099,puebla
+1280,25/06/2024,María López,maría15@correo.com,Lámpara LED,Hogar,4.0,329,cdmx
+346,27/11/2024,SOFÍA TORRES,sofía23@correo.com,Cafetera,Hogar,2.0,1099,Guadalajara
+833,,laura gómez,laura21@correo.com,Teclado mecánico,Electrónica,1.0,"$1,299.00",Monterrey
+684,2024-02-02,ana garcía,ana22@correo.com,Lámpara LED,Hogar,2.0,329,Monterrey
+1003,02/02/2024,ana garcía,ana28@correo.com,Audífonos Bluetooth,Electrónica,1.0,799,Puebla
+1492,2024-10-11,SOFÍA TORRES,sofía27@correo.com,Tapete de yoga,Deportes,2.0,349,Puebla
+773,2024-12-14,SOFÍA TORRES,sofía14@correo.com,Mancuernas 5kg,Deportes,4.0,499,Guadalajara
+67,2024-05-11,Jorge Flores,jorge8@correo.com,Teclado mecánico,Electrónica,3.0,"$1,299.00",Guadalajara
+1288,2024-05-20,DIEGO RIVERA,diego10@correo.com,Tapete de yoga,Deportes,1.0,$349.00,guadalajara 
+933,2024-11-20,SOFÍA TORRES,sofía24@correo.com,Lámpara LED,Hogar,3.0,$329.00,guadalajara 
+1486,2024-12-25,  SOFÍA TORRES,sofía8@correo.com,Sudadera,Moda,4.0,599,cdmx
+1386,21/11/2024,laura gómez,laura20@correo.com,Lámpara LED,Hogar,2.0,329,cdmx
+644,01/09/2024,Jorge Flores,jorge19@correo.com,Mancuernas 5kg,Deportes,3.0,499,cdmx
+1359,05/10/2024,María López,maría4@correo.com,Jeans,Moda,2.0,699,Ciudad de Mexico
+809,2024-02-16,LUIS PÉREZ,luis20@correo.com,Audífonos Bluetooth,Electrónica,0.0,799,Monterrey
+646,06/09/2024,carlos ramírez,carlos27@correo.com,Mancuernas 5kg,Deportes,2.0,$499.00,MONTERREY
+418,22/11/2024,María López,maría3@correo.com,Teclado mecánico,Electrónica,2.0,1299,Monterrey
+1312,09/03/2024,SOFÍA TORRES,sofía22@correo.com,Audífonos Bluetooth,Electrónica,4.0,799,Guadalajara
+1121,2024-02-24,SOFÍA TORRES,sofía11@correo.com,Tapete de yoga,Deportes,4.0,349,guadalajara 
+542,,  DIEGO RIVERA,diego19@correo.com,Tapete de yoga,Deportes,2.0,349,puebla
+1394,2024-04-13,Jorge Flores,jorge29@correo.com,Tapete de yoga,Deportes,2.0,349,guadalajara 
+314,27/03/2024,  ana garcía,ana27@correo.com,Mancuernas 5kg,Deportes,4.0,$499.00,Guadalajara
+307,07/06/2024,  carlos ramírez,carlos5@correo.com,Cafetera,Hogar,3.0,"$1,099.00",MONTERREY
+941,2024-08-01,María López,maría12@correo.com,Teclado mecánico,Electrónica,1.0,"$1,299.00",Ciudad de Mexico
+130,,laura gómez,laura17@correo.com,Tapete de yoga,Deportes,4.0,349,MONTERREY
+396,2024-10-24,María López,maría8@correo.com,Cafetera,Hogar,1.0,"$1,099.00",Guadalajara
+1407,2024-09-23,ana garcía,ana8@correo.com,Jeans,Moda,1.0,$699.00,MONTERREY
+327,2024-08-31,DIEGO RIVERA,diego5@correo.com,Teclado mecánico,Electrónica,1.0,"$1,299.00",CDMX
+192,07/10/2024,SOFÍA TORRES,sofía20@correo.com,Lámpara LED,Hogar,4.0,$329.00,puebla
+723,2024-12-11,LUIS PÉREZ,luis21@correo.com,Audífonos Bluetooth,Electrónica,2.0,$799.00,Ciudad de Mexico
+1154,2024-06-27,Jorge Flores,jorge18@correo.com,Jeans,Moda,2.0,699,cdmx
+1065,2024-01-28,DIEGO RIVERA,diego21@correo.com,Teclado mecánico,Electrónica,4.0,1299,Monterrey
+994,09/10/2024,LUIS PÉREZ,luis26@correo.com,Cafetera,Hogar,1.0,"$1,099.00",Monterrey
+921,31/01/2024,carlos ramírez,carlos10@correo.com,Jeans,Moda,2.0,699,puebla
+496,2024-08-12,María López,maría21@correo.com,Jeans,Moda,1.0,$699.00,Guadalajara
+1033,2024-05-26,Jorge Flores,jorge30@correo.com,Lámpara LED,Hogar,4.0,329,Ciudad de Mexico
+868,2024-08-25,SOFÍA TORRES,sofía12@correo.com,Mancuernas 5kg,Deportes,-1.0,499,Ciudad de Mexico
+385,2024-07-26,María López,maría30@correo.com,Teclado mecánico,Electrónica,2.0,"$1,299.00",Puebla
+1126,2024-03-11,DIEGO RIVERA,diego26@correo.com,Audífonos Bluetooth,Electrónica,1.0,$799.00,MONTERREY
+653,2024-10-21,ana garcía,ana12@correo.com,Jeans,Moda,1.0,$699.00,Guadalajara
+1263,2024-02-10,Jorge Flores,jorge13@correo.com,Sudadera,Moda,2.0,599,MONTERREY
+398,2024-03-11,SOFÍA TORRES,sofía26@correo.com,Cafetera,Hogar,3.0,"$1,099.00",puebla
+947,07/11/2024,LUIS PÉREZ,luis28@correo.com,Mancuernas 5kg,Deportes,2.0,499,MONTERREY
+1139,2024-05-25,María López,maría9@correo.com,Audífonos Bluetooth,Electrónica,2.0,799,puebla
+336,2024-06-14,  ana garcía,ana26@correo.com,Tapete de yoga,Deportes,1.0,349,guadalajara 
+725,2024-08-10,LUIS PÉREZ,luis2@correo.com,Sudadera,Moda,3.0,$599.00,Guadalajara
+533,2024-06-21,LUIS PÉREZ,LUIS10@CORREO.COM,Lámpara LED,Hogar,1.0,329,cdmx
+763,18/09/2024,LUIS PÉREZ,luis29@correo.com,Sudadera,Moda,3.0,$599.00,Guadalajara
+162,02/04/2024,Jorge Flores,jorge13@correo.com,Teclado mecánico,Electrónica,4.0,"$1,299.00",Monterrey
+1271,2024-02-11,carlos ramírez,carlos15@correo.com,Cafetera,Hogar,3.0,"$1,099.00",MONTERREY
+1104,2024-09-12,  laura gómez,laura19@correo.com,Tapete de yoga,Deportes,3.0,349,Ciudad de Mexico
+937,2024-05-12,María López,maría1@correo.com,Jeans,Moda,1.0,$699.00,Monterrey
+1040,2024-08-25,laura gómez,laura7@correo.com,Tapete de yoga,Deportes,1.0,$349.00,puebla
+1074,2024-02-16,DIEGO RIVERA,diego22@correo.com,Lámpara LED,Hogar,4.0,$329.00,Ciudad de Mexico
+1295,02/06/2024,Jorge Flores,jorge5@correo.com,Audífonos Bluetooth,Electrónica,1.0,799,guadalajara 
+21,24/07/2024,María López,maría6@correo.com,Sudadera,Moda,1.0,599,Ciudad de Mexico
+570,2024-03-02,  SOFÍA TORRES,sofía8@correo.com,Sudadera,Moda,1.0,599,Ciudad de Mexico
+654,2024-02-18,SOFÍA TORRES,sofía12@correo.com,Sudadera,Moda,1.0,599,Puebla
+697,31/10/2024,María López,maría30@correo.com,Tapete de yoga,Deportes,1.0,349,Ciudad de Mexico
+482,2024-09-11,  María López,maría27@correo.com,Audífonos Bluetooth,Electrónica,1.0,$799.00,puebla
+34,09/01/2024,  LUIS PÉREZ,luis20@correo.com,Tapete de yoga,Deportes,1.0,$349.00,puebla
+1050,2024-04-01,SOFÍA TORRES,sofía2@correo.com,Audífonos Bluetooth,Electrónica,2.0,799,Ciudad de Mexico
+48,2024-11-03,SOFÍA TORRES,sofía20@correo.com,Teclado mecánico,Electrónica,1.0,"$1,299.00",cdmx
+30,22/07/2024,carlos ramírez,carlos6@correo.com,Teclado mecánico,Electrónica,2.0,"$1,299.00",cdmx
+1006,2024-01-29,SOFÍA TORRES,sofía19@correo.com,Tapete de yoga,Deportes,3.0,349,Guadalajara
+1129,2024-12-30,  carlos ramírez,carlos25@correo.com,Cafetera,Hogar,2.0,1099,MONTERREY
+1161,2024-07-07,DIEGO RIVERA,diego8@correo.com,Jeans,Moda,4.0,699,puebla
+1302,2024-01-13,ana garcía,ana6@correo.com,Jeans,Moda,2.0,$699.00,Ciudad de Mexico
+511,2024-05-28,DIEGO RIVERA,diego24@correo.com,Mancuernas 5kg,Deportes,1.0,$499.00,Guadalajara
+531,10/02/2024,laura gómez,LAURA1@CORREO.COM,Teclado mecánico,Electrónica,3.0,"$1,299.00",Ciudad de Mexico
+923,2024-11-27,laura gómez,laura26@correo.com,Cafetera,Hogar,2.0,"$1,099.00",Guadalajara
+502,2024-06-19,ana garcía,ana17@correo.com,Lámpara LED,Hogar,4.0,$329.00,Puebla
+433,20/09/2024,carlos ramírez,carlos26@correo.com,Tapete de yoga,Deportes,4.0,$349.00,MONTERREY
+254,2024-05-19,SOFÍA TORRES,sofía12@correo.com,Cafetera,Hogar,2.0,"$1,099.00",puebla
+1487,2024-09-16,SOFÍA TORRES,sofía18@correo.com,Tapete de yoga,Deportes,3.0,349,MONTERREY
+1495,02/11/2024,ana garcía,ana8@correo.com,Cafetera,Hogar,3.0,"$1,099.00",Puebla
+1240,2024-08-06,SOFÍA TORRES,sofía16@correo.com,Jeans,Moda,2.0,699,Monterrey
+780,2024-05-27,carlos ramírez,carlos7@correo.com,Mancuernas 5kg,Deportes,1.0,499,Ciudad de Mexico
+367,2024-04-16,carlos ramírez,carlos22@correo.com,Sudadera,Moda,1.0,$599.00,cdmx
+1077,,María López,maría26@correo.com,Lámpara LED,Hogar,2.0,$329.00,Monterrey
+1079,2024-04-24,SOFÍA TORRES,sofía15@correo.com,Lámpara LED,Hogar,2.0,$329.00,MONTERREY
+681,2024-08-15,laura gómez,laura9@correo.com,Cafetera,Hogar,1.0,"$1,099.00",guadalajara 
+1229,2024-07-16,ana garcía,ana24@correo.com,Tapete de yoga,Deportes,3.0,349,Puebla
+813,2024-09-26,María López,maría17@correo.com,Cafetera,Hogar,1.0,1099,MONTERREY
+736,2024-04-19,SOFÍA TORRES,sofía29@correo.com,Jeans,Moda,2.0,$699.00,puebla
+1049,2024-01-13,Jorge Flores,jorge3@correo.com,Audífonos Bluetooth,Electrónica,2.0,$799.00,Guadalajara
+299,2024-10-02,Jorge Flores,jorge13@correo.com,Cafetera,Hogar,4.0,"$1,099.00",CDMX
+557,19/06/2024,  ana garcía,ana21@correo.com,Lámpara LED,Hogar,4.0,$329.00,Puebla
+576,2024-02-04,LUIS PÉREZ,luis7@correo.com,Jeans,Moda,2.0,699,Puebla
+19,2024-02-11,  carlos ramírez,carlos11@correo.com,Mancuernas 5kg,Deportes,2.0,499,Monterrey
+573,2024-06-05,DIEGO RIVERA,diego26@correo.com,Audífonos Bluetooth,Electrónica,1.0,$799.00,Ciudad de Mexico
+226,07/08/2024,María López,maría16@correo.com,Lámpara LED,Hogar,1.0,329,Ciudad de Mexico
+600,2024-12-24,DIEGO RIVERA,diego12@correo.com,Lámpara LED,Hogar,1.0,$329.00,MONTERREY
+420,2024-12-24,laura gómez,laura6@correo.com,Teclado mecánico,Electrónica,2.0,"$1,299.00",cdmx
+1286,2024-10-13,carlos ramírez,carlos9@correo.com,Sudadera,Moda,1.0,$599.00,Guadalajara
+219,2024-07-23,DIEGO RIVERA,diego25@correo.com,Cafetera,Hogar,3.0,"$1,099.00",CDMX
+308,2024-11-24,LUIS PÉREZ,luis7@correo.com,Cafetera,Hogar,3.0,"$1,099.00",CDMX
+157,18/03/2024,laura gómez,laura29@correo.com,Audífonos Bluetooth,Electrónica,2.0,799,Puebla
+172,2024-08-19,María López,maría9@correo.com,Cafetera,Hogar,1.0,"$1,099.00",Monterrey
+1217,29/06/2024,ana garcía,ana30@correo.com,Mancuernas 5kg,Deportes,1.0,499,puebla
+706,2024-09-16,carlos ramírez,carlos6@correo.com,Jeans,Moda,1.0,$699.00,MONTERREY
+287,2024-09-25,Jorge Flores,jorge8@correo.com,Mancuernas 5kg,Deportes,1.0,$499.00,CDMX
+1091,10/02/2024,DIEGO RIVERA,diego3@correo.com,Lámpara LED,Hogar,2.0,$329.00,Ciudad de Mexico
+454,28/06/2024,DIEGO RIVERA,diego17@correo.com,Cafetera,Hogar,1.0,1099,CDMX
+1491,2024-10-12,laura gómez,laura13@correo.com,Jeans,Moda,3.0,699,Monterrey
+72,2024-01-02,laura gómez,laura29@correo.com,Teclado mecánico,Electrónica,4.0,"$1,299.00",MONTERREY
+83,2024-07-09,SOFÍA TORRES,sofía25@correo.com,Teclado mecánico,Electrónica,1.0,1299,Guadalajara
+1331,2024-06-01,carlos ramírez,carlos27@correo.com,Jeans,Moda,0.0,699,Ciudad de Mexico
+1477,2024-03-29,LUIS PÉREZ,luis1@correo.com,Jeans,Moda,2.0,$699.00,puebla
+16,,SOFÍA TORRES,sofía21@correo.com,Cafetera,Hogar,3.0,1099,Monterrey
+536,22/09/2024,LUIS PÉREZ,LUIS19@CORREO.COM,Jeans,Moda,2.0,699,MONTERREY
+1182,2024-12-10,carlos ramírez,carlos6@correo.com,Teclado mecánico,Electrónica,2.0,1299,Guadalajara
+919,24/02/2024,Jorge Flores,jorge11@correo.com,Sudadera,Moda,1.0,$599.00,Guadalajara
+452,28/12/2024,DIEGO RIVERA,diego6@correo.com,Mancuernas 5kg,Deportes,1.0,499,Monterrey
+1247,2024-06-16,carlos ramírez,carlos13@correo.com,Audífonos Bluetooth,Electrónica,1.0,$799.00,Guadalajara
+405,08/10/2024,  carlos ramírez,carlos12@correo.com,Tapete de yoga,Deportes,1.0,$349.00,Puebla
+1422,2024-02-11,DIEGO RIVERA,diego1@correo.com,Cafetera,Hogar,1.0,1099,cdmx
+1380,2024-04-18,ana garcía,ana13@correo.com,Tapete de yoga,Deportes,1.0,$349.00,guadalajara 
+740,2024-06-08,SOFÍA TORRES,sofía1@correo.com,Mancuernas 5kg,Deportes,1.0,499,Monterrey
+365,2024-11-11,laura gómez,laura30@correo.com,Cafetera,Hogar,1.0,1099,puebla
+105,2024-02-19,SOFÍA TORRES,sofía13@correo.com,Sudadera,Moda,1.0,599,Puebla
+1428,27/04/2024,laura gómez,laura17@correo.com,Cafetera,Hogar,2.0,1099,cdmx
+1269,2024-01-04,LUIS PÉREZ,LUIS25@CORREO.COM,Audífonos Bluetooth,Electrónica,2.0,799,Guadalajara
+662,2024-05-27,María López,maría11@correo.com,Sudadera,Moda,2.0,599,MONTERREY
+242,2024-05-13,  carlos ramírez,carlos18@correo.com,Jeans,Moda,1.0,$699.00,puebla
+431,2024-06-29,LUIS PÉREZ,luis16@correo.com,Tapete de yoga,Deportes,1.0,349,Monterrey
+815,31/01/2024,carlos ramírez,carlos8@correo.com,Mancuernas 5kg,Deportes,,499,MONTERREY
+631,06/05/2024,SOFÍA TORRES,sofía6@correo.com,Tapete de yoga,Deportes,1.0,$349.00,puebla
+97,08/03/2024,María López,maría22@correo.com,Lámpara LED,Hogar,1.0,$329.00,Ciudad de Mexico
+468,03/09/2024,SOFÍA TORRES,sofía6@correo.com,Sudadera,Moda,1.0,$599.00,Ciudad de Mexico
+85,04/04/2024,ana garcía,ana26@correo.com,Mancuernas 5kg,Deportes,2.0,$499.00,puebla
+702,20/02/2024,María López,maría18@correo.com,Mancuernas 5kg,Deportes,2.0,$499.00,Monterrey
+10,2024-12-27,  laura gómez,laura8@correo.com,Tapete de yoga,Deportes,1.0,349,Ciudad de Mexico
+605,2024-08-29,ana garcía,ana7@correo.com,Sudadera,Moda,1.0,$599.00,Guadalajara
+879,2024-09-15,LUIS PÉREZ,luis19@correo.com,Sudadera,Moda,1.0,599,Puebla
+774,26/09/2024,ana garcía,ana26@correo.com,Mancuernas 5kg,Deportes,1.0,$499.00,Monterrey
+1163,,carlos ramírez,carlos12@correo.com,Jeans,Moda,1.0,699,Ciudad de Mexico
+277,2024-03-10,  laura gómez,laura23@correo.com,Audífonos Bluetooth,Electrónica,1.0,799,cdmx
+89,20/10/2024,María López,maría5@correo.com,Teclado mecánico,Electrónica,1.0,1299,Puebla
+91,2024-11-13,DIEGO RIVERA,diego6@correo.com,Lámpara LED,Hogar,1.0,329,cdmx
+766,2024-06-17,LUIS PÉREZ,luis17@correo.com,Teclado mecánico,Electrónica,2.0,"$1,299.00",Puebla
+281,2024-10-07,SOFÍA TORRES,sofía13@correo.com,Tapete de yoga,Deportes,2.0,349,MONTERREY
+1008,19/10/2024,laura gómez,laura12@correo.com,Teclado mecánico,Electrónica,2.0,1299,MONTERREY
+652,2024-07-28,SOFÍA TORRES,SOFÍA18@CORREO.COM,Lámpara LED,Hogar,2.0,329,puebla
+993,2024-06-22,carlos ramírez,carlos22@correo.com,Jeans,Moda,2.0,699,cdmx
+366,2024-12-27,SOFÍA TORRES,sofía15@correo.com,Teclado mecánico,Electrónica,1.0,"$1,299.00",puebla
+24,2024-12-05,laura gómez,laura27@correo.com,Sudadera,Moda,2.0,$599.00,Puebla
+677,2024-01-11,SOFÍA TORRES,sofía12@correo.com,Cafetera,Hogar,1.0,1099,Monterrey
+999,13/06/2024,SOFÍA TORRES,sofía12@correo.com,Tapete de yoga,Deportes,4.0,349,MONTERREY
+1190,2024-04-13,laura gómez,laura17@correo.com,Jeans,Moda,1.0,699,CDMX
+311,2024-10-24,Jorge Flores,jorge7@correo.com,Audífonos Bluetooth,Electrónica,3.0,$799.00,Puebla
+1061,2024-12-30,  carlos ramírez,carlos15@correo.com,Teclado mecánico,Electrónica,2.0,"$1,299.00",Ciudad de Mexico
+641,2024-01-27,María López,maría13@correo.com,Lámpara LED,Hogar,4.0,329,MONTERREY
+241,13/12/2024,María López,maría22@correo.com,Lámpara LED,Hogar,2.0,$329.00,Puebla
+667,2024-08-12,  ana garcía,ana30@correo.com,Jeans,Moda,2.0,$699.00,Puebla
+1326,2024-12-24,ana garcía,ana24@correo.com,Mancuernas 5kg,Deportes,1.0,$499.00,MONTERREY
+99,2024-01-19,SOFÍA TORRES,sofía22@correo.com,Mancuernas 5kg,Deportes,2.0,499,puebla
+168,12/05/2024,DIEGO RIVERA,diego2@correo.com,Audífonos Bluetooth,Electrónica,1.0,799,guadalajara 
+497,19/01/2024,laura gómez,laura14@correo.com,Mancuernas 5kg,Deportes,4.0,499,guadalajara 
+276,2024-07-31,laura gómez,laura29@correo.com,Teclado mecánico,Electrónica,1.0,"$1,299.00",CDMX
+1114,2024-03-10,carlos ramírez,carlos16@correo.com,Lámpara LED,Hogar,1.0,329,Guadalajara
+715,2024-01-23,LUIS PÉREZ,luis18@correo.com,Cafetera,Hogar,1.0,1099,cdmx
+1293,10/12/2024,DIEGO RIVERA,diego13@correo.com,Sudadera,Moda,3.0,$599.00,MONTERREY
+332,2024-05-31,laura gómez,laura17@correo.com,Tapete de yoga,Deportes,1.0,$349.00,CDMX
+220,13/12/2024,laura gómez,laura1@correo.com,Mancuernas 5kg,Deportes,3.0,499,cdmx
+434,13/07/2024,laura gómez,laura7@correo.com,Cafetera,Hogar,1.0,1099,puebla
+1480,2024-02-22,DIEGO RIVERA,diego27@correo.com,Lámpara LED,Hogar,1.0,329,CDMX
+1316,2024-05-29,DIEGO RIVERA,diego7@correo.com,Cafetera,Hogar,1.0,"$1,099.00",Ciudad de Mexico
+487,2024-02-08,ana garcía,ana8@correo.com,Audífonos Bluetooth,Electrónica,3.0,$799.00,MONTERREY
+532,10/08/2024,carlos ramírez,carlos5@correo.com,Tapete de yoga,Deportes,-1.0,$349.00,Monterrey
+1335,2024-11-04,SOFÍA TORRES,sofía20@correo.com,Teclado mecánico,Electrónica,3.0,"$1,299.00",Monterrey
+261,2024-11-04,  LUIS PÉREZ,luis7@correo.com,Lámpara LED,Hogar,1.0,329,Monterrey
+811,27/08/2024,SOFÍA TORRES,sofía26@correo.com,Jeans,Moda,2.0,699,Puebla
+306,20/03/2024,María López,maría2@correo.com,Jeans,Moda,2.0,$699.00,Monterrey
+1298,2024-11-19,laura gómez,laura27@correo.com,Cafetera,Hogar,2.0,1099,MONTERREY
+197,01/08/2024,LUIS PÉREZ,luis13@correo.com,Cafetera,Hogar,3.0,1099,MONTERREY
+1165,2024-10-06,SOFÍA TORRES,sofía16@correo.com,Jeans,Moda,3.0,699,puebla
+1147,2024-07-12,carlos ramírez,carlos18@correo.com,Teclado mecánico,Electrónica,1.0,1299,puebla
+495,2024-06-23,María López,maría16@correo.com,Lámpara LED,Hogar,1.0,$329.00,Monterrey
+111,2024-06-16,carlos ramírez,carlos13@correo.com,Cafetera,Hogar,3.0,1099,puebla
+1109,2024-02-10,Jorge Flores,jorge9@correo.com,Cafetera,Hogar,1.0,1099,Puebla
+514,2024-04-03,  Jorge Flores,JORGE20@CORREO.COM,Lámpara LED,Hogar,1.0,329,cdmx
+692,2024-03-14,LUIS PÉREZ,luis29@correo.com,Audífonos Bluetooth,Electrónica,1.0,$799.00,puebla
+370,31/01/2024,María López,maría28@correo.com,Audífonos Bluetooth,Electrónica,4.0,$799.00,Puebla
+794,2024-01-01,Jorge Flores,JORGE24@CORREO.COM,Teclado mecánico,Electrónica,1.0,"$1,299.00",Guadalajara
+1099,23/04/2024,  DIEGO RIVERA,diego16@correo.com,Mancuernas 5kg,Deportes,2.0,$499.00,Ciudad de Mexico
+927,2024-02-24,Jorge Flores,jorge5@correo.com,Sudadera,Moda,2.0,599,MONTERREY
+274,17/04/2024,ana garcía,ana25@correo.com,Audífonos Bluetooth,Electrónica,2.0,799,guadalajara 
+397,17/05/2024,LUIS PÉREZ,luis2@correo.com,Cafetera,Hogar,4.0,"$1,099.00",guadalajara 
+1179,,LUIS PÉREZ,luis26@correo.com,Tapete de yoga,Deportes,3.0,349,cdmx
+1038,2024-10-13,SOFÍA TORRES,sofía12@correo.com,Cafetera,Hogar,3.0,"$1,099.00",puebla
+1216,2024-07-30,carlos ramírez,carlos22@correo.com,Mancuernas 5kg,Deportes,2.0,$499.00,puebla
+798,23/04/2024,carlos ramírez,carlos29@correo.com,Audífonos Bluetooth,Electrónica,1.0,$799.00,cdmx
+1212,2024-06-13,laura gómez,laura24@correo.com,Audífonos Bluetooth,Electrónica,1.0,$799.00,Guadalajara
+1075,07/07/2024,carlos ramírez,carlos6@correo.com,Mancuernas 5kg,Deportes,1.0,499,Guadalajara
+1063,04/12/2024,SOFÍA TORRES,sofía16@correo.com,Lámpara LED,Hogar,4.0,$329.00,Guadalajara
+962,2024-06-16,María López,maría19@correo.com,Tapete de yoga,Deportes,4.0,349,Guadalajara
+419,2024-09-23,LUIS PÉREZ,luis23@correo.com,Jeans,Moda,1.0,699,puebla
+1233,,laura gómez,laura1@correo.com,Audífonos Bluetooth,Electrónica,1.0,$799.00,puebla
+376,,carlos ramírez,carlos21@correo.com,Lámpara LED,Hogar,3.0,329,cdmx
+464,29/06/2024,  carlos ramírez,carlos9@correo.com,Cafetera,Hogar,1.0,"$1,099.00",CDMX
+471,2024-04-14,DIEGO RIVERA,diego21@correo.com,Mancuernas 5kg,Deportes,4.0,499,Guadalajara
+1100,12/09/2024,ana garcía,ana2@correo.com,Cafetera,Hogar,1.0,"$1,099.00",Guadalajara
+560,18/02/2024,DIEGO RIVERA,diego23@correo.com,Audífonos Bluetooth,Electrónica,1.0,799,CDMX
+303,2024-08-15,  María López,maría14@correo.com,Jeans,Moda,1.0,699,Puebla
+583,2024-07-06,SOFÍA TORRES,sofía17@correo.com,Jeans,Moda,3.0,699,Monterrey
+799,2024-08-19,DIEGO RIVERA,diego21@correo.com,Jeans,Moda,4.0,699,guadalajara 
+12,14/12/2024,laura gómez,laura13@correo.com,Sudadera,Moda,3.0,$599.00,Puebla
+1299,02/08/2024,  DIEGO RIVERA,diego26@correo.com,Sudadera,Moda,1.0,599,CDMX
+539,2024-07-05,ana garcía,ana1@correo.com,Jeans,Moda,1.0,699,puebla
+628,2024-01-12,LUIS PÉREZ,luis27@correo.com,Audífonos Bluetooth,Electrónica,4.0,$799.00,Monterrey
+282,14/03/2024,carlos ramírez,carlos20@correo.com,Jeans,Moda,1.0,699,Guadalajara
+984,2024-02-13,SOFÍA TORRES,sofía14@correo.com,Lámpara LED,Hogar,1.0,329,CDMX
+923,2024-11-27,laura gómez,laura26@correo.com,Cafetera,Hogar,2.0,"$1,099.00",Guadalajara
+224,2024-06-12,LUIS PÉREZ,luis14@correo.com,Audífonos Bluetooth,Electrónica,2.0,799,puebla
+673,22/06/2024,laura gómez,laura30@correo.com,Audífonos Bluetooth,Electrónica,1.0,$799.00,Puebla
+1244,11/02/2024,Jorge Flores,jorge30@correo.com,Jeans,Moda,1.0,$699.00,Guadalajara
+967,18/01/2024,SOFÍA TORRES,sofía22@correo.com,Mancuernas 5kg,Deportes,1.0,$499.00,Guadalajara
+1150,17/06/2024,Jorge Flores,jorge15@correo.com,Teclado mecánico,Electrónica,2.0,1299,Ciudad de Mexico
+1094,2024-10-31,carlos ramírez,carlos11@correo.com,Mancuernas 5kg,Deportes,-1.0,$499.00,cdmx
+1244,11/02/2024,Jorge Flores,jorge30@correo.com,Jeans,Moda,1.0,$699.00,Guadalajara
+995,30/10/2024,Jorge Flores,jorge14@correo.com,Cafetera,Hogar,3.0,1099,Puebla
+581,,DIEGO RIVERA,diego12@correo.com,Jeans,Moda,4.0,699,MONTERREY
+1046,14/12/2024,SOFÍA TORRES,sofía27@correo.com,Teclado mecánico,Electrónica,4.0,"$1,299.00",cdmx
+78,2024-05-06,DIEGO RIVERA,diego18@correo.com,Cafetera,Hogar,1.0,1099,guadalajara 
+548,2024-02-11,María López,maría27@correo.com,Audífonos Bluetooth,Electrónica,4.0,799,guadalajara 
+1142,2024-11-20,carlos ramírez,carlos19@correo.com,Tapete de yoga,Deportes,1.0,349,puebla
+749,2024-12-30,DIEGO RIVERA,DIEGO22@CORREO.COM,Teclado mecánico,Electrónica,1.0,1299,Guadalajara
+827,07/09/2024,SOFÍA TORRES,sofía21@correo.com,Cafetera,Hogar,2.0,1099,puebla
+126,2024-07-15,SOFÍA TORRES,sofía24@correo.com,Lámpara LED,Hogar,1.0,329,Guadalajara
+1253,2024-05-12,DIEGO RIVERA,diego16@correo.com,Tapete de yoga,Deportes,2.0,$349.00,Guadalajara
+758,2024-08-15,LUIS PÉREZ,luis4@correo.com,Lámpara LED,Hogar,1.0,$329.00,guadalajara 
+1067,06/09/2024,laura gómez,laura26@correo.com,Teclado mecánico,Electrónica,4.0,"$1,299.00",cdmx
+577,13/07/2024,LUIS PÉREZ,luis15@correo.com,Tapete de yoga,Deportes,2.0,$349.00,cdmx
+622,2024-06-13,SOFÍA TORRES,sofía18@correo.com,Teclado mecánico,Electrónica,2.0,1299,Puebla
+768,2024-02-07,  María López,maría10@correo.com,Sudadera,Moda,1.0,599,guadalajara 
+1230,2024-01-03,SOFÍA TORRES,sofía20@correo.com,Teclado mecánico,Electrónica,2.0,"$1,299.00",guadalajara 
+1200,13/07/2024,SOFÍA TORRES,sofía23@correo.com,Jeans,Moda,2.0,$699.00,CDMX
+1031,2024-10-11,ana garcía,ana29@correo.com,Audífonos Bluetooth,Electrónica,3.0,$799.00,Guadalajara
+1396,17/02/2024,laura gómez,laura16@correo.com,Audífonos Bluetooth,Electrónica,2.0,$799.00,Monterrey
+803,2024-09-26,carlos ramírez,carlos28@correo.com,Mancuernas 5kg,Deportes,3.0,499,MONTERREY
+845,2024-10-14,Jorge Flores,jorge16@correo.com,Sudadera,Moda,3.0,599,Guadalajara
+1305,22/03/2024,SOFÍA TORRES,sofía14@correo.com,Audífonos Bluetooth,Electrónica,2.0,$799.00,puebla
+693,2024-04-13,carlos ramírez,carlos16@correo.com,Mancuernas 5kg,Deportes,2.0,499,Puebla
+1327,31/01/2024,laura gómez,laura6@correo.com,Teclado mecánico,Electrónica,1.0,1299,Monterrey
+260,2024-03-30,  ana garcía,ana25@correo.com,Mancuernas 5kg,Deportes,1.0,$499.00,Puebla
+283,14/02/2024,ana garcía,ana13@correo.com,Teclado mecánico,Electrónica,1.0,"$1,299.00",Puebla
+635,2024-09-27,LUIS PÉREZ,luis25@correo.com,Teclado mecánico,Electrónica,2.0,1299,guadalajara 
+1455,2024-03-29,SOFÍA TORRES,sofía15@correo.com,Audífonos Bluetooth,Electrónica,4.0,$799.00,MONTERREY
+475,2024-02-22,Jorge Flores,jorge22@correo.com,Lámpara LED,Hogar,2.0,$329.00,MONTERREY
+456,30/03/2024,ana garcía,ana17@correo.com,Sudadera,Moda,4.0,599,Monterrey
+321,2024-04-14,Jorge Flores,jorge23@correo.com,Cafetera,Hogar,1.0,"$1,099.00",Monterrey
+435,08/12/2024,laura gómez,laura27@correo.com,Audífonos Bluetooth,Electrónica,4.0,$799.00,cdmx
+1488,23/01/2024,laura gómez,laura9@correo.com,Jeans,Moda,4.0,699,cdmx
+300,2024-06-04,laura gómez,laura28@correo.com,Tapete de yoga,Deportes,1.0,$349.00,Monterrey
+437,2024-03-14,ana garcía,ana14@correo.com,Lámpara LED,Hogar,3.0,$329.00,puebla
+1408,30/08/2024,DIEGO RIVERA,diego26@correo.com,Teclado mecánico,Electrónica,4.0,1299,Ciudad de Mexico
+439,2024-11-04,LUIS PÉREZ,luis24@correo.com,Lámpara LED,Hogar,2.0,$329.00,puebla
+326,2024-07-13,Jorge Flores,jorge22@correo.com,Mancuernas 5kg,Deportes,4.0,$499.00,CDMX
+404,25/06/2024,María López,maría26@correo.com,Mancuernas 5kg,Deportes,1.0,499,cdmx
+1290,15/12/2024,ana garcía,ana12@correo.com,Lámpara LED,Hogar,1.0,329,puebla
+565,20/11/2024,SOFÍA TORRES,SOFÍA22@CORREO.COM,Tapete de yoga,Deportes,1.0,349,Guadalajara
+293,08/08/2024,Jorge Flores,jorge8@correo.com,Jeans,Moda,2.0,699,Monterrey
+279,11/09/2024,carlos ramírez,carlos28@correo.com,Mancuernas 5kg,Deportes,1.0,$499.00,guadalajara 
+656,,ana garcía,ana5@correo.com,Lámpara LED,Hogar,4.0,$329.00,guadalajara 
+1345,2024-02-08,María López,maría8@correo.com,Mancuernas 5kg,Deportes,3.0,$499.00,CDMX
+733,2024-03-13,LUIS PÉREZ,luis26@correo.com,Sudadera,Moda,1.0,599,CDMX
+554,2024-04-07,Jorge Flores,jorge20@correo.com,Cafetera,Hogar,1.0,1099,puebla
+95,2024-02-24,Jorge Flores,jorge3@correo.com,Jeans,Moda,2.0,$699.00,cdmx
+1459,10/06/2024,laura gómez,laura27@correo.com,Audífonos Bluetooth,Electrónica,1.0,799,Guadalajara
+1256,2024-12-18,LUIS PÉREZ,luis5@correo.com,Lámpara LED,Hogar,4.0,329,guadalajara 
+246,2024-06-02,LUIS PÉREZ,luis20@correo.com,Sudadera,Moda,1.0,599,Ciudad de Mexico
+946,14/12/2024,ana garcía,ana4@correo.com,Tapete de yoga,Deportes,4.0,349,guadalajara 
+1192,2024-05-16,DIEGO RIVERA,diego5@correo.com,Audífonos Bluetooth,Electrónica,1.0,799,Puebla
+776,10/06/2024,ana garcía,ana20@correo.com,Mancuernas 5kg,Deportes,2.0,$499.00,guadalajara 
+427,2024-05-09,laura gómez,laura27@correo.com,Tapete de yoga,Deportes,1.0,$349.00,Monterrey
+1187,30/11/2024,María López,maría2@correo.com,Mancuernas 5kg,Deportes,1.0,499,Guadalajara
+150,2024-04-04,laura gómez,laura19@correo.com,Tapete de yoga,Deportes,1.0,349,MONTERREY
+227,2024-11-22,ana garcía,ana6@correo.com,Cafetera,Hogar,2.0,1099,Puebla
+866,27/04/2024,María López,maría3@correo.com,Audífonos Bluetooth,Electrónica,2.0,$799.00,CDMX
+968,12/06/2024,  Jorge Flores,jorge1@correo.com,Sudadera,Moda,2.0,599,guadalajara 
+1119,18/08/2024,carlos ramírez,carlos20@correo.com,Mancuernas 5kg,Deportes,4.0,$499.00,Guadalajara
+1246,22/01/2024,Jorge Flores,jorge26@correo.com,Audífonos Bluetooth,Electrónica,1.0,799,puebla
+901,2024-08-06,  María López,maría9@correo.com,Sudadera,Moda,2.0,$599.00,Guadalajara
+700,2024-09-22,  María López,maría9@correo.com,Mancuernas 5kg,Deportes,,$499.00,cdmx
+602,2024-07-11,Jorge Flores,jorge16@correo.com,Cafetera,Hogar,2.0,"$1,099.00",Monterrey
+1292,2024-05-27,SOFÍA TORRES,sofía12@correo.com,Mancuernas 5kg,Deportes,1.0,499,Monterrey
+1059,2024-03-08,  DIEGO RIVERA,diego30@correo.com,Sudadera,Moda,1.0,599,puebla
+218,05/12/2024,  Jorge Flores,jorge26@correo.com,Lámpara LED,Hogar,1.0,329,guadalajara 
+1097,2024-05-15,SOFÍA TORRES,sofía26@correo.com,Jeans,Moda,1.0,$699.00,Guadalajara
+818,2024-02-06,María López,maría20@correo.com,Sudadera,Moda,1.0,$599.00,Ciudad de Mexico
+221,2024-05-29,carlos ramírez,carlos23@correo.com,Cafetera,Hogar,2.0,"$1,099.00",guadalajara 
+214,05/10/2024,DIEGO RIVERA,diego15@correo.com,Tapete de yoga,Deportes,4.0,$349.00,MONTERREY
+1434,2024-12-11,María López,maría19@correo.com,Mancuernas 5kg,Deportes,1.0,499,MONTERREY
+908,2024-10-04,  Jorge Flores,jorge17@correo.com,Jeans,Moda,2.0,$699.00,Guadalajara
+395,2024-08-31,María López,maría9@correo.com,Sudadera,Moda,1.0,$599.00,puebla
+368,02/05/2024,LUIS PÉREZ,luis3@correo.com,Teclado mecánico,Electrónica,1.0,"$1,299.00",Monterrey
+925,15/12/2024,carlos ramírez,carlos3@correo.com,Lámpara LED,Hogar,2.0,$329.00,puebla
+13,2024-02-26,  ana garcía,ana19@correo.com,Cafetera,Hogar,1.0,1099,Guadalajara
+1424,22/10/2024,LUIS PÉREZ,luis16@correo.com,Mancuernas 5kg,Deportes,2.0,499,guadalajara 
+1223,29/10/2024,DIEGO RIVERA,diego16@correo.com,Tapete de yoga,Deportes,1.0,349,Ciudad de Mexico
+235,2024-01-30,laura gómez,laura29@correo.com,Lámpara LED,Hogar,1.0,$329.00,guadalajara 
+696,,laura gómez,laura9@correo.com,Lámpara LED,Hogar,3.0,329,cdmx
+1085,2024-06-20,carlos ramírez,carlos2@correo.com,Teclado mecánico,Electrónica,3.0,"$1,299.00",guadalajara 
+1450,13/01/2024,María López,maría5@correo.com,Lámpara LED,Hogar,3.0,$329.00,CDMX
+1370,03/12/2024,laura gómez,laura18@correo.com,Cafetera,Hogar,1.0,1099,Guadalajara
+1322,17/10/2024,María López,maría6@correo.com,Tapete de yoga,Deportes,3.0,349,Ciudad de Mexico
+64,2024-03-05,SOFÍA TORRES,sofía5@correo.com,Audífonos Bluetooth,Electrónica,2.0,799,cdmx
+735,2024-12-26,Jorge Flores,jorge7@correo.com,Lámpara LED,Hogar,1.0,329,guadalajara 
+1024,2024-09-28,LUIS PÉREZ,luis29@correo.com,Tapete de yoga,Deportes,1.0,349,cdmx
+965,2024-12-22,SOFÍA TORRES,SOFÍA2@CORREO.COM,Cafetera,Hogar,2.0,1099,puebla
+608,2024-09-06,ana garcía,ana14@correo.com,Cafetera,Hogar,1.0,1099,CDMX
+14,17/03/2024,Jorge Flores,jorge16@correo.com,Jeans,Moda,4.0,699,guadalajara 
+840,2024-03-26,ana garcía,ana25@correo.com,Cafetera,Hogar,3.0,"$1,099.00",Monterrey
+436,28/01/2024,ana garcía,ana29@correo.com,Mancuernas 5kg,Deportes,3.0,499,Ciudad de Mexico
+18,2024-09-22,ana garcía,ana26@correo.com,Lámpara LED,Hogar,1.0,329,Monterrey
+765,30/10/2024,María López,maría8@correo.com,Jeans,Moda,4.0,$699.00,guadalajara 
+349,2024-04-24,Jorge Flores,jorge17@correo.com,Sudadera,Moda,1.0,599,puebla
+208,2024-05-01,SOFÍA TORRES,sofía21@correo.com,Cafetera,Hogar,2.0,"$1,099.00",CDMX
+1115,11/11/2024,LUIS PÉREZ,LUIS21@CORREO.COM,Sudadera,Moda,2.0,$599.00,puebla
+1332,2024-01-11,carlos ramírez,carlos5@correo.com,Sudadera,Moda,2.0,$599.00,Monterrey
+342,25/03/2024,LUIS PÉREZ,luis25@correo.com,Tapete de yoga,Deportes,4.0,349,MONTERREY
+345,23/04/2024,LUIS PÉREZ,luis29@correo.com,Cafetera,Hogar,1.0,1099,guadalajara 
+1385,2024-04-29,laura gómez,laura2@correo.com,Lámpara LED,Hogar,2.0,329,cdmx
+1417,02/12/2024,laura gómez,laura25@correo.com,Sudadera,Moda,3.0,$599.00,Puebla
+552,24/10/2024,DIEGO RIVERA,diego10@correo.com,Jeans,Moda,1.0,699,cdmx
+599,2024-08-31,carlos ramírez,carlos29@correo.com,Cafetera,Hogar,3.0,1099,CDMX
+33,2024-03-17,DIEGO RIVERA,diego23@correo.com,Jeans,Moda,1.0,699,cdmx
+373,2024-02-10,Jorge Flores,jorge14@correo.com,Mancuernas 5kg,Deportes,1.0,$499.00,Guadalajara
+658,02/11/2024,ana garcía,ana14@correo.com,Audífonos Bluetooth,Electrónica,1.0,799,cdmx
+173,2024-05-13,DIEGO RIVERA,diego4@correo.com,Cafetera,Hogar,2.0,1099,Guadalajara
+1087,2024-12-10,Jorge Flores,jorge7@correo.com,Lámpara LED,Hogar,,329,Monterrey
+1427,04/01/2024,LUIS PÉREZ,LUIS22@CORREO.COM,Teclado mecánico,Electrónica,3.0,1299,cdmx
+409,22/12/2024,Jorge Flores,jorge11@correo.com,Audífonos Bluetooth,Electrónica,1.0,799,CDMX
+1051,2024-10-07,Jorge Flores,jorge2@correo.com,Cafetera,Hogar,4.0,"$1,099.00",puebla
+1471,03/05/2024,SOFÍA TORRES,sofía8@correo.com,Sudadera,Moda,4.0,599,Puebla
+201,06/01/2024,LUIS PÉREZ,luis14@correo.com,Sudadera,Moda,2.0,599,Guadalajara
+1317,2024-11-28,laura gómez,laura24@correo.com,Jeans,Moda,1.0,699,CDMX
+861,29/02/2024,carlos ramírez,carlos21@correo.com,Lámpara LED,Hogar,4.0,$329.00,Monterrey
+1441,2024-10-06,ana garcía,ana22@correo.com,Mancuernas 5kg,Deportes,2.0,499,Puebla
+1166,10/08/2024,carlos ramírez,carlos30@correo.com,Tapete de yoga,Deportes,1.0,$349.00,Ciudad de Mexico
+1419,2024-11-14,LUIS PÉREZ,luis21@correo.com,Lámpara LED,Hogar,1.0,329,Puebla
+1454,04/01/2024,María López,maría27@correo.com,Mancuernas 5kg,Deportes,1.0,499,Ciudad de Mexico
+1362,2024-08-20,SOFÍA TORRES,sofía26@correo.com,Cafetera,Hogar,1.0,1099,Monterrey
+490,25/11/2024,carlos ramírez,carlos10@correo.com,Sudadera,Moda,2.0,$599.00,puebla
+1452,,SOFÍA TORRES,sofía25@correo.com,Sudadera,Moda,1.0,599,CDMX
+213,2024-07-17,carlos ramírez,CARLOS14@CORREO.COM,Lámpara LED,Hogar,0.0,$329.00,Guadalajara
+134,2024-02-25,carlos ramírez,carlos26@correo.com,Tapete de yoga,Deportes,2.0,$349.00,Guadalajara
+61,2024-02-17,  laura gómez,laura21@correo.com,Lámpara LED,Hogar,1.0,329,CDMX
+691,2024-06-18,DIEGO RIVERA,diego19@correo.com,Jeans,Moda,1.0,699,Monterrey
+27,15/06/2024,carlos ramírez,carlos23@correo.com,Sudadera,Moda,2.0,$599.00,puebla
+101,2024-05-15,María López,maría12@correo.com,Mancuernas 5kg,Deportes,1.0,$499.00,CDMX
+975,2024-07-18,laura gómez,laura29@correo.com,Tapete de yoga,Deportes,1.0,$349.00,Puebla
+777,10/06/2024,LUIS PÉREZ,luis6@correo.com,Jeans,Moda,3.0,699,guadalajara 
+789,2024-07-08,Jorge Flores,jorge11@correo.com,Cafetera,Hogar,3.0,"$1,099.00",MONTERREY
+521,11/08/2024,SOFÍA TORRES,sofía9@correo.com,Mancuernas 5kg,Deportes,1.0,499,Ciudad de Mexico
+364,2024-05-14,DIEGO RIVERA,diego25@correo.com,Jeans,Moda,4.0,699,puebla
+310,2024-09-05,LUIS PÉREZ,luis7@correo.com,Lámpara LED,Hogar,1.0,329,guadalajara 
+796,2024-04-11,Jorge Flores,jorge23@correo.com,Audífonos Bluetooth,Electrónica,1.0,799,puebla
+829,2024-01-02,LUIS PÉREZ,luis13@correo.com,Sudadera,Moda,2.0,$599.00,Ciudad de Mexico
+1277,,carlos ramírez,carlos1@correo.com,Audífonos Bluetooth,Electrónica,4.0,799,guadalajara 
+545,2024-07-03,carlos ramírez,carlos13@correo.com,Cafetera,Hogar,3.0,"$1,099.00",Ciudad de Mexico
+940,2024-08-20,Jorge Flores,jorge23@correo.com,Jeans,Moda,1.0,$699.00,Ciudad de Mexico
+442,2024-08-16,Jorge Flores,jorge4@correo.com,Lámpara LED,Hogar,1.0,329,Puebla
+648,01/11/2024,María López,maría16@correo.com,Jeans,Moda,4.0,$699.00,Monterrey
+1004,2024-04-24,laura gómez,laura1@correo.com,Jeans,Moda,1.0,$699.00,Puebla
+477,02/07/2024,María López,maría6@correo.com,Cafetera,Hogar,1.0,1099,guadalajara 
+1047,2024-10-14,laura gómez,laura27@correo.com,Teclado mecánico,Electrónica,4.0,1299,CDMX
+63,2024-03-20,  LUIS PÉREZ,luis27@correo.com,Lámpara LED,Hogar,3.0,329,CDMX
+1173,2024-07-04,María López,maría8@correo.com,Teclado mecánico,Electrónica,2.0,"$1,299.00",puebla
+484,2024-02-21,  SOFÍA TORRES,sofía12@correo.com,Jeans,Moda,1.0,$699.00,MONTERREY
+1027,2024-03-13,Jorge Flores,jorge30@correo.com,Sudadera,Moda,3.0,599,MONTERREY
+1282,2024-04-22,carlos ramírez,CARLOS11@CORREO.COM,Mancuernas 5kg,Deportes,1.0,$499.00,Puebla
+53,22/06/2024,carlos ramírez,CARLOS23@CORREO.COM,Mancuernas 5kg,Deportes,3.0,$499.00,cdmx
+243,2024-12-29,carlos ramírez,carlos18@correo.com,Tapete de yoga,Deportes,1.0,349,MONTERREY
+1198,2024-02-19,carlos ramírez,carlos10@correo.com,Lámpara LED,Hogar,1.0,329,Monterrey
+36,2024-05-28,SOFÍA TORRES,sofía12@correo.com,Lámpara LED,Hogar,1.0,$329.00,Guadalajara
+1203,18/10/2024,ana garcía,ana14@correo.com,Mancuernas 5kg,Deportes,2.0,$499.00,Puebla
+739,07/11/2024,LUIS PÉREZ,luis28@correo.com,Jeans,Moda,1.0,$699.00,cdmx
+121,2024-11-17,laura gómez,laura29@correo.com,Teclado mecánico,Electrónica,1.0,1299,guadalajara 
+1483,2024-03-17,SOFÍA TORRES,sofía20@correo.com,Sudadera,Moda,3.0,599,cdmx
+1300,10/03/2024,SOFÍA TORRES,sofía9@correo.com,Tapete de yoga,Deportes,1.0,$349.00,Puebla
+1020,2024-11-25,laura gómez,laura16@correo.com,Sudadera,Moda,2.0,$599.00,MONTERREY
+45,2024-01-16,LUIS PÉREZ,luis13@correo.com,Teclado mecánico,Electrónica,2.0,"$1,299.00",Guadalajara
+1325,2024-06-25,Jorge Flores,jorge9@correo.com,Lámpara LED,Hogar,2.0,329,CDMX
+837,2024-11-13,ana garcía,ana12@correo.com,Jeans,Moda,1.0,$699.00,Ciudad de Mexico
+77,20/12/2024,Jorge Flores,jorge28@correo.com,Tapete de yoga,Deportes,1.0,349,MONTERREY
+369,2024-01-04,carlos ramírez,carlos17@correo.com,Lámpara LED,Hogar,2.0,329,cdmx
+907,2024-07-19,DIEGO RIVERA,diego11@correo.com,Jeans,Moda,2.0,699,Ciudad de Mexico
+1237,2024-02-25,  carlos ramírez,carlos5@correo.com,Jeans,Moda,1.0,$699.00,cdmx
+268,24/07/2024,ana garcía,ana20@correo.com,Lámpara LED,Hogar,1.0,$329.00,guadalajara 
+1336,2024-03-03,carlos ramírez,carlos23@correo.com,Teclado mecánico,Electrónica,4.0,"$1,299.00",Monterrey
+729,2024-02-08,DIEGO RIVERA,diego1@correo.com,Sudadera,Moda,3.0,$599.00,puebla
+445,17/09/2024,laura gómez,laura14@correo.com,Mancuernas 5kg,Deportes,1.0,499,Ciudad de Mexico
+504,13/08/2024,SOFÍA TORRES,sofía15@correo.com,Tapete de yoga,Deportes,0.0,349,CDMX
+1058,16/04/2024,SOFÍA TORRES,sofía9@correo.com,Lámpara LED,Hogar,2.0,329,Guadalajara
+1034,23/02/2024,carlos ramírez,carlos25@correo.com,Mancuernas 5kg,Deportes,1.0,$499.00,Guadalajara
+1185,2024-04-05,LUIS PÉREZ,luis12@correo.com,Cafetera,Hogar,1.0,1099,MONTERREY
+286,14/05/2024,Jorge Flores,jorge17@correo.com,Tapete de yoga,Deportes,2.0,$349.00,puebla
+296,2024-12-09,ana garcía,ana30@correo.com,Audífonos Bluetooth,Electrónica,2.0,$799.00,cdmx
+626,31/03/2024,SOFÍA TORRES,sofía1@correo.com,Cafetera,Hogar,3.0,"$1,099.00",Guadalajara
+278,06/09/2024,ana garcía,ana6@correo.com,Teclado mecánico,Electrónica,2.0,1299,cdmx
+1472,2024-10-01,María López,maría5@correo.com,Tapete de yoga,Deportes,2.0,$349.00,Monterrey
+485,2024-02-05,carlos ramírez,carlos9@correo.com,Jeans,Moda,1.0,699,cdmx
+183,2024-12-25,LUIS PÉREZ,luis23@correo.com,Lámpara LED,Hogar,1.0,$329.00,guadalajara 
+971,2024-10-26,DIEGO RIVERA,diego28@correo.com,Teclado mecánico,Electrónica,2.0,1299,Guadalajara
+1350,2024-04-27,carlos ramírez,carlos13@correo.com,Audífonos Bluetooth,Electrónica,1.0,799,CDMX
+685,2024-10-28,Jorge Flores,jorge24@correo.com,Lámpara LED,Hogar,2.0,329,Ciudad de Mexico
+170,09/04/2024,carlos ramírez,carlos3@correo.com,Sudadera,Moda,4.0,599,cdmx
+37,05/05/2024,laura gómez,laura22@correo.com,Sudadera,Moda,4.0,599,Guadalajara
+1181,2024-08-30,ana garcía,ana22@correo.com,Sudadera,Moda,1.0,$599.00,guadalajara 
+3,12/10/2024,María López,maría18@correo.com,Audífonos Bluetooth,Electrónica,1.0,799,Guadalajara
+755,2024-11-08,DIEGO RIVERA,diego14@correo.com,Mancuernas 5kg,Deportes,4.0,$499.00,Puebla
+509,10/07/2024,laura gómez,laura8@correo.com,Cafetera,Hogar,1.0,1099,Puebla
+498,2024-09-18,SOFÍA TORRES,sofía1@correo.com,Sudadera,Moda,1.0,$599.00,Monterrey
+309,03/03/2024,LUIS PÉREZ,luis10@correo.com,Mancuernas 5kg,Deportes,1.0,$499.00,cdmx
+1314,22/06/2024,  carlos ramírez,carlos28@correo.com,Lámpara LED,Hogar,3.0,329,MONTERREY
+1439,2024-09-18,Jorge Flores,jorge26@correo.com,Mancuernas 5kg,Deportes,2.0,$499.00,puebla
+1446,19/06/2024,SOFÍA TORRES,sofía18@correo.com,Audífonos Bluetooth,Electrónica,1.0,799,guadalajara 
+142,2024-12-24,ana garcía,ana6@correo.com,Cafetera,Hogar,2.0,"$1,099.00",Puebla
+1248,2024-10-30,laura gómez,LAURA8@CORREO.COM,Jeans,Moda,1.0,699,cdmx
+865,2024-04-15,DIEGO RIVERA,diego28@correo.com,Mancuernas 5kg,Deportes,3.0,499,CDMX
+184,2024-03-03,carlos ramírez,carlos28@correo.com,Teclado mecánico,Electrónica,3.0,1299,CDMX
+1496,2024-10-25,carlos ramírez,carlos28@correo.com,Tapete de yoga,Deportes,1.0,$349.00,puebla
+1011,26/12/2024,  María López,maría6@correo.com,Mancuernas 5kg,Deportes,2.0,$499.00,cdmx
+913,2024-01-01,DIEGO RIVERA,diego11@correo.com,Teclado mecánico,Electrónica,1.0,"$1,299.00",Guadalajara
+849,2024-01-22,Jorge Flores,jorge10@correo.com,Lámpara LED,Hogar,1.0,329,cdmx
+512,2024-06-12,Jorge Flores,jorge16@correo.com,Sudadera,Moda,1.0,599,CDMX
+732,02/07/2024,LUIS PÉREZ,luis18@correo.com,Cafetera,Hogar,2.0,1099,puebla
+997,01/09/2024,carlos ramírez,CARLOS8@CORREO.COM,Sudadera,Moda,2.0,599,Puebla
+888,2024-12-19,LUIS PÉREZ,luis28@correo.com,Mancuernas 5kg,Deportes,1.0,499,Ciudad de Mexico
+118,28/08/2024,carlos ramírez,carlos23@correo.com,Mancuernas 5kg,Deportes,1.0,$499.00,puebla
+1026,2024-02-16,SOFÍA TORRES,sofía18@correo.com,Mancuernas 5kg,Deportes,2.0,499,cdmx
+114,2024-01-24,Jorge Flores,jorge7@correo.com,Teclado mecánico,Electrónica,4.0,1299,MONTERREY
+546,24/11/2024,ana garcía,ana29@correo.com,Sudadera,Moda,2.0,$599.00,puebla
+166,02/03/2024,Jorge Flores,jorge19@correo.com,Jeans,Moda,1.0,699,Puebla
+185,2024-12-21,ana garcía,ana13@correo.com,Jeans,Moda,1.0,$699.00,Monterrey
+1397,2024-01-29,Jorge Flores,jorge21@correo.com,Sudadera,Moda,1.0,$599.00,Monterrey
+275,2024-02-27,María López,maría30@correo.com,Audífonos Bluetooth,Electrónica,2.0,$799.00,MONTERREY
+1002,13/12/2024,DIEGO RIVERA,diego11@correo.com,Audífonos Bluetooth,Electrónica,1.0,$799.00,Ciudad de Mexico
+705,2024-03-30,  LUIS PÉREZ,luis4@correo.com,Teclado mecánico,Electrónica,1.0,1299,Guadalajara
+1025,24/02/2024,LUIS PÉREZ,luis3@correo.com,Mancuernas 5kg,Deportes,1.0,$499.00,puebla
+384,20/02/2024,carlos ramírez,CARLOS10@CORREO.COM,Audífonos Bluetooth,Electrónica,2.0,$799.00,Puebla
+1430,2024-05-16,carlos ramírez,carlos5@correo.com,Sudadera,Moda,1.0,599,Guadalajara
+562,2024-09-15,DIEGO RIVERA,diego28@correo.com,Jeans,Moda,4.0,$699.00,guadalajara 
+863,2024-10-23,laura gómez,laura26@correo.com,Sudadera,Moda,2.0,$599.00,CDMX
+1045,2024-08-13,carlos ramírez,carlos20@correo.com,Lámpara LED,Hogar,2.0,329,cdmx
+177,2024-11-03,DIEGO RIVERA,diego25@correo.com,Lámpara LED,Hogar,1.0,329,Guadalajara
+1360,11/07/2024,ana garcía,ana14@correo.com,Jeans,Moda,3.0,699,cdmx
+380,2024-02-15,SOFÍA TORRES,sofía22@correo.com,Teclado mecánico,Electrónica,1.0,"$1,299.00",MONTERREY
+1196,2024-03-20,SOFÍA TORRES,sofía6@correo.com,Audífonos Bluetooth,Electrónica,1.0,$799.00,Puebla
+1017,2024-11-24,María López,maría19@correo.com,Teclado mecánico,Electrónica,1.0,"$1,299.00",cdmx
+520,30/11/2024,LUIS PÉREZ,luis9@correo.com,Lámpara LED,Hogar,3.0,$329.00,Guadalajara
+831,03/10/2024,Jorge Flores,jorge19@correo.com,Mancuernas 5kg,Deportes,3.0,$499.00,CDMX
+508,2024-07-24,carlos ramírez,carlos22@correo.com,Lámpara LED,Hogar,1.0,$329.00,Puebla
+1177,14/03/2024,ana garcía,ana19@correo.com,Teclado mecánico,Electrónica,0.0,"$1,299.00",CDMX
+414,25/08/2024,SOFÍA TORRES,sofía13@correo.com,Lámpara LED,Hogar,3.0,329,guadalajara 
+623,2024-05-30,María López,maría19@correo.com,Cafetera,Hogar,1.0,1099,guadalajara 
+873,2024-06-13,laura gómez,laura18@correo.com,Teclado mecánico,Electrónica,3.0,1299,MONTERREY
+859,2024-10-26,DIEGO RIVERA,diego13@correo.com,Sudadera,Moda,4.0,$599.00,Monterrey
+642,2024-05-22,carlos ramírez,carlos22@correo.com,Sudadera,Moda,2.0,$599.00,Monterrey
+1341,2024-11-28,laura gómez,laura18@correo.com,Sudadera,Moda,1.0,$599.00,CDMX
+259,2024-10-26,  DIEGO RIVERA,diego12@correo.com,Teclado mecánico,Electrónica,3.0,1299,Puebla
+835,21/05/2024,DIEGO RIVERA,diego18@correo.com,Cafetera,Hogar,2.0,1099,CDMX
+663,2024-08-11,María López,maría7@correo.com,Sudadera,Moda,4.0,$599.00,Puebla
+1499,2024-09-26,Jorge Flores,jorge19@correo.com,Lámpara LED,Hogar,1.0,329,cdmx
+338,2024-11-13,LUIS PÉREZ,luis22@correo.com,Lámpara LED,Hogar,2.0,329,cdmx
+399,24/09/2024,LUIS PÉREZ,luis19@correo.com,Mancuernas 5kg,Deportes,2.0,499,Guadalajara
+1448,,ana garcía,ana13@correo.com,Sudadera,Moda,1.0,599,Guadalajara
+606,2024-12-08,ana garcía,ana20@correo.com,Teclado mecánico,Electrónica,2.0,"$1,299.00",guadalajara 
+481,19/09/2024,María López,maría6@correo.com,Teclado mecánico,Electrónica,1.0,"$1,299.00",Ciudad de Mexico
+1447,03/04/2024,carlos ramírez,carlos13@correo.com,Lámpara LED,Hogar,4.0,$329.00,Puebla
+1144,24/08/2024,SOFÍA TORRES,sofía11@correo.com,Jeans,Moda,3.0,$699.00,cdmx
+918,18/06/2024,laura gómez,laura6@correo.com,Audífonos Bluetooth,Electrónica,3.0,799,cdmx
+1018,20/05/2024,María López,maría10@correo.com,Teclado mecánico,Electrónica,4.0,1299,guadalajara 
+876,2024-03-05,LUIS PÉREZ,luis11@correo.com,Tapete de yoga,Deportes,3.0,349,MONTERREY
+660,13/07/2024,  LUIS PÉREZ,luis22@correo.com,Mancuernas 5kg,Deportes,2.0,$499.00,Guadalajara
+1022,2024-04-21,LUIS PÉREZ,luis21@correo.com,Mancuernas 5kg,Deportes,1.0,$499.00,puebla
+790,,SOFÍA TORRES,sofía1@correo.com,Lámpara LED,Hogar,1.0,329,guadalajara 
+257,2024-09-14,carlos ramírez,carlos12@correo.com,Sudadera,Moda,,$599.00,guadalajara 
+969,2024-10-27,María López,maría2@correo.com,Mancuernas 5kg,Deportes,4.0,$499.00,CDMX
+953,2024-01-24,LUIS PÉREZ,luis23@correo.com,Teclado mecánico,Electrónica,2.0,"$1,299.00",Puebla
+1274,2024-09-11,  carlos ramírez,carlos3@correo.com,Cafetera,Hogar,4.0,1099,guadalajara 
